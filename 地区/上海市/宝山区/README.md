@@ -9,6 +9,8 @@
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
 - [上海市宝山区人民政府印发《关于做强律师事务所品牌促进宝山律师行业高质量发展的若干措施》的通知](本级/规范性文件原文/nd4c6f365e3513f0.txt) · [官网](https://xxgk.shbsq.gov.cn/article.html?infoid=2de9015e-ba51-449c-8cd1-0642cd0d2485)
+- [关于延长《关于统一本区城乡居民基本养老保险过渡性养老金计发办法的通知》有效期的通知](本级/规范性文件原文/nca820912740bf76.txt) · [官网](https://xxgk.shbsq.gov.cn/article.html?infoid=4d6a32fb-7a66-459d-943b-e7cbf2355f8d)
+- [关于统一本区城乡居民基本养老保险过渡性养老金计发办法的通知](本级/规范性文件原文/n84ab0f1b9cbb57a.txt) · [官网](https://xxgk.shbsq.gov.cn/article.html?infoid=1c8bf8d4-4c1b-4695-b222-352d5283dfce)
 
 ## 本级官方目录与清理记录
 

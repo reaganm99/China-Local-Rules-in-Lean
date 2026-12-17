@@ -9,7 +9,14 @@
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
 - [锡林浩特市人民政府关于印发《锡林浩特市城郊及周边区域禁牧管理办法（试行）》的通知](本级/规范性文件原文/nb32cdfa698d4ae4.txt) · [官网](https://www.xilinhaote.gov.cn/xilinhaote/zwgk/zfxxgkzl/fdzdgknr/xzgfxwj/zhzw/2024051510010453256/index.html) · 原定期限届满
+- [锡林浩特市人民政府关于印发《锡林浩特市市长质量奖管理办法（2020年修订版）》的通知](本级/规范性文件原文/ne5fd15b2a56c9c2.txt) · [官网](https://www.xilinhaote.gov.cn/xilinhaote/zwgk/zfxxgkzl/fdzdgknr/xzgfxwj/zhzw/2024011511210710173/index.html)
+- [锡林浩特市人民政府关于印发《锡林浩特市行政事业单位国有资产处置及收入实施细则》的通知](本级/规范性文件原文/ne28140416128a6e.txt) · [官网](https://www.xilinhaote.gov.cn/eportal/ui?articleKey=053c17316a44404aabe55d4a25eb3e0f&columnId=ffd6e22ae29c4711b87530e05c487530&pageId=2b1bec2726ce48af917a5c922d51ec81)
 - [锡林浩特市人民政府办公室关于印发《锡林浩特市农村牧区公路养护管理办法》的通知](本级/规范性文件原文/n09801750898a9f7.txt) · [官网](https://www.xilinhaote.gov.cn/xilinhaote/zwgk/zfxxgkzl/fdzdgknr/xzgfxwj/zhzw/2023082410370649433/index.html)
+
+## 本级官方目录与清理记录
+
+- [锡林浩特市现行有效规范性文件库](https://www.xilinhaote.gov.cn/eportal/ui?pageId=6b27199ec7614a7785e6a9bf4bdd28ef)
+  - 市级政府及其部门动态库，本次页面列9条题名文号和日期并设正文链接，逐件效期以正文及续期决定复核。
 
 | 地名 | 类别 | 代码 | 其他规范性文件（含下级） | 线索（含下级） | Lean 模型（含下级） |
 |---|---|---|---:|---:|---:|

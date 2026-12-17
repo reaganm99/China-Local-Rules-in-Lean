@@ -8,6 +8,7 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [佛坪县人民政府办公室关于印发《佛坪县生活垃圾分类管理暂行办法》的通知](本级/规范性文件原文/n9ab7ce13a0dffb4.txt) · [官网](https://www.foping.gov.cn/fpxzf/gfwj/202305/78038b5dd44b43fa947a8520ea45d0f6.shtml) · 历史文件
 - [佛坪县人民政府办公室关于印发佛坪县县属企业国有资产监督管理办法](本级/规范性文件原文/n2960a36da85cfc8.txt) · [官网](https://www.foping.gov.cn/fpxzf/gfwj/202609/b4b5eb6b69a84b5cb92d1df62f35dbd9.shtml)
 
 ## 本级官方目录与清理记录

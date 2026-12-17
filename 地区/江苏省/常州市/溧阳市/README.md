@@ -8,6 +8,7 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [市政府关于印发《溧阳市城乡居民基本养老保险实施办法》的通知](本级/规范性文件原文/n2889070149c2405.txt) · [官网](https://www.liyang.gov.cn/html/czly/2022/OPBCQFLQ_0413/29470.html)
 - [市政府关于印发《溧阳市文物保护管理办法》的通知](本级/规范性文件原文/n5adc1d5b825346c.txt) · [官网](https://www.liyang.gov.cn/html/czly/2022/OPBCQFLQ_1021/30269.html)
 - [溧阳市人民政府关于调整溧阳市征地区片综合地价执行标准的通知](本级/规范性文件原文/n1b8972c0879da39.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/1ec21988-2699-4d17-adda-211d97e307c6)
 - [溧阳市餐厨废弃物管理办法](本级/规范性文件原文/n1448095234b93de.txt) · [官网](https://www.liyang.gov.cn/html/czly/2021/OPBCQFLQ_0720/28234.html)

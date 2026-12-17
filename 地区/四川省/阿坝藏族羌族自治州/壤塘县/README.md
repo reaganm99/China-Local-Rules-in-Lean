@@ -8,6 +8,8 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [壤塘县人民政府关于印发《壤塘县人才发展专项资金管理办法（修订）》的通知](本级/规范性文件原文/n223dc132aa9ed84.txt) · [官网](https://rangtang.gov.cn/xtxrmzf/abzjzcwj/202601/4bdf46b4700147c7aca266ff75d2a792.shtml)
+- [壤塘县人民政府关于印发《壤塘县城镇供水价格调整方案》的通知](本级/规范性文件原文/nf9b6dc7b5065a0d.txt) · [官网](https://www.rangtang.gov.cn/xtxrmzf/abzjzcwj/202504/ffd0cc8b5b0d48d3bc28d59b174d134e.shtml)
 - [壤塘县人民政府关于印发《壤塘县城镇污水处理费标准定价方案》的通知](本级/规范性文件原文/nf86bc95e45d0dd4.txt) · [官网](https://www.rangtang.gov.cn/xtxrmzf/abzjzcwj/202504/8fa0be7a69834b6384e66766cee0e854.shtml)
 
 | 地名 | 类别 | 代码 | 其他规范性文件（含下级） | 线索（含下级） | Lean 模型（含下级） |

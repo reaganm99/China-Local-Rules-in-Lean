@@ -9,6 +9,7 @@
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
 - [关于印发《黄浦区中小微企业贷款贴息支持办法》的通知](本级/规范性文件原文/n5f0b776d78cf80a.txt) · [官网](https://service.shanghai.gov.cn/xingzhengwendangkujyh/XZGFDetails.aspx?docid=26060915002407VLF1SSUGNWnevAumr)
+- [黄浦区关于优化和加强投资促进工作推动法律服务业高质量发展的实施办法](本级/规范性文件原文/ne576796e580b01b.txt) · [官网](https://www.shanghai.gov.cn/nw12344/20250107/6f4da87f404649ae9116b45133d5cd49.html)
 
 ## 本级官方目录与清理记录
 

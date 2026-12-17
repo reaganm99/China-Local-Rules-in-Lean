@@ -10,6 +10,7 @@
 
 - [关于印发《龙南市农村公益性公墓管理办法（试行）》的通知](本级/规范性文件原文/n5c666ae81f664eb.txt) · [官网](https://www.jxln.gov.cn/lnxxxgk/gfxwjn/202604/290c9938d317413889d5dc9d168b031e.shtml)
 - [关于印发《龙南市城乡居民基本养老保险丧葬补助金实施办法》的通知](本级/规范性文件原文/n1dcca6da1b667c5.txt) · [官网](https://www.jxln.gov.cn/lnxxxgk/gfxwjn/202410/296b62897f4a4afcb76b81249b04044a.shtml)
+- [关于印发《龙南市林业经营收益权登记管理办法（试行）》的通知(龙府办字〔2025〕2号)](本级/规范性文件原文/n5e17584c9e7fa32.txt) · [官网](https://www.jxln.gov.cn/lnxxxgk/gfxwjn/202604/881e897326eb497d9c8ec61ffe3a212e.shtml)
 
 ## 本级官方目录与清理记录
 

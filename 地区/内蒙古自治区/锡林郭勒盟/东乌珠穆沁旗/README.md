@@ -8,7 +8,13 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [东乌旗人民政府办公室关于印发《东乌珠穆沁旗天然打草场管理办法》的通知](本级/规范性文件原文/nb9d554cddd7f7bc.txt) · [官网](https://www.dwq.gov.cn/dwq/zwgk/zfxxgkzl/fdzdgknr/xzgfxwj/nmylysl/2024051410154595953/index.html)
 - [东乌旗人民政府办公室关于印发《东乌珠穆沁旗惠民殡葬政策实施细则》的通知](本级/规范性文件原文/n4f07f6221e2397e.txt) · [官网](https://www.dwq.gov.cn/dwq/zwgk/zfxxgkzl/fdzdgknr/xzgfxwj/mzxczx/2025072210192829792/index.html)
+
+## 本级官方目录与清理记录
+
+- [东乌珠穆沁旗现行有效规范性文件库](https://www.dwq.gov.cn/eportal/ui?pageId=1066b5346efc4a76985b38c16f1401dd)
+  - 旗政府和旗政府办规范性文件动态列表，逐项有文号和原文直链。
 
 | 地名 | 类别 | 代码 | 其他规范性文件（含下级） | 线索（含下级） | Lean 模型（含下级） |
 |---|---|---|---:|---:|---:|

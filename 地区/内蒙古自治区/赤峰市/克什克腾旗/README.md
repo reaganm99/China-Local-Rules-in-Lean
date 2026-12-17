@@ -10,6 +10,11 @@
 
 - [克什克腾旗人民政府关于印发《克什克腾旗经棚镇国有土地上非住宅房屋征收补偿办法》的通知](本级/规范性文件原文/ne096e549a7783f4.txt) · [官网](https://www.kskt.gov.cn/zwgk/zfxxgk/ksktq_zc/ksktq_xzgfxwj/ksktq_xxyxgfxwjk/ksktq_zfjqbm/ksktq_rmzf/202505/t20250507_2585017.html)
 
+## 本级官方目录与清理记录
+
+- [克什克腾旗现行有效规范性文件库](https://www.kskt.gov.cn/zwgk/zfxxgk/ksktq_zc/ksktq_xzgfxwj/ksktq_xxyxgfxwjk/ksktq_zfjqbm/)
+  - 旗政府政策公开页面链接，赤峰市政府报道印证设库；动态目录内页实时未能打开。
+
 | 地名 | 类别 | 代码 | 其他规范性文件（含下级） | 线索（含下级） | Lean 模型（含下级） |
 |---|---|---|---:|---:|---:|
 | 经棚镇 | 镇 | 150425100 | 0 | 0 | 0 |

@@ -8,10 +8,12 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [市政府关于印发《常熟市历史文化名城保护办法》的通知](本级/规范性文件原文/nf9dd5c0a2ef7414.txt) · [官网](https://www.suzhou.gov.cn/szsrmzf/gbzfgfxwj/202606/6258092bc2eb4f418a275406fa471c9a.shtml)
 - [市政府办公室关于印发《常熟市城市景观照明管理办法》的通知](本级/规范性文件原文/n0b0372301b533f6.txt) · [官网](https://www.changshu.gov.cn/zgcs/c100355/202412/4d8b19d3f066419ea2c7bb36d341c5d8.shtml)
 - [市政府印发《关于商品房屋起居室（厅）不得隔断出租居住的规定》的通知](本级/规范性文件原文/n776912398be1d8d.txt) · [官网](https://www.changshu.gov.cn/zgcs/c108191/202312/1092af867ad649edbd252c4fefd49648.shtml)
 - [常熟市人民政府关于调整划定常熟市禁止使用高排放非道路移动机械区域的通告](本级/规范性文件原文/n98d09fa62981728.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/4924ffb5-9ba4-44b3-9da8-f5870ca86758)
 - [常熟市人民政府办公室关于印发《常熟市城市景观照明管理办法》的通知](本级/规范性文件原文/n044ebc0ab4a77b6.txt) · [官网](https://www.suzhou.gov.cn/szsrmzf/gbzfgfxwj/202502/4f2267a6b8ee488fbb28b5d4031b7cf0.shtml)
+- [常熟市财政局等关于印发《常熟市市监领域高质量发展专项资金管理办法》的通知](本级/规范性文件原文/nbcd4e18360efb98.txt) · [官网](https://www.changshu.gov.cn/zgcs/c107457/202512/29b39155a88b421a9f752aac9cfdfc61.shtml)
 
 ## 官方来源线索
 

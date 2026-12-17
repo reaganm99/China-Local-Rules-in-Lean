@@ -9,6 +9,7 @@
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
 - [上海市普陀区人民政府关于印发《上海市普陀区房屋协议置换管理办法》的通知](本级/规范性文件原文/nf0714313f63cc15.txt) · [官网](https://service.shanghai.gov.cn/XingZhengWenDangKuJyh/XZGFDetails.aspx?docid=251204140039KnOvlq8KQDdloV3KLY4)
+- [关于印发《普陀区关于促进低保等低收入困难群体自立自强的实施办法》的通知](本级/规范性文件原文/n445cf62d03dfa4a.txt) · [官网](https://www.shanghai.gov.cn/nw12344/20251126/a8f8ef37b9a74a8090b51abbcb3a44bf.html)
 
 ## 本级官方目录与清理记录
 

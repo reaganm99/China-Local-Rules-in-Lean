@@ -9,6 +9,7 @@
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
 - [关于印发《静安区企业技术中心管理办法》的通知](本级/规范性文件原文/nd6ff5976cc3026d.txt) · [官网](https://service.shanghai.gov.cn/xingzhengwendangkujyh/XZGFDetails.aspx?docid=2607091631420kl1tXYoeAZDzWGQylG)
+- [关于印发《静安区征地养老人员管理实施办法》的通知](本级/规范性文件原文/n7041bf2f74e1d48.txt) · [官网](https://www.shanghai.gov.cn/jcsfbrkzwfw/20231121/be1e6c1fc7344b73acb581d2baf8a186.html)
 
 ## 本级官方目录与清理记录
 

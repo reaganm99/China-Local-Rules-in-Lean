@@ -9,6 +9,8 @@
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
 - [洋规〔2017〕009—县政府003关于加强城区车辆停放管理的通告](本级/规范性文件原文/n9cda76ada3e1858.txt) · [官网](https://www.yangxian.gov.cn/yxzf/yxzwgk/zfwj/gfxwj/201708/44df6a0aca8f4c839ab209256ffdad80.shtml) · 历史文件
+- [洋规〔2024〕001—县政府001关于印发洋县烟花爆竹燃放管理规定的通知](本级/规范性文件原文/n99d4f276315c524.txt) · [官网](https://www.yangxian.gov.cn/yxzf/yxzwgk/zfwj/gfxwj/202406/92ab4eaaa79743fe8c6b4d2d378f1051.shtml)
+- [洋规〔2024〕004-县政府003关于印发洋县地下强弱电管网建设运营管理办法的通知](本级/规范性文件原文/n24c474498d3fc00.txt) · [官网](https://www.yangxian.gov.cn/yxzf/yxzwgk/zfwj/gfxwj/202405/ec86276c26bc4c76bd736056a4a07df1.shtml)
 
 | 地名 | 类别 | 代码 | 其他规范性文件（含下级） | 线索（含下级） | Lean 模型（含下级） |
 |---|---|---|---:|---:|---:|

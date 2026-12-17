@@ -8,6 +8,7 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [关于废止规范性文件《青浦区公共租赁住房管理实施办法》的通知](本级/规范性文件原文/nb7789cea62e3e4d.txt) · [官网](https://service.shanghai.gov.cn/XingZhengWenDangKuJyh/XZGFDetails.aspx?docid=2607290942462nhwL65G3NEenAWwP78)
 - [关于青浦区促进对口地区劳动力转移就业的实施意见](本级/规范性文件原文/n7417c248aafa88a.txt) · [官网](https://service.shanghai.gov.cn/XingZhengWenDangKuJyh/XZGFDetails.aspx?docid=251223144504sLOvWDqyWdy7pPjS8Pv)
 
 ## 本级官方目录与清理记录

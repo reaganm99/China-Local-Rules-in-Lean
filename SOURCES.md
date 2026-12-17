@@ -25,6 +25,8 @@
 
 ## 规章增补与其他规范性文件
 
+网站留存页有时将导航、相关解读、下载链接或空白反馈表合并到文件前后。逐件核清正文边界后，按原序保留正式文本和随文附件，在复核依据中说明提取范围。摘要按归档的 UTF-8 正文计算。收录一份带清理目录的正式决定或通知只计一份，附件所列各件须另行取得正文、复核后才计入。
+
 补充底本为 [Lexifina 固定归档](https://github.com/lexifina/china-law/tree/bf1839aec685098259e5c93569ad2a18651d14b8)。该项目的目录及元数据采用 [CC0 1.0](https://github.com/lexifina/china-law/blob/bf1839aec685098259e5c93569ad2a18651d14b8/LICENSE)，文件正文来源另见各件官网。按归属修正路径，删除元数据和 Markdown 标题层，保留正文。提取文本不保证原件排版及附件完整。
 
 - [青海省增补清单](data/规章清单/增补/63.csv)来自海南藏族自治州政府规章栏目。对照[草原管理办法](https://www.hainanzhou.gov.cn/zwgk/zc/gz/content_2205976)及[气象灾害防御办法](https://www.hainanzhou.gov.cn/zwgk/zc/gz/content_400016124)两份公布文本，按序拼接 31 条及 28 条，补入 59 条。上文主来源及补充来源的数量为增补前的统计。

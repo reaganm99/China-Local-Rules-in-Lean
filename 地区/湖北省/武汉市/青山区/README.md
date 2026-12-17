@@ -9,6 +9,7 @@
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
 - [区人民政府关于印发青山区（化工区）公益普惠性幼儿园管理办法的通知](本级/规范性文件原文/n43863afcdaba77a.txt) · [官网](https://www.qingshan.gov.cn/zfxxgk/zc/gfxwj_38443/202011/t20201123_1516624.shtml)
+- [区人民政府办公室关于印发《武汉市青山区关于支持科技创新发展的实施细则》的通知](本级/规范性文件原文/nfa0035edb03f04b.txt) · [官网](https://www.qingshan.gov.cn/zfxxgk/zc/gfxwj_38443/202104/t20210422_1673400.shtml) · [宣布失效](https://www.qingshan.gov.cn/zfxxgk/zc/gfxwj_38443/202111/t20211101_1824488.shtml)
 
 ## 本级官方目录与清理记录
 

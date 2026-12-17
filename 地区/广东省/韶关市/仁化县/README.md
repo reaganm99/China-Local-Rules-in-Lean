@@ -9,6 +9,7 @@
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
 - [《仁化县市政消火栓管理办法》（仁府规〔2023〕2号）](本级/规范性文件原文/n13f0c5d4cce41ac.txt) · [官网](https://www.sgrh.gov.cn/gkmlpt/content/2/2559/post_2559836.html)
+- [《仁化县政府投资管理办法》（仁府规〔2024〕4号）](本级/规范性文件原文/n9b7ef2bc75d9479.txt) · [官网](https://www.sgrh.gov.cn/zwgk/zcfg/content/post_2709858.html)
 
 ## 本级官方目录与清理记录
 

@@ -8,7 +8,14 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [通城管规〔2024〕1号通海县城市管理局关于印发《通海县城市建成区临街遮阳（雨）蓬管理办法》的通知](本级/规范性文件原文/ne87137a5d66d087.txt) · [官网](https://tonghai.gov.cn/th/xzgfxwj1208thxzf/20240223/1516618.html) · [已废止](https://www.tonghai.gov.cn/thxzfxxgk/yfzdgfxwjmlthxzfbgs/20261029/1313489.html)
 - [通政规〔2024〕7号通海县人民政府关于印发通海县杞麓湖湖滨生态廊道管理规定（试行）的通知](本级/规范性文件原文/n09e4562776db5ea.txt) · [官网](https://www.tonghai.gov.cn/thxzfxxgk/xxgfxwjmlthxzfbgs/20241015/1560864.html)
+- [通政规〔2025〕1号通海县人民政府关于印发通海县畜禽养殖管理办法（试行）的通知](本级/规范性文件原文/nbeaddd353f08728.txt) · [官网](https://www.tonghai.gov.cn/th/xzgfxwj1208thxzf/20250520/1600338.html)
+
+## 本级官方目录与清理记录
+
+- [通海县人民政府现行有效行政规范性文件目录](https://www.tonghai.gov.cn/thxzfxxgk/xxgfxwjmlthxzfbgs/20260103/1313486.html)
+  - 通海县人民政府办公室门户公布现行目录，逐项列题名、规范性文件类别和文号，为该网页时点汇编，后续已有废止变动。
 
 | 地名 | 类别 | 代码 | 其他规范性文件（含下级） | 线索（含下级） | Lean 模型（含下级） |
 |---|---|---|---:|---:|---:|

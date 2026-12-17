@@ -8,6 +8,7 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [关于调整阳山县公办幼儿园收费标准的通知](本级/规范性文件原文/n11a02baa1404a94.txt) · [官网](https://www.yangshan.gov.cn/xxgk/fgwj/gfxwj/content/post_1457617.html) · 原定期限届满
 - [阳山县人民政府关于印发阳山县城镇垃圾处理费收费管理规定的通知](本级/规范性文件原文/n40b6023da21e6d0.txt) · [官网](https://www.yangshan.gov.cn/xxgk/fgwj/gfxwj/content/post_1554891.html)
 
 ## 本级官方目录与清理记录

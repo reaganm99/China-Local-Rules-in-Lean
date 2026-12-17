@@ -9,6 +9,9 @@
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
 - [英德市人民政府关于印发英德市拥军优属实施办法的通知](本级/规范性文件原文/n9c273942470294d.txt) · [官网](https://www.yingde.gov.cn/zwgk/fggw/gfxwj/content/post_1817982.html)
+- [英德市人民政府办公室关于印发英德市生活垃圾处理收费标准调整方案的通知](本级/规范性文件原文/ne44f0a5dc97ea0c.txt) · [官网](https://www.yingde.gov.cn/zwgk/fggw/gfxwj/content/post_1695276.html)
+- [英德市人民政府办公室关于印发英德市病媒生物预防控制工作管理办法的通知](本级/规范性文件原文/nddd76da73ac53c8.txt) · [官网](https://www.yingde.gov.cn/zwgk/fggw/gfxwj/content/post_1660302.html)
+- [英德市老年人、优抚对象、残疾人优惠乘坐公共汽车服务及财政补贴办法](本级/规范性文件原文/n6c51189cb6a6d1f.txt) · [官网](https://www.yingde.gov.cn/zwgk/fggw/zfwj/content/post_1474335.html)
 
 ## 本级官方目录与清理记录
 

@@ -9,6 +9,8 @@
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
 - [关于印发《浦东新区商务高质量发展专项资金使用管理办法》的通知](本级/规范性文件原文/n6c0f337498fbbf3.txt) · [官网](https://service.shanghai.gov.cn/xingzhengwendangkujyh/XZGFDetails.aspx?docid=250715145538DXr5HQu9HGyfD7C0kMu)
+- [关于延长《浦东新区促进无人驾驶装备创新应用若干规定实施细则》有效期的通知](本级/规范性文件原文/n2e4191ed3afa0ef.txt) · [官网](https://www.pudong.gov.cn/zwgk/014020/2026/43/351065.html)
+- [浦东新区企业研发机构认定管理办法](本级/规范性文件原文/n36f8567af5f77cd.txt) · [官网](https://www.pudong.gov.cn/zwgk/gfxwj-kjwzcwj/2025/232/344525.html)
 
 ## 本级官方目录与清理记录
 

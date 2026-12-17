@@ -9,6 +9,8 @@
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
 - [广州南沙开发区管委会办公室广州市南沙区人民政府办公室关于印发广州市南沙区促进旅游产业高质量发展扶持办法的通知](本级/规范性文件原文/n7e80e23f3fa082b.txt) · [官网](https://www.gzns.gov.cn/zwgk/zcwjjjd/zcwj/content/post_10801722.html)
+- [广州南沙开发区管委会办公室广州市南沙区人民政府办公室关于延续实施穗南开管办规〔2020〕3号文件的通知](本级/规范性文件原文/n7eaeab6e2b19153.txt) · [官网](https://www.gzns.gov.cn/zwgk/zcwjjjd/zcwj/content/mpost_10510016.html) · 原页标注失效
+- [广州南沙开发区管理委员会广州市南沙区人民政府关于废止穗南开管规〔2019〕1号文件的通知](本级/规范性文件原文/nd7fc77ba74de348.txt) · [官网](https://www.gzns.gov.cn/zwgk/zcwjjjd/zcwj/content/post_10510067.html)
 
 ## 本级官方目录与清理记录
 
