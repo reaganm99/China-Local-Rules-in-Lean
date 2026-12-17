@@ -10,7 +10,7 @@
 
 - [太仓市人民政府关于调整国Ⅲ及以下排放标准柴油货车限制通行的通告](本级/规范性文件原文/ndca65ccf3caadde.txt) · [官网](https://www.taicang.gov.cn/taicang/zfwj/202312/85735cad669442afafddf8b329f4a05a.shtml)
 - [市政府关于印发《太仓市城市绿线管理实施细则（修订）》的通知](本级/规范性文件原文/n0e07d3d2734ea17.txt) · [官网](https://www.taicang.gov.cn/taicang/zfwj/202605/ab97801d614d40488860306c74d7b866.shtml)
-- [市政府印发《关于贯彻落实〈苏州市户籍准入登记管理办法〉的实施意见》的通知](本级/规范性文件原文/nef78409221fa742.txt) · [官网](https://www.taicang.gov.cn/taicang/zfwj/202304/421f4ee49ceb40ca8c1251709514d33e.shtml) · 历史文件
+- [市政府印发《关于贯彻落实〈苏州市户籍准入登记管理办法〉的实施意见》的通知](本级/规范性文件原文/nef78409221fa742.txt) · [官网](https://www.taicang.gov.cn/taicang/zfwj/202304/421f4ee49ceb40ca8c1251709514d33e.shtml) · 原定期限届满
 
 ## 本级官方目录与清理记录
 

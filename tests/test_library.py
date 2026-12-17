@@ -2,7 +2,7 @@ import unittest
 import re
 from collections import Counter
 from scripts.catalog import ROOT, regions
-from scripts.library import Library, official, read
+from scripts.library import Library, official, read, status_note
 from scripts.counties import directories
 
 
@@ -76,6 +76,14 @@ class TestArchive(unittest.TestCase):
             c = self.paths[('江苏省','苏州市',city)]
             self.assertIn(c, cities)
             self.assertTrue(self.lib.norms[c])
+
+    def test_later_decisions(self):
+        for key, label in [('nedb8cd3d36b4f4d','已废止'), ('n35c7d8b24b82c80','宣布失效'),
+                           ('n0d77075a7ab0969','已有修改')]:
+            row = self.lib.proof[key]
+            self.assertTrue(official(row['后续效力依据']))
+            self.assertIn(f"[{label}]({row['后续效力依据']})", status_note(row))
+        self.assertIn('原定期限届满',status_note(self.lib.proof['nef78409221fa742']))
 
     def test_source_validation(self):
         self.assertTrue(official('https://www.gov.cn/zhengce/'))

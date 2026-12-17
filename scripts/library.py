@@ -27,8 +27,11 @@ def location(node):
 
 
 def status_note(r):
+    change = r['后续变动']
     if r['后续效力依据']:
-        return ' · '+link('已废止', r['后续效力依据'])
+        return ' · '+link(change, r['后续效力依据'])
+    if change:
+        return ' · '+change
     return ' · 历史文件' if '历史文件' in r['复核依据'] else ''
 
 
@@ -79,6 +82,10 @@ class Library:
         for r in read(root/'data/规范性文件复核.csv'):
             code,key = r['地区代码'],r['编号']
             node = nodes[code]
+            change = r['后续变动']
+            if (change not in ('', '已废止', '宣布失效', '已有修改', '原定期限届满', '原页标注期限届满')
+                    or bool(r['后续效力依据']) != (change in ('已废止', '宣布失效', '已有修改'))):
+                raise ValueError(('后续变动与依据不符',key))
             if (not re.fullmatch(r'n[0-9a-f]{15}',key) or key in self.proof or
                     key != 'n'+sha256(r['上游相对路径'].encode()).hexdigest()[:15] or
                     (r['后续效力依据'] and not official(r['后续效力依据'])) or
@@ -187,7 +194,8 @@ class Library:
         counts = Counter(self.nodes[k]['level'] for k,v in self.norms.items() for r in v)
         rows = ['# 其他规范性文件正文', '', '[首页](README.md) · [地区索引](地区/README.md) · [复核记录](data/规范性文件复核.csv) · [资料来源](SOURCES.md)', '',
                 f"共 {len(self.proof)} 份，地级 {counts[2]} 份、县级 {counts[3]} 份、乡镇和街道 {counts[4]} 份。按制定机关地区归档。点击题名查看本地文本。", '',
-                '本批核对了正式文件的来源、类别与内容，并筛查个人信息。上游文本可能压缩换行或脱离公报版式。入库不代表当前有效，也不表示整份已完成形式化。', '']
+                '本批核对了正式文件的来源、类别与内容，并筛查个人信息。上游文本可能压缩换行或脱离公报版式。入库不代表当前有效，也不表示整份已完成形式化。', '',
+                '已查到的废止、宣布失效和修改决定可从状态链接打开。原定期限届满仅表示已过文本载明的期限，续期或重新公布情况须另查。原件保留发布时的文字。', '']
         for level,title in [(4,'乡镇与街道'),(3,'县级'),(2,'地级')]:
             rows += ['## '+title,'','| 地区 | 类别 | 题名与正文 | 适用事项 | 出处 |','|---|---|---|---|---|']
             for code in sorted(self.norms):
