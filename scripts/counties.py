@@ -53,8 +53,14 @@ def county_pages(nodes, lib, sources, put):
 
     headings = ['| 类别 | 单位总数 | 已有正文 | 正文待补 | 正文份数 | 已登记目录入口的单位 |',
                 '|---|---:|---:|---:|---:|---:|']
+    provinces_with_text = sum(any(lib.norms[c] for c in cc) for cc in groups.values())
+    provinces_with_sources = sum(any(sources.get(c) for c in cc) for cc in groups.values())
+    text_only = sum(bool(lib.norms[c]) and not sources.get(c) for c in codes)
+    dirs_only = sum(bool(sources.get(c)) and not lib.norms[c] for c in codes)
+    both = sum(bool(lib.norms[c]) and bool(sources.get(c)) for c in codes)
     index = ['# 全国区县规范性文件索引', '',
              '[首页](README.md) · [全部县级市](县级市.md) · [逐地统计表](data/区县覆盖.csv) · [官方目录与适用范围](data/区县官方目录.csv) · [正文清单](规范性文件.md#县级)', '',
+             f'已收正文涉及 {provinces_with_text} 个省级地区，目录入口涉及 {provinces_with_sources} 个省级地区。其中 {both} 个县级单位既有正文又有目录入口，{text_only} 个已有正文但待补目录入口，{dirs_only} 个已登记目录入口但待补正文。', '',
              '按制定机关所在层级统计。点省名查看每个区县的正文、官方目录入口及线索。点地区名可读本级文件并核对出处。', '',
              '仅计已通过文种和隐私复核的县级正文，含历史文件。省市文件、乡镇和街道文件均不计入。目录入口含清理决定、备案目录和上级政府指向的专栏，可能只覆盖特定年份、机关或事项。栏目、线索和正文可能重合，不能相加。', '',
              '“正文待补”表示库内尚无该地区的复核正文。已有正文也可能缺件。表中地区数以本库区划快照为准，不能推算全国文件总量或现行有效数量。', '',
