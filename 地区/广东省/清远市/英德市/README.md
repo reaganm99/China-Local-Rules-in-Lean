@@ -11,6 +11,7 @@
 - [英德市人民政府关于印发英德市公安机关警务辅助人员管理办法的通知](本级/规范性文件原文/necde764c477d3ec.txt) · [官网](https://www.yingde.gov.cn/zwgk/fggw/gfxwj/content/post_1649241.html)
 - [英德市人民政府关于印发英德市拥军优属实施办法的通知](本级/规范性文件原文/n9c273942470294d.txt) · [官网](https://www.yingde.gov.cn/zwgk/fggw/gfxwj/content/post_1817982.html)
 - [英德市人民政府关于废止《印发英德市灯光夜景与管理规定的通知》的通知](本级/规范性文件原文/n935e34144c0373f.txt) · [官网](http://www.yingde.gov.cn/gkmlpt/content/1/1844/post_1844736.html)
+- [英德市人民政府关于行政规范性文件清理结果的通告](本级/规范性文件原文/n8e811a12b2def57.txt) · [官网](https://www.yingde.gov.cn/zwgk/fggw/gfxwj/content/post_1675671.html)
 - [英德市人民政府办公室关于印发英德市“双百工程”社工薪酬方案的通知](本级/规范性文件原文/n39124dac46cbeca.txt) · [官网](http://www.yingde.gov.cn/gkmlpt/content/1/1894/post_1894770.html)
 - [英德市人民政府办公室关于印发英德市乡镇渡口渡船运行管理实施方案的通知](本级/规范性文件原文/n6dd771b25c63b26.txt) · [官网](http://www.yingde.gov.cn/gkmlpt/content/1/1948/post_1948655.html)
 - [英德市人民政府办公室关于印发英德市人民政府法律顾问管理办法的通知](本级/规范性文件原文/nbfcc7345cf38e0d.txt) · [官网](https://www.yingde.gov.cn/zwgk/fggw/zfwj/content/post_1322618.html) · 原定期限届满

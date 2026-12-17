@@ -9,6 +9,7 @@
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
 - [上海市崇明区人民政府关于印发本区征收集体土地房屋补偿安置面积认定办法（试行）的通知](本级/规范性文件原文/n74a6125793f0081.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=2511251058380hpzpBkouMKm1NY3b10&type=xzgfxwj)
+- [上海市崇明区烟草专卖局关于印发上海市崇明区烟草制品零售点合理布局规定的通知](本级/规范性文件原文/n97d3156aebc6aea.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=260522141442GflZ2CNfTiqIp80nvr6&type=xzgfxwj)
 - [关于修订《上海市崇明区征收安置住房建设管理实施细则》的通知](本级/规范性文件原文/nfc8cc280b84a48d.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=2512191419232s6FSaJHCfHXXyoTkty&type=xzgfxwj)
 - [关于印发《上海市崇明区公共数据管理办法（试行）》的通知](本级/规范性文件原文/n901fd703331fd67.txt) · [官网](https://www.shcm.gov.cn/govxxgk/qzwfwb/2025-11-13/c62f16a4-d2d5-402b-9e37-c1c870387c2e.html)
 - [关于印发《上海市崇明区政府投资小型建设工程项目管理办法》的通知](本级/规范性文件原文/n7a88577a714c97f.txt) · [官网](https://service.shanghai.gov.cn/XingZhengWenDangKuJyh/XZGFDetails.aspx?docid=2607230937347wPeTRRefJYlg4fFIXi)

@@ -13,6 +13,7 @@
 - [会昌县人民政府办公室关于印发《会昌县广场管理规定》的通知](本级/规范性文件原文/ne0ac0347888090f.txt) · [官网](https://www.huichang.gov.cn/hcxxxgk/hc2684/202312/6126cab5fde64c93b9b7a765dddeb774.shtml)
 - [会昌县人民政府办公室关于印发《会昌县生活垃圾处理费征收管理办法》的通知](本级/规范性文件原文/n478a0460e9e4774.txt) · [官网](https://www.huichang.gov.cn/hcxxxgk/hc2684/202605/67b6882dd14c4fc59d0123dbb7df3da6.shtml)
 - [会昌县人民政府办公室关于印发《会昌县病死畜禽和病害畜禽产品无害化处理管理办法》的通知](本级/规范性文件原文/n72b116f1267615c.txt) · [官网](https://www.huichang.gov.cn/hcxxxgk/hc2684/202510/e3124abed7384a5f93c9eb89f63301f0.shtml)
+- [会昌县人民政府办公室关于印发《会昌桔柚国家地理标志产品保护管理办法》的通知](本级/规范性文件原文/n7144d7aea323a1a.txt) · [官网](https://www.huichang.gov.cn/hcxxxgk/hc2684/202312/fcfa080f3c80411d91ee2d3a3da0c51a.shtml)
 
 ## 本级官方目录与清理记录
 

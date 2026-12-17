@@ -8,9 +8,13 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [上海市黄浦区临时设摊实施意见](本级/规范性文件原文/nea155d23f4a5f78.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=2602261605523OyuhR73Ft7mKl6Nr11&type=xzgfxwj)
 - [关于印发《黄浦区中小微企业贷款贴息支持办法》的通知](本级/规范性文件原文/n5f0b776d78cf80a.txt) · [官网](https://service.shanghai.gov.cn/xingzhengwendangkujyh/XZGFDetails.aspx?docid=26060915002407VLF1SSUGNWnevAumr)
+- [关于黄浦区商办楼宇在一定时期内功能兼容转换项目审批流程的实施办法](本级/规范性文件原文/n6b7422e60c09f5f.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=260521161541PusXePsBysWuJsZdCro&type=xzgfxwj)
 - [黄浦区关于优化和加强投资促进工作推动法律服务业高质量发展的实施办法](本级/规范性文件原文/ne576796e580b01b.txt) · [官网](https://www.shanghai.gov.cn/nw12344/20250107/6f4da87f404649ae9116b45133d5cd49.html)
+- [黄浦区关于保障“菜篮子”供应及价格稳定资金管理办法](本级/规范性文件原文/nc3dbffbeb7c4472.txt) · [官网](https://www.shanghai.gov.cn/nw12344/20250710/f4920b02e403427e8d5905beb5c14434.html)
 - [黄浦区历史风貌保护项目实施主体公开遴选操作细则](本级/规范性文件原文/n7576080a7808996.txt) · [官网](https://www.shanghai.gov.cn/nw12344/20250307/8710148d337a4fe2bccfe7e89e9d3106.html)
+- [黄浦区外摆位实施意见](本级/规范性文件原文/ne148f1377eab303.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=260714114206M0xX88qOWUKgR3EKdr9&type=xzgfxwj)
 - [黄浦区贯彻执行〈上海市国有土地上房屋征收与补偿实施细则〉的若干意见](本级/规范性文件原文/ne0206b6af622ca6.txt) · [官网](https://service.shanghai.gov.cn/xingzhengwendangkujyh/XZGFDetails.aspx?docid=261010150003PTDNZuBTThfvVX6TGc9)
 
 ## 本级官方目录与清理记录

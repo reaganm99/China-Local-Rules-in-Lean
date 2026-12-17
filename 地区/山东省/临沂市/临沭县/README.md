@@ -11,6 +11,7 @@
 - [临沭县人民政府关于印发《临沭县城市绿化管理办法》的通知](本级/规范性文件原文/n4305bee91afd083.txt) · [官网](https://www.linshu.gov.cn/info/3179/267944.htm)
 - [临沭县人民政府办公室关于印发《临沭县城市基础设施配套费征收使用管理办法》的通知](本级/规范性文件原文/nf400e176dc95338.txt) · [官网](https://www.linshu.gov.cn/info/3179/255335.htm)
 - [临沭县人民政府办公室关于印发《临沭县城市基础设施配套费征收使用管理暂行办法》的通知](本级/规范性文件原文/n52244b369c770c0.txt) · [官网](https://www.linshu.gov.cn/info/3179/210323.htm) · 原定期限届满
+- [临沭县人民政府办公室关于印发《临沭县新兴产业引导基金管理暂行办法》的通知](本级/规范性文件原文/n07771867704027d.txt) · [官网](https://www.linshu.gov.cn/info/5384/252781.htm) · [已废止](https://www.linshu.gov.cn/info/3851/177217.htm)
 - [临沭县人民政府办公室关于印发《临沭县首席技师选拔管理办法》的通知](本级/规范性文件原文/n3cede6374c9b13a.txt) · [官网](https://www.linshu.gov.cn/info/3179/210302.htm) · [已废止](https://www.linshu.gov.cn/info/5384/247816.htm)
 - [临沭县人民政府办公室关于印发《临沭和谐使者选拔管理暂行办法》的通知](本级/规范性文件原文/ncc9319c99ccc4ff.txt) · [官网](https://www.linshu.gov.cn/info/3179/210283.htm) · [已废止](https://www.linshu.gov.cn/info/5384/252038.htm)
 - [临沭县人民政府办公室关于印发临沭县新型职业农民资格认定管理暂行办法的通知](本级/规范性文件原文/n9e89339b388e38b.txt) · [官网](https://www.linshu.gov.cn/info/3179/210329.htm) · 原定期限届满

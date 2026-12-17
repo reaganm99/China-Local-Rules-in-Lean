@@ -9,6 +9,8 @@
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
 - [余府办发〔2019〕3号大余县人民政府办公室关于印发大余县现役军人立功受奖奖励办法的通知](本级/规范性文件原文/n48e3bee4c967e53.txt) · [官网](https://www.jxdy.gov.cn/dyxxxgk/c100161/202210/c44949601d564145ab7b95e6c59c2485.shtml) · [延长有效期](https://www.jxdy.gov.cn/dyxxxgk/wjxgfzqk/202512/dd5ad020003f40e8aa69001a0f39b443.shtml)
+- [余府办发〔2020〕7号大余县人民政府办公室关于印发大余县企业家参与涉企政策制定暂行办法的通知](本级/规范性文件原文/nf685b15e5b05d84.txt) · [官网](https://www.jxdy.gov.cn/dyxxxgk/c100161/202409/48a366df9ee74b178ec26a7f502c5636.shtml) · [延长有效期](https://www.jxdy.gov.cn/dyxxxgk/c100161/202512/2e0672aa0da64d3c9585834d8da085b3.shtml)
+- [余府办字〔2017〕158号大余县人民政府办公室关于印发大余县机动车停放服务收费管理办法（试行）的通知](本级/规范性文件原文/n07737defec76463.txt) · [官网](https://www.jxdy.gov.cn/dyxxxgk/xzfwj/201708/6e03e0d564e44c8f99cba79fc1e522c9.shtml) · [已有修改](https://www.jxdy.gov.cn/dyxxxgk/c100161/202512/2e0672aa0da64d3c9585834d8da085b3.shtml)
 - [余府办字〔2018〕147号大余县人民政府办公室关于印发大余县禁限放烟花爆竹管理规定的通知](本级/规范性文件原文/n5c7256bb9c22492.txt) · [官网](https://www.jxdy.gov.cn/dyxxxgk/c100161/202210/11633d30f9b8405db631f7da61615436.shtml) · [已有修改](https://www.jxdy.gov.cn/dyxxxgk/c100161/202609/e674541f3c78447cb8a79fb80f416b72.shtml)
 - [余府办字〔2018〕86号大余县人民政府办公室关于印发大余县城市生活垃圾处理费征收、使用和管理办法的通知](本级/规范性文件原文/n911d803ae8f21fd.txt) · [官网](https://www.jxdy.gov.cn/dyxxxgk/c100161/202210/cd956d08fb514e38b6bb42974307830e.shtml) · [已有修改](https://www.jxdy.gov.cn/dyxxxgk/c100161/202512/2e0672aa0da64d3c9585834d8da085b3.shtml)
 - [余府办字〔2024〕45号关于印发大余县支持食品小作坊集中加工区创建工作若干措施的通知](本级/规范性文件原文/ne8f8d0ee25d84d9.txt) · [官网](https://www.jxdy.gov.cn/dyxxxgk/c100161/202412/d4b3432d27394e84ac7346cbc81339cc.shtml)

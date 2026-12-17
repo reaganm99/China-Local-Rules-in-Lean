@@ -42,6 +42,17 @@ class TestArchive(unittest.TestCase):
         self.assertTrue(self.lib.proof['nedb8cd3d36b4f4d']['后续效力依据'])
         self.assertTrue(all('通过'==r['隐私复核'] for r in self.lib.proof.values()))
 
+    def test_alternate_editions(self):
+        copies = list(read(ROOT/'data/同版来源.csv'))
+        self.assertTrue(copies)
+        self.assertEqual(sum(map(len,self.lib.alternates.values())), len(copies))
+        for row in copies:
+            primary = self.lib.proof[row['主件编号']]
+            self.assertEqual(primary['地区代码'], row['地区代码'])
+            self.assertNotIn(row['编号'], self.lib.proof)
+            self.assertNotEqual(primary['正文SHA256'], row['正文SHA256'])
+            self.assertIn(row, self.lib.alternates[primary['编号']])
+
     def test_counties(self):
         records = list(read(ROOT/'data/区县覆盖.csv'))
         codes = {k for k,n in self.nodes.items() if n['level']==3}

@@ -14,6 +14,8 @@
 - [无锡市江阴市病死生猪和病害猪产品无害化处理管理办法](本级/规范性文件原文/n65d3a42f91590ce.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/08ade084-b1d7-44cc-ab2c-831597931f42)
 - [无锡市江阴市科技创新专项资金（知识产权推进计划）管理办法](本级/规范性文件原文/n3bc0a2662e6cd62.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/113583e1-48f3-47a1-ad8b-170f81ad90b9)
 - [无锡市江阴市重大行政决策和规范性文件后评估办法](本级/规范性文件原文/n2b7a54c19b1fa3f.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/f15ebd66-7920-4597-acc4-396ba5db2d50)
+- [江阴市“公建民营”“民建民营”“民建公办”幼儿园建设管理办法（试行）](本级/规范性文件原文/n63e7231daa93a87.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/39c4bb91-8194-433e-842c-239a5df54d37)
+- [江阴市人民政府关于公布文件专项清理结果的决定](本级/规范性文件原文/n352dccad9f0c0ce.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/0fa97711-69ec-47bf-accb-9c9bab813957)
 - [江阴市人民政府关于印发《关于确定江阴市禁止燃放烟花爆竹区域的公告》的通知](本级/规范性文件原文/nedb8cd3d36b4f4d.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/dffdc9c1-69fe-4236-85ad-8cb5ca41fccb) · [已废止](https://www.jiangyin.gov.cn/doc/2024/02/23/1210212.shtml)
 - [江阴市人民政府关于印发《江阴市国有土地上住宅房屋征收补偿最低标准制度》的通知](本级/规范性文件原文/n0dbb1fd659150e4.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/eb5c4df8-adc3-4294-b34e-2e47bb7cc720)
 - [江阴市人民政府关于废止《关于进一步促进上市公司高质量发展的实施意见》的决定](本级/规范性文件原文/na86778dc20a9f62.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/f3916674-6af9-4db2-a84b-189cabe8d412)

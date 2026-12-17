@@ -8,9 +8,11 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [关于印发《龙南市2026年粮油生产奖补政策实施办法》的通知](本级/规范性文件原文/n52714f194963445.txt) · [官网](https://www.jxln.gov.cn/lnxxxgk/gfxwjn/202605/88d3623f9d8e46d093e20e5ae27fc311.shtml)
 - [关于印发《龙南市农村公益性公墓管理办法（试行）》的通知](本级/规范性文件原文/n5c666ae81f664eb.txt) · [官网](https://www.jxln.gov.cn/lnxxxgk/gfxwjn/202604/290c9938d317413889d5dc9d168b031e.shtml)
 - [关于印发《龙南市城乡居民基本养老保险丧葬补助金实施办法》的通知](本级/规范性文件原文/n1dcca6da1b667c5.txt) · [官网](https://www.jxln.gov.cn/lnxxxgk/gfxwjn/202410/296b62897f4a4afcb76b81249b04044a.shtml)
 - [关于印发《龙南市林业经营收益权登记管理办法（试行）》的通知(龙府办字〔2025〕2号)](本级/规范性文件原文/n5e17584c9e7fa32.txt) · [官网](https://www.jxln.gov.cn/lnxxxgk/gfxwjn/202604/881e897326eb497d9c8ec61ffe3a212e.shtml)
+- [龙南市市长质量奖评审管理办法](本级/规范性文件原文/n6cde220ff069f9d.txt) · [官网](https://www.jxln.gov.cn/lnxxxgk/gfxwjn/202308/eb22fb8cbffa47d5b90ec04e478086af.shtml)
 
 ## 本级官方目录与清理记录
 

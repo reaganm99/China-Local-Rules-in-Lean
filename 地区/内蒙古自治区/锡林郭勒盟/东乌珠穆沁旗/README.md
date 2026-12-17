@@ -8,6 +8,7 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [东乌旗人民政府办公室关于印发《东乌旗牧区饮水安全工程运行管理办法》的通知](本级/规范性文件原文/n40cdc94491a2da0.txt) · [官网](https://www.dwq.gov.cn/dwq/zwgk/zfxxgkzl/fdzdgknr/xzgfxwj/nmylysl/2024102117302415372/index.html)
 - [东乌旗人民政府办公室关于印发《东乌珠穆沁旗关于扶持和促进中医药(蒙医药)事业发展的若干意见(修订版)》的通知](本级/规范性文件原文/na77f4e76a0e2a23.txt) · [官网](https://www.dwq.gov.cn/dwq/zwgk/zfxxgkzl/fdzdgknr/xzgfxwj/zhzw/2024053113495349662/index.html)
 - [东乌旗人民政府办公室关于印发《东乌珠穆沁旗天然打草场管理办法》的通知](本级/规范性文件原文/nb9d554cddd7f7bc.txt) · [官网](https://www.dwq.gov.cn/dwq/zwgk/zfxxgkzl/fdzdgknr/xzgfxwj/nmylysl/2024051410154595953/index.html)
 - [东乌旗人民政府办公室关于印发《东乌珠穆沁旗惠民殡葬政策实施细则》的通知](本级/规范性文件原文/n4f07f6221e2397e.txt) · [官网](https://www.dwq.gov.cn/dwq/zwgk/zfxxgkzl/fdzdgknr/xzgfxwj/mzxczx/2025072210192829792/index.html)

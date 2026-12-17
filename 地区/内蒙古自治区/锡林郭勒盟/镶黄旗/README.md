@@ -9,9 +9,12 @@
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
 - [关于印发《镶黄旗城镇公共租赁住房管理实施细则》的通知](本级/规范性文件原文/n7c054bec033b20d.txt) · [官网](https://www.nmxhq.gov.cn/nmxhq/zwgk/xxgk/zfxxgkml/gfxwj/zzjg/2025122915242976362/index.html)
+- [镶黄旗人民政府办公室关于印发《镶黄旗特困救助供养实施办法》的通知](本级/规范性文件原文/n5060f8d2a44b2d5.txt) · [官网](https://www.nmxhq.gov.cn/nmxhq/zwgk/xxgk/zfxxgkml/gfxwj/zzjg/2025101417285628655/index.html)
 
 ## 本级官方目录与清理记录
 
+- [镶黄旗人民政府现行有效规范性文件库](https://www.nmxhq.gov.cn/eportal/ui?pageId=f476ea425c6445b1bef7e85542a486e6)
+  - 旗政府行政规范性文件专栏，逐项列题名和文号及发文日期；第2项镶政办发〔2025〕23号。
 - [镶黄旗规范性文件的目录](https://www.nmxhq.gov.cn/nmxhq/zwgk/xxgk/zfxxgkml/gfxwj/gfxwjdml/index.html)
   - 旗政府公开栏目，分别列继续有效等清理类别，所核有效表有2件，含2025年公租房实施细则；目录不载完整正文。
 

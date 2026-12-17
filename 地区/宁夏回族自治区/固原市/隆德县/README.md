@@ -8,6 +8,7 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [关于公布隆德县征收农用地区片综合地价的通知](本级/规范性文件原文/nc8fa2583c37543b.txt) · [官网](https://www.nxld.gov.cn/xxgk/zfxxgkml/zfwj/gfxwj/202601/t20260115_5135985.html)
 - [隆德县人民政府办公室关于印发《隆德县禁止和限制燃放烟花爆竹工作方案》的通知](本级/规范性文件原文/n2439d2debdba294.txt) · [官网](https://www.nxld.gov.cn/xxgk/zfxxgkml/zfwj/gfxwj/202604/t20260402_5209058.html)
 
 ## 官方来源线索

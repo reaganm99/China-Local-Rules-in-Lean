@@ -9,6 +9,7 @@
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
 - [关于印发《杨陵区区级储备粮管理办法》的通知](本级/规范性文件原文/nbdd0b3ed965ffa4.txt) · [官网](https://www.ylq.gov.cn/zfxxgk/fdzdgknr/gkwj/gfxwj/1907002461288722434.html) · [已废止](https://www.ylq.gov.cn/zfxxgk/fdzdgknr/gkwj/gfxwj/2049423863432708097.html)
+- [关于印发杨陵区农村饮水安全工程建设运行管理办法和维修基金筹集管理实施细则的通知](本级/规范性文件原文/nd3a6b6e5e87b9d7.txt) · [官网](https://www.ylq.gov.cn/zfxxgk/fdzdgknr/gkwj/gfxwj/1907002463088078850.html)
 
 | 地名 | 类别 | 代码 | 其他规范性文件（含下级） | 线索（含下级） | Lean 模型（含下级） |
 |---|---|---|---:|---:|---:|

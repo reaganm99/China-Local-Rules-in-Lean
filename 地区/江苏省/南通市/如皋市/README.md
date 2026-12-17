@@ -10,9 +10,12 @@
 
 - [如皋市人民政府关于印发《如皋市住宅区配建养老服务用房及使用管理办法》的通知](本级/规范性文件原文/n337c86854f50b75.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/c4b397f1-eeca-4a2d-a46a-654f515fabd9)
 - [如皋市人民政府关于宣布失效一批政策文件的通知](本级/规范性文件原文/n8aa1d2cae867e5f.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/2474c431-1614-45c6-972a-67e7709d2af3)
+- [如皋市企业信用分级分类监管实施办法(试行)](本级/规范性文件原文/nffd952e40acae68.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/2979ef50-3de4-47a1-9dc2-f0c8e231784c) · 原定期限届满
+- [如皋市住房和城乡建设局关于印发《如皋市人才房票操作细则》的通知](本级/规范性文件原文/nc4476b933bebfeb.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/3eb0dd4d-1684-4a54-a5cd-bff625e02136)
 - [如皋市停车场建设和管理办法（试行）](本级/规范性文件原文/nbc351c191104cff.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/3935d02c-ad91-4fbc-aa6b-7655c056fb81)
 - [如皋市关于进一步规范住宅室内装饰装修行为的意见](本级/规范性文件原文/n5375cf5466ee869.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/32eddac8-f81b-4cdb-abb1-710f359027c5)
 - [如皋市农业农村局关于印发《如皋市犬类狂犬病定点免疫点免疫行为规范》的公告](本级/规范性文件原文/n9e93b6b00b9b7f4.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/03fe6608-9cf2-422c-8620-ca4b2b32979b)
+- [如皋市城区犬类管理暂行办法](本级/规范性文件原文/ne3dc06c8e20ec78.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/64590762-f8c9-4206-aba9-dc4d5af10295)
 - [如皋市教育局关于继续施行《如皋市义务教育阶段市直学校招生工作方案》的公告](本级/规范性文件原文/n812a2709367b7d2.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/96eff5b5-ccbc-4cc5-82a8-ec652aee2716)
 
 ## 本级官方目录与清理记录

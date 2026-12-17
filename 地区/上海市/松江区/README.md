@@ -10,7 +10,12 @@
 
 - [上海市松江区人民代表大会常务委员会讨论决定重大事项的规定](本级/规范性文件原文/n2799d80fbd66279.txt) · [官网](https://fgk.shrd.gov.cn/fgk/qrdShow?id=EACCEEC99D83485E09BE2C9F4D66FEBF&type=qrdgfxwj)
 - [上海市松江区人民政府关于印发《松江区政府质量奖管理办法》的通知](本级/规范性文件原文/nf2c5cb8ee416b1d.txt) · [官网](https://service.shanghai.gov.cn/xingzhengwendangkujyh/XZGFDetails.aspx?docid=260720142152LtrCQLvwJgb2bGMJVrs)
+- [上海市松江区农村集体经营性建设用地入市管理办法](本级/规范性文件原文/nf4439d99dad7887.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=260427141855NPC5d8xmQ6Iu62oESwG&type=xzgfxwj)
+- [仓桥水晶梨地理标志产品保护管理办法](本级/规范性文件原文/n5af80296b18a422.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=2508040920448vplCipF12MBso12ymT&type=xzgfxwj)
 - [关于印发《‌松江区科普基地管理办法》的通知](本级/规范性文件原文/n23ad7b7b4a68aa5.txt) · [官网](https://www.songjiang.gov.cn/govxxgk/SHSJ6/2025-07-09/fb525a39-ba0f-4a66-86a0-e8842675552c.html)
+- [关于财政支持金融服务模式创新赋能科技型中小企业高质量发展的实施办法](本级/规范性文件原文/nbf42ece6b08f27c.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=2508211335559tPzrG61z2Ke3o8GuKJ&type=xzgfxwj)
+- [松江区人民政府关于本区国有土地上房屋征收与补偿相关标准的决定](本级/规范性文件原文/n353290c58a39790.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=250804104213Matx1eS1nHTRsUqjblJ&type=xzgfxwj)
+- [松江大米地理标志产品保护管理办法](本级/规范性文件原文/ned13a5ae669049d.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=250804100453ajWNcat9w1feREWdpai&type=xzgfxwj)
 
 ## 本级官方目录与清理记录
 

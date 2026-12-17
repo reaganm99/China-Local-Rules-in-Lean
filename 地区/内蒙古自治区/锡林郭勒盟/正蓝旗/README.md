@@ -8,6 +8,7 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [关于印发《正蓝旗最低生活保障家庭认定实施办法》的通知](本级/规范性文件原文/n4f682d7e006e7f9.txt) · [官网](https://www.zlq.gov.cn/zlq/zwgk/zfxxgkzl/fdzdgknr/xzgfxwj/qt/2023101309541983277/index.shtml)
 - [关于印发《正蓝旗老年人照顾服务优待实施细则》的通知](本级/规范性文件原文/n8d2665298637d76.txt) · [官网](https://www.zlq.gov.cn/zlq/zwgk/zfxxgkzl/fdzdgknr/xzgfxwj/qt/2023050609162731297/index.shtml)
 
 ## 本级官方目录与清理记录

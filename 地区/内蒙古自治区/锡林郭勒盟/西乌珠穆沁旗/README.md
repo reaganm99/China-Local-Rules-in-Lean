@@ -9,6 +9,7 @@
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
 - [关于印发《西乌珠穆沁旗住宅小区物业服务企业考核奖励办法(试行)》的通知](本级/规范性文件原文/n0d7ee5acf37fcfe.txt) · [官网](https://www.xwq.gov.cn/xwzmqq/ztzl/zxzt/hqlmzczq/xmzc/2025031116460224545/index.html) · 原定期限届满
+- [西乌珠穆沁旗在草原上修建直接为草原保护和畜牧业生产服务的工程设施使用草原审核审批的管理办法（试行）](本级/规范性文件原文/n4e5065b133478f2.txt) · [官网](https://www.xwq.gov.cn/xwzmqq/zwgk/zfxxgkzl/fdzdgknr/gfxwj/2025121617091182094/index.html)
 
 ## 本级官方目录与清理记录
 

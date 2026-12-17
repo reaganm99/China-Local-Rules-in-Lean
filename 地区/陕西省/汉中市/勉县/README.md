@@ -13,6 +13,7 @@
 - [勉县人民政府办公室关于印发勉县农村供水县域统管工作实施细则（试行）的通知](本级/规范性文件原文/na1ff2f5dc216237.txt) · [官网](https://www.mianxian.gov.cn/mxzf/xxgk/fgwj/gfxwj/202511/fbaac361e80d49a4b0b29f71d7673bbc.shtml)
 - [勉县人民政府办公室关于印发勉县城区餐厨废弃物管理办法的通知](本级/规范性文件原文/nfe35109c8f70321.txt) · [官网](https://www.mianxian.gov.cn/mxzf/xxgk/fgwj/gfxwj/202605/45107c9f238f495c8f80c344564d6d9f.shtml)
 - [勉县人民政府办公室关于印发勉县学生校外托管（托餐）机构管理暂行办法的通知](本级/规范性文件原文/n10cb6f10c500c5b.txt) · [官网](https://www.mianxian.gov.cn/mxzf/xxgk/fgwj/gfxwj/202507/3ed2ae4984024ded9c841d45a759f0ac.shtml)
+- [勉县人民政府办公室关于印发勉县政府投资建设项目预算评审办法的通知](本级/规范性文件原文/ncf2648004a091af.txt) · [官网](https://www.mianxian.gov.cn/mxzf/xxgk/fgwj/gfxwj/202106/11d0337f360146889d49be85d2de1511.shtml)
 - [勉县人民政府办公室关于印发勉县限额以下项目电子招投标实施办法（试行）的通知](本级/规范性文件原文/n6ba95eafdabe342.txt) · [官网](https://www.mianxian.gov.cn/mxzf/xxgk/fgwj/gfxwj/202501/648f6a4cf194477e8f8fe26105fef0be.shtml)
 
 ## 本级官方目录与清理记录

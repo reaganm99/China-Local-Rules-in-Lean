@@ -8,6 +8,7 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [云浮市云安区人民政府关于划定森林防火区和规定森林防火期的通告（云安区府告〔2023〕2号）](本级/规范性文件原文/na892ac78e4cb925.txt) · [官网](https://www.yunan.gov.cn/yaqrmzf/jcxxgk/zfwj/content/post_1696004.html) · [已有修改](https://www.yunan.gov.cn/yaqrmzf/jcxxgk/ztzl/zwwgkzl/jcgk/content/post_1909116.html)
 - [云浮市云安区人民政府关于印发云浮市云安区政府投资项目管理办法的通知](本级/规范性文件原文/na908d300095a296.txt) · [官网](https://www.yunan.gov.cn/gkmlpt/content/1/1957/post_1957607.html)
 - [云浮市云安区人民政府办公室关于印发《云浮市云安区区级储备粮油管理办法》的通知](本级/规范性文件原文/nde1e226bf37c68f.txt) · [官网](https://www.yunan.gov.cn/gkmlpt/content/1/1645/post_1645582.html)
 - [云浮市云安区人民政府办公室关于印发《云浮市云安区征地拆迁补偿办法》的通知](本级/规范性文件原文/nf3e1ca05893c1b7.txt) · [官网](https://www.yunan.gov.cn/gkmlpt/content/1/1951/post_1951604.html)

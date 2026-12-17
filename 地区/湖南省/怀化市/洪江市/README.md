@@ -11,11 +11,14 @@
 - [洪江市人民政府关于印发《洪江市重大行政决策合法性审查办法》的通知](本级/规范性文件原文/n9e31fdd7a546485.txt) · [官网](https://www.hjs.gov.cn/hjs/c106178/201602/ca69cc9d691f442e8acda0747cbcb744.shtml) · [宣布失效](https://www.hjs.gov.cn/hjs/zfgb/202203/0d68b120e07c4d6fac34c4ae377a92a8/files/de980b9adcb747bebf68e1ebccb0d3d7.pdf#page=21)
 - [洪江市人民政府关于洪江市天然水域实施全面禁捕的通告](本级/规范性文件原文/n03d987e1f2a4304.txt) · [官网](https://www.hjs.gov.cn/hjs/c106175/202002/acf6a7b14bd24f7cbe881fc1fa7d998a.shtml) · [宣布失效](https://www.hjs.gov.cn/hjs/zfgb/202302/090aa12b275e4cd9a84a729adf667bf3/files/b757b090bdcc451c9681b1e71db137ab.pdf#page=24)
 - [洪江市人民政府关于深化改革推进出租汽车行业健康发展的实施意见](本级/规范性文件原文/n1d1f8cad5bddc61.txt) · [官网](https://www.hjs.gov.cn/hjs/c106175/201811/b670f03ecb254d9e81f8448b543b4628.shtml)
+- [洪江市人民政府关于黔阳古城景区车辆限行的通告](本级/规范性文件原文/n5449f8d127abdeb.txt) · [官网](https://www.hjs.gov.cn/hjs/c106175/201701/6398c3d826a4477c838edf5924909e11.shtml) · [宣布失效](https://www.hjs.gov.cn/hjs/zfgb/202302/090aa12b275e4cd9a84a729adf667bf3/files/b757b090bdcc451c9681b1e71db137ab.pdf#page=23)
 
 ## 本级官方目录与清理记录
 
 - [洪江市继续有效的规范性文件目录（2024年清理决定附件1）](https://www.hjs.gov.cn/hjs/zfgb/202410/8b7a08002c0e4cac9eade2db02548aea/files/da95c750842c4b6da2b17c0d97ff54c6.pdf#page=17)
   - 洪江市人民政府公报2024年第3期PDF第17页起，已读取电子目录，分机关列洪江市政府等及文号公布失效日期，仅取市本级各组，不据此判定当下效力。
+- [怀化市2016年备案审查的县市区规范性文件目录（洪江市）](https://www.huaihua.gov.cn/huaihua/c101114/201701/2095efc665fe4f2ba8b3bbe2a9bbc492.shtml)
+  - 备案汇总表列该地28件。按当年报备口径计，含应急预案等，须另核文种和效力。
 
 | 地名 | 类别 | 代码 | 其他规范性文件（含下级） | 线索（含下级） | Lean 模型（含下级） |
 |---|---|---|---:|---:|---:|

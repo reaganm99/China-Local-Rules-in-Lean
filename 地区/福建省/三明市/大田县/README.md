@@ -8,6 +8,7 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [大田县人民政府办公室关于印发大田县乡村医生养老保障实施意见（试行）的通知](本级/规范性文件原文/n8d85dade421b174.txt) · [官网](http://www.datian.gov.cn/zfxxgkzl/zc/xzgfxwj/201702/t20170227_1044337.htm) · [已废止](http://www.datian.gov.cn/zfxxgkzl/zc/xzgfxwj/201702/t20170227_1044337.htm)
 - [大田县人民政府办公室关于调整城镇土地使用税征税范围及适用税额标准的通知](本级/规范性文件原文/nd26cab592c88c25.txt) · [官网](https://www.datian.gov.cn/zfxxgkzl/zc/xzgfxwj/201907/t20190704_1313294.htm) · 历史文件
 
 ## 本级官方目录与清理记录

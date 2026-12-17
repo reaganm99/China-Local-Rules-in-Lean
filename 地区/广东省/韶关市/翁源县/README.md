@@ -10,6 +10,7 @@
 
 - [翁源县人民政府关于印发《翁源县林票管理办法（试行）》的通知](本级/规范性文件原文/ne9f1eb9c8357109.txt) · [官网](https://www.wengyuan.gov.cn/gkmlpt/content/2/2807/post_2807261.html)
 - [翁源县人民政府办公室关于印发《翁源县普惠性民办幼儿园认定、扶持和管理办法》的通知](本级/规范性文件原文/n6bfce50d98279f6.txt) · [官网](https://www.wengyuan.gov.cn/gkmlpt/content/2/2030/post_2030970.html) · 原定期限届满
+- [翁源县住房和城乡建设管理局关于印发《关于翁源县保障性租赁住房申请准入条件的通告》的通知](本级/规范性文件原文/nf6d14a9669c887c.txt) · [官网](https://www.wengyuan.gov.cn/gkmlpt/content/2/2813/post_2813958.html)
 - [翁源县农业农村局关于印发《翁源县规模畜禽粪污综合治理试点管理办法》的通知](本级/规范性文件原文/n6ba012a5ef90092.txt) · [官网](https://www.wengyuan.gov.cn/gkmlpt/content/2/2883/post_2883965.html)
 
 | 地名 | 类别 | 代码 | 其他规范性文件（含下级） | 线索（含下级） | Lean 模型（含下级） |

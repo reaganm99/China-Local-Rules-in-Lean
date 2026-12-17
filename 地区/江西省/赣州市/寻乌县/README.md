@@ -8,6 +8,7 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [关于加强森林资源保护禁止毁林种果等违法行为的通告](本级/规范性文件原文/nd7d7b59aa38f1c3.txt) · [官网](https://www.xunwu.gov.cn/xwxxxgk/xw8180/201812/b0464384875a4e0a932ffba501c85a2f.shtml) · [宣布失效](https://www.xunwu.gov.cn/xwxxxgk/xw8180/202602/4a5479632f6b4c0ab51c6fd93b418858.shtml)
 - [关于调整我县农村客运基本运价的通知](本级/规范性文件原文/n87d809a48426792.txt) · [官网](https://www.xunwu.gov.cn/xwxxxgk/xw8180/201903/c51e960d4f0f4308a35cd48e71db30e6.shtml)
 - [寻乌县人民政府关于严厉打击大田露天和外来柑橘苗木的通告](本级/规范性文件原文/n448d4689e1992bc.txt) · [官网](https://www.xunwu.gov.cn/xwxxxgk/xw8180/201702/2a03ccc6d3234d1f910d633a80eadcad.shtml) · [宣布失效](https://www.xunwu.gov.cn/xwxxxgk/xw8180/202602/4a5479632f6b4c0ab51c6fd93b418858.shtml)
 - [寻乌县人民政府关于印发寻乌县城市规划区预拌混凝土管理办法的通知](本级/规范性文件原文/nb79c0a119d62546.txt) · [官网](https://www.xunwu.gov.cn/xwxxxgk/xw8180/201408/3d9f6eefeb544cc5b286738306454e22.shtml)

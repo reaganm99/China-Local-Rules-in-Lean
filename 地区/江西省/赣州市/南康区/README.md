@@ -10,6 +10,7 @@
 
 - [关于印发《南康区城区道路命名规则（试行）》的通知](本级/规范性文件原文/n24e0f7a826e91e1.txt) · [官网](https://www.nkjx.gov.cn/nkqxxgk/c116266/202301/7b8ac32c61134e27a2a6a684d2462406.shtml)
 - [关于印发《赣州市南康区授予荣誉市民称号规定》的通知](本级/规范性文件原文/n98b7046679fefbc.txt) · [官网](https://www.nkjx.gov.cn/nkqxxgk/c116266/202406/2a8889af42e7430c8a52be178efa661a.shtml)
+- [关于印发《赣州市南康区既有住宅加装电梯暂行办法》的通知](本级/规范性文件原文/ncd36a7165f93a3b.txt) · [官网](https://www.nkjx.gov.cn/nkqxxgk/c116266/202110/b53ec642812c4465ab5adc5a357b2340.shtml) · 原定期限届满
 
 ## 本级官方目录与清理记录
 

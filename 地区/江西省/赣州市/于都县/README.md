@@ -8,6 +8,7 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [于都县人民政府办公室关于印发《于都县机动车停车场管理办法》的通知](本级/规范性文件原文/n7d8cbb4f21b89e4.txt) · [官网](https://www.yudu.gov.cn/ydxxxgk/c108334/202105/67d0eddca27347ec8fb5b8ab37109c97.shtml)
 - [于都县项目工程建设红线范围内开挖的粘土、砂、石等矿产资源管理规定（试行）](本级/规范性文件原文/n57a8c154f52c6ee.txt) · [官网](https://www.yudu.gov.cn/ydxxxgk/c108334/202304/e8f2e3bbf5ba44d9906c698d92397c9f.shtml) · [已废止](https://www.yudu.gov.cn/ydxxxgk/c108332/202406/dc014d6e10e64a5f8eeb1e1af32bd304.shtml)
 
 ## 本级官方目录与清理记录

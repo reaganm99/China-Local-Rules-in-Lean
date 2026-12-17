@@ -18,6 +18,8 @@
 
 ## 本级官方目录与清理记录
 
+- [开远市人民政府关于修改废止开远市养犬管理办法等行政规范性文件的决定](https://www.hh.gov.cn/hhzrmzfgb/2023ngb/honghezhourenminzhengfugongbao2023niandisanqi.pdf#page=53)
+  - 开政规〔2023〕2号。清理范围以本件所列清单为限，按该次清理时点核查，后续变动另核。
 - [开远市人民政府关于修改废止开远市养犬管理办法等行政规范性文件的决定](https://www.hhky.gov.cn/info/5581/407552.htm)
   - 据官网留存记录，2023-04-06，开政规〔2023〕2号。仅列本次废止、失效或调整的项目。完整范围以原页及附件为准。
 - [开远市人民政府现行有效行政规范性文件目录](https://www.hhky.gov.cn/zfxxgk/zcwj/xzgfxwj/rmzf.htm)

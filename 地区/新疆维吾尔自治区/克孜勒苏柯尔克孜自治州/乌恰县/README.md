@@ -14,6 +14,7 @@
 - [关于印发《乌恰县农业水价综合改革精准补贴和节水奖励办法(试行)》的通知](本级/规范性文件原文/nfd26d9bc8b5b656.txt) · [官网](https://www.xjwqx.gov.cn/xjwqx/c112134/202303/7eef6a9bd6bc450589e58621f2b4f037.shtml) · [已废止](https://www.xjwqx.gov.cn/xjwqx/c112134/202505/300bfc31363e480b8c7632be6ed56712.shtml)
 - [关于印发《乌恰县地方国有企业国有资产监督管理办法》的通知](本级/规范性文件原文/n78a29b7a1f56438.txt) · [官网](https://www.xjwqx.gov.cn/xjwqx/c102983/202209/dacfa01680824e46b2189ffc57713675.shtml) · [已废止](https://www.xjwqx.gov.cn/xjwqx/c102982/202501/a6cdeaa1bbb6485e8396b9e8a612204f.shtml)
 - [关于印发《乌恰县城市规划区和城乡结合部居民房屋征收补偿安置办法》的通知](本级/规范性文件原文/nbea6b40737e2a26.txt) · [官网](https://www.xjwqx.gov.cn/xjwqx/c112134/202209/99a4027904a640cd81d46b6910939575.shtml)
+- [关于印发《乌恰县行政事业单位国有资产监督管理制度（试行）》的通知](本级/规范性文件原文/n66f710d1fc0404c.txt) · [官网](https://www.xjwqx.gov.cn/xjwqx/c102983/202209/282b38daabbd4a278006dbfab1949544.shtml) · [已废止](https://www.xjwqx.gov.cn/xjwqx/c102982/202501/a6cdeaa1bbb6485e8396b9e8a612204f.shtml)
 - [关于废止《乌恰县城市热力管理办法》的决定](本级/规范性文件原文/n9b7bad1e16e466c.txt) · [官网](http://www.xjwqx.gov.cn/xjwqx/c103032/202605/0ce72b25fb60475fa4485e5c9945e764.shtml)
 - [关于废止《乌恰县殡葬管理规定（试行）》等6件规范性文件的通知](本级/规范性文件原文/n2755aaf5ae9f6e3.txt) · [官网](http://www.xjwqx.gov.cn/xjwqx/c102728/202112/22a219b3399a42ee82eb4c3060c250ad.shtml)
 
@@ -21,6 +22,8 @@
 
 - [关于公布2023年度行政规范性文件和政策性文件集中清理结果的通知](http://www.xjwqx.gov.cn/xjwqx/c102726/202309/0618304a7a9a4a61beb4e42fc50a5fa0.shtml)
   - 据官网留存记录，2023-09-04，恰政函〔2023〕23号。同时涉及其他类型文件，按文种分别核对。完整范围以原页及附件为准。
+- [关于公布规范性文件清理结果的通知](https://www.xjwqx.gov.cn/xjwqx/c102994/201711/83a22becba6b471594c1fa3e7a5d5fcd.shtml)
+  - 恰政发〔2017〕64号。清理范围以本件所列清单为限，按该次清理时点核查，后续变动另核。
 
 | 地名 | 类别 | 代码 | 其他规范性文件（含下级） | 线索（含下级） | Lean 模型（含下级） |
 |---|---|---|---:|---:|---:|

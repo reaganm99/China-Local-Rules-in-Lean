@@ -8,10 +8,13 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [关于促进新时代退役军人就业创业工作的实施办法](本级/规范性文件原文/n5f2b2dd89a0aa5a.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=2512261654307DoQPmP93VftOo6FfXK&type=xzgfxwj)
 - [关于印发《关于推动青浦区帐篷露营地健康有序发展的实施办法》的通知](本级/规范性文件原文/n269452be6bccd8c.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=260722090906pnITijdVvAX1FMYvLtW&type=xzgfxwj)
 - [关于印发《青浦区房票安置实施办法（试行）》的通知](本级/规范性文件原文/ncaf0af528fb68fd.txt) · [官网](https://www.shqp.gov.cn/shqp/zwgk/gfxwj/bmwj/20260410/1368623.html)
+- [关于印发《青浦区文物保护工程管理办法》的通知](本级/规范性文件原文/n18aa5511a82de81.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=260915152348352nVBH5eL8yZWcbPGW&type=xzgfxwj)
 - [关于废止规范性文件《青浦区公共租赁住房管理实施办法》的通知](本级/规范性文件原文/nb7789cea62e3e4d.txt) · [官网](https://service.shanghai.gov.cn/XingZhengWenDangKuJyh/XZGFDetails.aspx?docid=2607290942462nhwL65G3NEenAWwP78)
 - [关于青浦区促进对口地区劳动力转移就业的实施意见](本级/规范性文件原文/n7417c248aafa88a.txt) · [官网](https://service.shanghai.gov.cn/XingZhengWenDangKuJyh/XZGFDetails.aspx?docid=251223144504sLOvWDqyWdy7pPjS8Pv)
+- [青浦区财政局关于印发《青浦区政策性融资“批次贷”业务实施方案》的通知](本级/规范性文件原文/n211adee163912ab.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=260716091722JIMUsTbtnc5Ghz1xGSG&type=xzgfxwj)
 
 ## 本级官方目录与清理记录
 

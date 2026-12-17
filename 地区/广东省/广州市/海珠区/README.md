@@ -15,6 +15,8 @@
 
 ## 本级官方目录与清理记录
 
+- [海珠区人民政府关于废止部分政府规范性文件的通知](https://www.haizhu.gov.cn/gkmlpt/content/5/5491/post_5491299.html)
+  - 海府规〔2019〕2号。清理范围以本件所列清单为限，按该次清理时点核查，后续变动另核。
 - [海珠区规范性文件清理结果](https://www.haizhu.gov.cn/hzdt/hzyw/hzzc/content/post_10167057.html)
   - 区政府2009年历史清理目录；仅该轮清理，非逐件全文
 

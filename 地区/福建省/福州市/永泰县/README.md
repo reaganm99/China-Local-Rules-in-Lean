@@ -9,6 +9,7 @@
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
 - [永泰县人民政府关于印发建设项目竣工验收土地检查核验实施细则的通知](本级/规范性文件原文/n1f42305617f62cb.txt) · [官网](https://www.yongtai.gov.cn/xjwz/zwgk/zfxxgk/zc/xzgfxwj/201510/t20151012_1451257.htm)
+- [永泰县人民政府关于印发永泰县城市综合管理暂行办法的通知](本级/规范性文件原文/n94dec565dc16725.txt) · [官网](https://www.yongtai.gov.cn/xjwz/zwgk/zfxxgk/zc/xzgfxwj/201108/t20110830_1463827.htm)
 - [永泰县人民政府办公室关于印发《永泰县大树采挖移植管理暂行办法》的通知](本级/规范性文件原文/n6cfd8b70850d72f.txt) · [官网](https://www.yongtai.gov.cn/xjwz/zwgk/zfxxgk/zc/xzgfxwj/202105/t20210512_4097256.htm)
 - [永泰县人民政府印发关于促进粮食生产防止耕地抛荒九条措施（2026-2028年）的通知](本级/规范性文件原文/n60f70cc850493fd.txt) · [官网](https://www.yongtai.gov.cn/xjwz/zwgk/zc/xzgfxwj/202606/t20260617_5335520.htm)
 

@@ -13,6 +13,7 @@
 - [关于延长《浦东新区促进无人驾驶装备创新应用若干规定实施细则》有效期的通知](本级/规范性文件原文/n2e4191ed3afa0ef.txt) · [官网](https://www.pudong.gov.cn/zwgk/014020/2026/43/351065.html)
 - [浦东新区企业研发机构认定管理办法](本级/规范性文件原文/n36f8567af5f77cd.txt) · [官网](https://www.pudong.gov.cn/zwgk/gfxwj-kjwzcwj/2025/232/344525.html)
 - [浦东新区加强滴水湖水域保护和滨水公共空间建设管理若干规定](本级/规范性文件原文/n49c7e317779e0ec.txt) · [官网](https://fgk.shrd.gov.cn/fgk/qrdShow?id=D42613D4C4A848B979A743E76A454C84&type=qrdgfxwj)
+- [浦东新区小微企业法律帮扶若干规定实施细则](本级/规范性文件原文/nd91a41b02174a6c.txt) · [官网](https://www.pudong.gov.cn/zwgk/014020/2026/43/351081/b88a69490d2d4489b647276abc6d58b9.pdf)
 
 ## 本级官方目录与清理记录
 

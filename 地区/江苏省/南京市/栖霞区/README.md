@@ -9,6 +9,7 @@
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
 - [南京市栖霞区共有产权住房管理暂行规定](本级/规范性文件原文/nfc6d1ff807224db.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/ee8b94d3-37ae-482b-a967-e0041b995a3a)
+- [南京市栖霞区农村宅基地使用权及房屋所有权统一登记操作办法](本级/规范性文件原文/nefe20480412cdf0.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/a6a5b7a9-e487-48eb-9ba0-b30ad5bbb1c2)
 - [南京市栖霞区国有土地上房屋征收补偿补助奖励规定](本级/规范性文件原文/n1fdf516a9746642.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/bc41e217-3f47-4e11-9e3a-0b3d54dae6d8)
 - [南京市栖霞区政府关于推进全区发展和利用资本市场的实施意见（修订）](本级/规范性文件原文/ne77fa89f4460921.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/3d5af9df-ef64-492d-996f-cfbb701e8561)
 

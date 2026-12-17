@@ -8,6 +8,7 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [上海市虹口区人力资源和社会保障局等三部门关于印发《关于进一步加强新时代虹口区技能人才培养工作的若干措施》的通知](本级/规范性文件原文/n4fcd73e0999ded8.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=251117094225trPfAZbmMIpxQnWtPJE&type=xzgfxwj)
 - [上海市虹口区人民代表大会常务委员会关于办理落实审议意见的暂行办法](本级/规范性文件原文/n49e9a1e7c1e9757.txt) · [官网](https://fgk.shrd.gov.cn/fgk/qrdShow?id=98F6DDFA08E24FC5DBC32974DF40808A&type=qrdgfxwj)
 - [关于修订《上海市虹口区人民代表大会常务委员会实施宪法宣誓制度的操作办法》的决定](本级/规范性文件原文/n5ba914f809ba9b8.txt) · [官网](https://fgk.shrd.gov.cn/fgk/qrdShow?id=092AA8DEDEED4A1D1A62CB4F492A1BB4&type=qrdgfxwj)
 - [关于印发《虹口区区级建设财力项目管理办法》的通知](本级/规范性文件原文/n5b2160d83ead75a.txt) · [官网](https://service.shanghai.gov.cn/XingZhengWenDangKuJyh/XZGFDetails.aspx?docid=25021716594894mt4vdg1Zu5Ph01WPJ)

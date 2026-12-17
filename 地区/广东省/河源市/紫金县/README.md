@@ -8,7 +8,9 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [关于规范紫金县城区道路车辆停放秩序的通告](本级/规范性文件原文/n2ab477816415b52.txt) · [官网](https://www.zijin.gov.cn/gkmlpt/content/0/375/post_375731.html) · 原定期限届满
 - [关于鼓励限额以上商贸企业和规模以上服务业企业加快发展若干政策措施的通知](本级/规范性文件原文/nfb3f4f33c99724b.txt) · [官网](https://www.zijin.gov.cn/gkmlpt/content/0/683/post_683801.html) · [已废止](https://www.zijin.gov.cn/gkmlpt/content/0/726/post_726043.html)
+- [紫金县人民政府关于加强松材线虫病防控工作的通告](本级/规范性文件原文/n30480fd22d5316e.txt) · [官网](https://www.zijin.gov.cn/gkmlpt/content/0/438/post_438224.html) · 原页标注失效
 - [紫金县人民政府办公室关于修订印发紫金县促进工业产业高质量发展若干政策措施的通知](本级/规范性文件原文/n7eaf2f1f0ab1083.txt) · [官网](https://www.zijin.gov.cn/gkmlpt/content/0/667/post_667255.html) · [已废止](https://www.zijin.gov.cn/gkmlpt/content/0/726/post_726043.html)
 - [紫金县人民政府办公室关于印发紫金县城镇国有历史建设用地容积率处理办法的通知](本级/规范性文件原文/n0342233b7bdb82c.txt) · [官网](https://www.zijin.gov.cn/gkmlpt/content/0/458/post_458785.html) · 原定期限届满
 - [紫金县人民政府办公室关于印发紫金县病媒生物预防控制管理规定实施办法的通知](本级/规范性文件原文/n520efc3e4b0dd39.txt) · [官网](http://www.zijin.gov.cn/gkmlpt/content/0/354/post_354581.html) · [已有修改](https://www.zijin.gov.cn/gkmlpt/content/0/474/post_474629.html)

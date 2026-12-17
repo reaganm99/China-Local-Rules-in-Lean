@@ -9,6 +9,7 @@
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
 - [罗源县人民政府关于印发罗源县农村宅基地“一户一宅”认定标准指导意见的通知](本级/规范性文件原文/n2d3b238a166071d.txt) · [官网](https://www.luoyuan.gov.cn/xjwz/zwgk/zfxxgk/zc/xzgfxwj/202406/t20240613_4842271.htm)
+- [罗源县人民政府关于重新公布征地区片综合地价标准的通知](本级/规范性文件原文/n9e54c7225ec5a43.txt) · [官网](https://www.luoyuan.gov.cn/xjwz/zwgk/zfxxgk/xzfwj/xzfggzhgfxwj/202610/t20261008_5378972.htm)
 - [罗源县人民政府办公室关于印发《罗源县公共租赁住房管理办法》的通知](本级/规范性文件原文/nfa357877ee5198b.txt) · [官网](https://www.luoyuan.gov.cn/xjwz/zwgk/zfxxgk/dfbmptlj/xrmzfgzbmhgljg/rmzfbgs/zc/xzgfxwj/201305/t20130523_1235255.htm)
 - [罗源县人民政府办公室关于印发罗源县免除基本殡葬服务费实施方案的通知](本级/规范性文件原文/n2537c54a6722c3c.txt) · [官网](https://www.luoyuan.gov.cn/xjwz/zwgk/zfxxgk/dfbmptlj/xrmzfgzbmhgljg/rmzfbgs/zc/xzgfxwj/202303/t20230330_4576651.htm)
 

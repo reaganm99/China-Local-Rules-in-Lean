@@ -8,11 +8,14 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [关于印发《清远市清城区免除殡葬基本服务费用实施办法》的通知](本级/规范性文件原文/n917510ffca8f487.txt) · [官网](http://www.qingcheng.gov.cn/xxgk/fggw/bqfggz/content/post_2068757.html)
 - [关于印发清远市清城区征收生活垃圾处理费实施细则的通知](本级/规范性文件原文/n32f079af5398094.txt) · [官网](https://www.qingcheng.gov.cn/gkmlpt/content/1/1853/post_1853296.html)
 - [（QCFG2018002）清远市清城区人民政府办公室关于印发清城区招商项目准入管理暂行办法的通知](本级/规范性文件原文/n85c9216858f0568.txt) · [官网](http://www.qingcheng.gov.cn/gkmlpt/content/0/641/post_641965.html) · 原定期限届满
 
 ## 本级官方目录与清理记录
 
+- [清远市清城区民政局关于公布2026年规范性文件清理结果的公告](https://www.qingcheng.gov.cn/qyqcmzj/gkmlpt/content/2/2191/post_2191861.html)
+  - 2026年9月21日，部门规范性文件目录两项，1项已修改、1项保留。仅限该局。
 - [清城区行政规范性文件清理结果](https://www.qingcheng.gov.cn/xxgk/fggw/bqfggz/content/post_2194415.html)
   - 区政府门户公开清理结果；该批清理范围，非逐件全文
 

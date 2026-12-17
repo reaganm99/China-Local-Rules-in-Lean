@@ -8,7 +8,10 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [关于印发《吴江区生活饮用水二次供水管理办法》的通知](本级/规范性文件原文/n27e5641e56f74f4.txt) · [官网](https://www.wujiang.gov.cn/zgwj/c110507/201811/3d267b3b53064b64bbc8e984e724a3c2.shtml)
 - [关于印发苏州市吴江区人民防空工程质量监督管理实施细则的通知](本级/规范性文件原文/n18a682f9549ee05.txt) · [官网](https://www.wujiang.gov.cn/zgwj/gfxwj/202108/343b035a880b4607808d28e3d21f1834.shtml)
+- [关于印发苏州市吴江区建筑工程务工人员工伤保险暂行办法的通知](本级/规范性文件原文/n51f838e2a83a84a.txt) · [官网](https://www.wujiang.gov.cn/zgwj/gfxwj/202108/b254f2fa9b854d909c98db7fe455047d.shtml)
+- [市政府关于印发吴江市养老机构管理办法的通知](本级/规范性文件原文/n902ada6c0c0b1cb.txt) · [官网](https://www.wujiang.gov.cn/zgwj/gfxwj/202109/f4cba466fc994f34a8a7aeb6e5b4b970.shtml)
 - [苏州市吴江区人民政府关于废止部分行政规范性文件的决定](本级/规范性文件原文/ne83eb9e7da2fb72.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/4ba1de23-deff-4db5-9766-85dcf8343682)
 - [苏州市吴江区公安局关于加强吴江区工程运输车辆道路通行管理的通告](本级/规范性文件原文/nfaa586f4108e89b.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/2b79e322-57fe-4275-93d9-8899bac56572)
 - [苏州市吴江区财政局关于废止《吴江市财政专项资金绩效管理办法》的通知](本级/规范性文件原文/n5ab049014080f5b.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/80698532-b1f0-485e-afee-e7569b444f95)

@@ -53,6 +53,7 @@ class Library:
         self.norms = defaultdict(list)
         self.norm_totals = Counter()
         self.proof = {}
+        self.alternates = defaultdict(list)
         hashes, paths, leads = set(), set(), set()
         for f in sorted((root/'data/规章清单').rglob('*.csv')):
             for r in read(f):
@@ -112,6 +113,27 @@ class Library:
             while code:
                 self.norm_totals[code] += 1
                 code = nodes[code]['parent']
+        # A second official copy is preserved and verified, but counted with its primary edition.
+        copies = root/'data/同版来源.csv'
+        for r in read(copies) if copies.exists() else ():
+            key, primary, code = r['编号'], r['主件编号'], r['地区代码']
+            record = self.proof.get(primary)
+            if (not record or code != record['地区代码'] or r['地区'] != record['地区']
+                    or r['类别'] != record['类别'] or not r['文号'] or not r['比对说明']
+                    or not r['复核依据'] or not r['题名'] or r['隐私复核'] != '通过'
+                    or key != 'n'+sha256(r['上游相对路径'].encode()).hexdigest()[:15]
+                    or not official(r['官方来源']) or r['官方来源'] in seen
+                    or (r['后续变动'] and r['后续变动'] != record['后续变动'])
+                    or (r['后续效力依据'] and not official(r['后续效力依据']))):
+                raise ValueError(('同版来源与主件不符',key))
+            p = root/location(nodes[code])/'本级/规范性文件原文'/(key+'.txt')
+            digest = sha256(p.read_bytes()).hexdigest()
+            if key in self.proof or p in paths or digest != r['正文SHA256'] or digest in hashes:
+                raise ValueError(('同版文本重复或内容变化',key))
+            paths.add(p)
+            hashes.add(digest)
+            seen.add(r['官方来源'])
+            self.alternates[primary].append(r)
         if paths != set((root/'地区').rglob('*.txt')):
             raise ValueError('存在未登记的文本')
         for r in read(root/'data/地区检索入口.csv'):
@@ -185,6 +207,8 @@ class Library:
             for r in self.norms[code]:
                 status = status_note(r)
                 row.append('- '+link(r['题名'],'本级/规范性文件原文/'+r['编号']+'.txt')+' · '+link('官网',r['官方来源'])+status)
+                for alt in self.alternates.get(r['编号'], ()):
+                    row.append('  - '+link('同版文本','本级/规范性文件原文/'+alt['编号']+'.txt')+' · '+link('另一出处',alt['官方来源'])+' · '+alt['比对说明'])
             row.append('')
         if self.leads[code]:
             row.extend(['## 官方来源线索', '', '下列链接供核对制定机关、文件类别、时效及正文使用。线索不计入文本或模型数量。',''])
@@ -200,6 +224,9 @@ class Library:
                 f"共 {len(self.proof)} 份，地级 {counts[2]} 份、县级 {counts[3]} 份、乡镇和街道 {counts[4]} 份。按制定机关地区归档。点击题名查看本地文本。", '',
                 '本批核对了正式文件的来源、类别与内容，并筛查个人信息。上游文本可能压缩换行或脱离公报版式。入库不代表当前有效，也不表示整份已完成形式化。', '',
                 '点击状态链接可查看废止、宣布失效、修改或延期的依据。“废止或失效”表示官方清理表合并列示，未逐件区分。“原页标注失效”仅转述官方原文页的效力标注。“原定期限届满”仅表示已过文本载明的期限，续期或重新公布情况须另查。原件保留发布时的文字。', '']
+        if self.alternates:
+            total = sum(map(len,self.alternates.values()))
+            rows += [f'另有 {total} 份[同版来源](data/同版来源.csv)。同一机关同一文号的不同发布文本经逐项比对后只计一次，保留各自的出处和原文。','']
         for level,title in [(4,'乡镇与街道'),(3,'县级'),(2,'地级')]:
             rows += ['## '+title,'','| 地区 | 类别 | 题名与正文 | 适用事项 | 出处 |','|---|---|---|---|---|']
             for code in sorted(self.norms):
@@ -210,6 +237,8 @@ class Library:
                     place = link(' / '.join(n['path']),str(p/'README.md'))
                     body = link(r['题名'],str(p/'本级/规范性文件原文'/(r['编号']+'.txt')))
                     status = status_note(r)
+                    for alt in self.alternates.get(r['编号'], ()):
+                        status += ' · '+link('同版文本',str(p/'本级/规范性文件原文'/(alt['编号']+'.txt')))+' · '+link('另一出处',alt['官方来源'])
                     rows.append(f"| {place} | {r['类别']} | {body} | {r['适用事项']} | {link('官网',r['官方来源'])}{status} |")
             rows.append('')
         return rows

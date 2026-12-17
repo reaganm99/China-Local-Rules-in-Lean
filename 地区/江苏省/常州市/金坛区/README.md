@@ -8,6 +8,7 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [关于在全区禁止使用殡仪礼炮车的通告](本级/规范性文件原文/ndbf53a43ebc777d.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/0a539ff0-1718-45a3-a9c5-e2235dd5f682)
 - [常州市金坛区人力资源和社会保障局关于金坛区贫困人员参加城乡居民基本养老保险有关规定的通知](本级/规范性文件原文/n69c142dd5a56486.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/d21419ad-e319-4db8-b14a-4e1be2e539c9)
 - [常州市金坛区人民政府关于印发 《常州市金坛区规范涉企行政检查实施办法》 的通知](本级/规范性文件原文/n7d3dc34320a65f5.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/7436e00b-b4b2-44fb-a9bc-80c6922dc213) · [已废止](https://wjk.jsrd.gov.cn:8004/details/7436e00b-b4b2-44fb-a9bc-80c6922dc213)
 - [常州市金坛区城市管理局关于规范建筑垃圾运输管理的通知](本级/规范性文件原文/n7c8d8e5c4868f51.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/3796e87a-218e-438d-a157-a3fff559fa70)

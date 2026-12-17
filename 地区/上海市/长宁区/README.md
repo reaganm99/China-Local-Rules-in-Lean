@@ -13,6 +13,7 @@
 - [关于印发《长宁区未实施建设项目土地管理办法》的通知](本级/规范性文件原文/nb6f5e408c4f4edf.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=250804155445yXovoiOb7CgtZqC1VU2&type=xzgfxwj)
 - [关于印发《长宁区民办公益性养老机构补贴办法》的通知](本级/规范性文件原文/ne0f8eb6b601b906.txt) · [官网](https://zwgk.shcn.gov.cn/xxgk/wbjjdzgfxwj-gfxwj/2025/303/79544.html)
 - [关于印发《长宁区鼓励科技创新的若干政策措施》的通知](本级/规范性文件原文/n2268b8c82cc15b4.txt) · [官网](https://www.shcn.gov.cn/col6205/20260106/1303811.html)
+- [长宁区支持企业增能和高能级企业集聚发展的若干政策措施](本级/规范性文件原文/n3839796aff0dbd3.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=251218093624iXco8Ijr6SouuXU02d5&type=xzgfxwj)
 
 ## 本级官方目录与清理记录
 

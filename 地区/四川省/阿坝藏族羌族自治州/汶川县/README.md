@@ -10,6 +10,7 @@
 
 - [汶川县人民政府2026—2027年度草原防火命令](本级/规范性文件原文/n59e32640ef94d7c.txt) · [官网](https://www.wenchuan.gov.cn/wcxrmzf/c100053/202609/2cebe3990cec4bacba5534f18c8f7928.shtml)
 - [汶川县人民政府关于印发《汶川县农村集体财产管理办法》的通知](本级/规范性文件原文/nbab562d4391d129.txt) · [官网](https://www.wenchuan.gov.cn/wcxrmzf/c104659/202507/1158348317974ceda1e45d4a86b354d7.shtml)
+- [汶川县人民政府办公室关于印发《汶川县农村生活污水处理设施运行维护管理办法》的通知](本级/规范性文件原文/na562072df104033.txt) · [官网](https://www.wenchuan.gov.cn/wcxrmzf/c104659/202509/0d16ad84a4be42e3a70d17da46f1280f.shtml)
 - [汶川县人民政府办公室关于印发《汶川县扶贫和帮扶项目资产后续管理实施细则（试行）》的通知](本级/规范性文件原文/nc3adc2bf01de8f1.txt) · [官网](https://www.wenchuan.gov.cn/wcxrmzf/c104659/202508/d452c2127dfd4691bd841f2ffbca9478.shtml)
 - [汶川县县级储备粮和油管理办法](本级/规范性文件原文/n87b68261b7ddb03.txt) · [官网](https://www.wenchuan.gov.cn/wcxrmzf/c104659/202411/e0e6747b8b084ff3be40c1a0aa1d9096.shtml)
 

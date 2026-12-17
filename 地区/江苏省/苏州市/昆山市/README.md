@@ -8,8 +8,11 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [关于印发昆山市社会组织等级评估奖励办法的通知](本级/规范性文件原文/n838f3028ef13562.txt) · [官网](https://data.ks.gov.cn/kss/zcwj/201808/f685542a90604fb99a5367522491b735.shtml)
+- [关于印发昆山市船岸一体化管理办法的通知](本级/规范性文件原文/n91f1885d0a7dad2.txt) · [官网](https://www.ks.gov.cn/kss/zcwj/202503/443ab32c2bd9490e85ad0af9a2b4444c.shtml)
 - [市政府关于印发昆山市医疗纠纷预防与处理实施办法的通知](本级/规范性文件原文/n90897925bb13f4b.txt) · [官网](https://www.ks.gov.cn/kss/zcwj/201310/89c6ee97238744bcbd1fcd9e8d7bf8c0.shtml)
 - [市政府关于印发昆山市困难人群住院自费医疗费用补助实施办法（试行）的通知](本级/规范性文件原文/n3398c4c2fe99faf.txt) · [官网](https://www.ks.gov.cn/kss/zcwj/201212/5d427278778e478095d4abcbbc491bc2.shtml)
+- [市政府关于印发昆山市安全生产领域举报奖励实施办法的通知](本级/规范性文件原文/nc847a3cbc651c0e.txt) · [官网](https://www.ks.gov.cn/kss/zcwj/202601/54857bf334ec496497c7465e85b5999d.shtml)
 - [市政府关于印发昆山市扶持民办养老服务机构暂行办法的通知](本级/规范性文件原文/nb9767174b49dcf0.txt) · [官网](https://data.ks.gov.cn/kss/zcwj/201203/48173619f19541f6910446d5600792a0.shtml)
 - [市政府关于印发昆山市燃气管道设施保护办法的通知](本级/规范性文件原文/n3dea9283f72f495.txt) · [官网](https://data.ks.gov.cn/kss/zcwj/201111/27d05f3bc55844cc91c4d59d5462fb0d.shtml)
 - [市政府关于印发昆山市老城区房屋征收实行货币补偿奖励意见的通知](本级/规范性文件原文/n8b9b6d872a8f220.txt) · [官网](https://www.ks.gov.cn/kss/zcwj/201510/393d6a8de1404359a6502e1de6f534f8.shtml)
@@ -17,8 +20,10 @@
 - [昆山市人民政府关于修改和废止部分行政规范性文件的决定](本级/规范性文件原文/n6915f660fb8138f.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/d4bf2318-3fe7-4c14-850b-2050183eff6e)
 - [昆山市地方政府储备粮管理办法](本级/规范性文件原文/n732c8af92061b1d.txt) · [官网](https://www.ks.gov.cn/kss/zdjcygk/202301/98955f173f7b49e59934afd9c5ffc341.shtml)
 - [昆山市城乡居民基本养老保险实施细则](本级/规范性文件原文/n76c6d3a6b21af7f.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/79a74b33-645e-47a0-b1c4-1b17e9781024)
+- [昆山市文体广电和旅游局关于印发《昆山市“琼花奖”获奖作品奖励办法》等办法的通知](本级/规范性文件原文/n644116cf4c54e59.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/6252d5f2-e83e-45a8-9c42-869aa5c94474)
 - [昆山市新建成品住房建设管理办法](本级/规范性文件原文/n7cedd6c6e0c3015.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/5a27f248-16ab-45f7-9caf-aac5199b7e72)
 - [昆山市旅游民宿规范发展实施办法](本级/规范性文件原文/na8f0a790e72b8c4.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/042e6d6f-a7b2-41dd-b11f-c3c557fe5caa)
+- [昆山市船岸一体化安全管理办法（试行）](本级/规范性文件原文/n29e10ac24976d44.txt) · [官网](https://www.ks.gov.cn/kss/zcwj/202111/16fed9a951c84b75a223d33a770cc50f.shtml) · [已废止](https://www.ks.gov.cn/kss/zcwj/202503/443ab32c2bd9490e85ad0af9a2b4444c.shtml)
 
 ## 本级官方目录与清理记录
 

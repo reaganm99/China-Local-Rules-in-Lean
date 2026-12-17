@@ -14,6 +14,8 @@
 
 ## 本级官方目录与清理记录
 
+- [灵武市人民政府关于保留、宣布失效、废止行政规范性文件的决定](https://www.nxlw.gov.cn/zwgk/zfbmzsjgxxgk/lwszfb/xxgkml_29024/xzgfxwj/szf_72562/202401/t20240103_4404593.html)
+  - 清理范围以本件所列清单为限，按该次清理时点核查，后续变动另核。
 - [灵武市人民政府关于宣布失效、废止和修改部分行政规范性文件的决定](https://www.nxlw.gov.cn/zwgk/zfbmzsjgxxgk/lwszfb/xxgkml_29024/xzgfxwj/szf_72562/202608/t20260825_5322577.html)
   - 2026年8月决定的失效、废止和修改清单，依据留存正文核对，仅覆盖此次调整的十件。
 

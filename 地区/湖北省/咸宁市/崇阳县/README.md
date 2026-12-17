@@ -11,6 +11,7 @@
 - [县人民政府办公室关于印发《崇阳县农村集体聚餐活动食品安全管理办法》的通知](本级/规范性文件原文/nbd2071f72c63c2c.txt) · [官网](https://www.chongyang.gov.cn/xxgk/zc/gfxwj/202606/t20260630_4975147.shtml)
 - [县人民政府办公室关于调整2023年社会救助标准的通知](本级/规范性文件原文/naca701c40031534.txt) · [官网](https://www.chongyang.gov.cn/xxgk/zc/gfxwj/202304/t20230419_3043966.shtml) · 原定期限届满
 - [县人民政府办公室关于调整2024年社会救助标准的通知](本级/规范性文件原文/n76599d29e213013.txt) · [官网](https://www.chongyang.gov.cn/xxgk/zc/gfxwj/202405/t20240513_3580895.shtml) · 原定期限届满
+- [崇阳县工业项目招商引资奖励办法(试行)](本级/规范性文件原文/n3edf239acad90be.txt) · [官网](http://www.chongyang.gov.cn/xxgk/dfbmptlj/xzxxgkpt/tcz/zc_19534/zfwj_19535/202206/t20220623_2683398.shtml) · 原定期限届满
 
 ## 本级官方目录与清理记录
 

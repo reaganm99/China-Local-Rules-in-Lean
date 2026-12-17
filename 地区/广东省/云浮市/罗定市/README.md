@@ -8,6 +8,7 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [罗定市人民政府关于印发《罗定市不动产登记若干历史遗留问题处理意见（试行）》的通知](本级/规范性文件原文/n8a6ae6c08edc6e6.txt) · [官网](https://www.luoding.gov.cn/attachment/0/53/53455/1604916.pdf#page=4) · [延长有效期](https://www.luoding.gov.cn/gkmlpt/content/1/1928/post_1928437.html)
 - [罗定市人民政府关于延长罗定市不动产登记若干历史遗留问题处理意见（试行）有效期的通知](本级/规范性文件原文/nbc9c0bad0b935c6.txt) · [官网](https://www.luoding.gov.cn/gkmlpt/content/1/1928/post_1928437.html)
 - [罗定市人民政府办公室关于印发《罗定市国有（集体）企业标准厂房和办公用房租赁优惠实施办法（修订）》的通知](本级/规范性文件原文/ndcaeeda06d9dea7.txt) · [官网](https://www.luoding.gov.cn/gkmlpt/content/1/1847/post_1847714.html)
 - [罗定市人民政府办公室关于印发《罗定市市属企业资产租赁管理办法》的通知](本级/规范性文件原文/n645da03fa6d5b8f.txt) · [官网](https://www.luoding.gov.cn/gkmlpt/content/1/1931/post_1931392.html)
