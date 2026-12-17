@@ -4,6 +4,10 @@ from collections import defaultdict, Counter
 from datetime import date
 from urllib.parse import urlparse
 import csv, json, re, unicodedata, argparse, subprocess, tempfile
+if __package__:
+    from .library import Library
+else:
+    from library import Library
 
 ROOT = Path(__file__).resolve().parents[1]
 FIELDS = set("id area issuer title number kind date article url status rule limit module theorems".split())
@@ -134,6 +138,7 @@ def check_lean(lines):
 
 
 def render(nodes, names, children, docs, lines):
+    library = Library(ROOT, nodes, children)
     local, totals = defaultdict(list), Counter()
     files = {}
     def put(p, rows):
@@ -154,8 +159,8 @@ def render(nodes, names, children, docs, lines):
     ordered = sorted(docs, key=lambda d: (bool(d.get('review')),names[tuple(d['area'])],d['id']))
     active = [d for d in ordered if not d.get('review')]
     pending = len(docs)-len(active)
-    listing = ["# 按文件查阅", "", "[首页](README.md) · [按地区查阅](地区/README.md) · [收录口径](SCOPE.md)", "",
-        f"已收录 **{len(active)} 件**，对应 **{sum(len(d['theorems']) for d in active)} 项定理**。另有 {pending} 件待复核，单列在表末。每件只核验所示规则。", "",
+    listing = ["# 已建模的文件与条款", "", "[首页](README.md) · [规章文本与地区目录](地区/README.md) · [收录口径](SCOPE.md)", "",
+        f"已建模 **{len(active)} 件**，对应 **{sum(len(d['theorems']) for d in active)} 项定理**。另有 {pending} 件待复核，单列在表末。每件只核验所示规则。", "",
         "| 制定地区 | 类别 | 文号与模型 | 条款 | 官网 |","|---|---|---|---|---|"]
     for d in ordered:
         mod = d["module"]
@@ -172,37 +177,39 @@ def render(nodes, names, children, docs, lines):
             row.append(f"- [{th}]({home}LocalRules/{mod}.lean#L{lines[mod,th]})")
         put(p,row)
     put(Path('CATALOG.md'),listing)
-    top = ["# 按地区查阅", "", "[首页](../README.md) · [文件清单](../CATALOG.md) · [区划快照与口径](../SCOPE.md)", "",
-           "点击省名，依当地实际隶属关系逐级查阅。件数按制定机关归属汇总，排除待复核文件。零件只表示本库暂未收录。","",
-           "| 省级地区 | 地级 | 县级 | 乡级目录 | 已收录文件 |","|---|---:|---:|---:|---:|"]
     stats = Counter((n['path'][0], n['level']) for n in nodes.values())
-    for c in children[""]:
-        n=nodes[c]['name']
-        top.append(f"| [{n}]({n}/README.md) | {stats[n,2]} | {stats[n,3]} | {stats[n,4]} | {totals[c]} |")
-    put(Path('地区/README.md'),top)
+    put(Path('地区/README.md'),library.overview(totals, stats))
+    put(Path('线索.md'),library.references())
     for code,node in nodes.items():
-        if node['level']==4 and not local[code]:
+        if node['level']==4 and not local[code] and not library.leads[code]:
             continue
         nameset = node['path']
         path = location(code)
         root = "../"*len(path.parts)
-        row = ["# " + " / ".join(nameset), "", f"[上级目录](../README.md) · [全国索引]({root}地区/README.md) · [文件清单]({root}CATALOG.md)", "",
+        row = ["# " + " / ".join(nameset), "", f"[上级目录](../README.md) · [全国索引]({root}地区/README.md) · [Lean 模型]({root}CATALOG.md)", "",
                f"{LEVELS[node['level']]} · {node['kind']} · {code}",""]
+        library.append_local(code, row)
+        if library.rules[code]:
+            put(path/'本级/规章目录.md',library.listing(code, local[code]))
         if local[code]:
-            row += ["## 本级文件", ""]
+            row += ["## 本级条款模型", ""]
             for d in sorted(local[code],key=lambda d:d['id']):
                 row += [f"- [{label(d)}](本级/{d['id']}.md)　{d['title']}（{d['kind']}）"]
             row.append("")
-        else:
-            row += ["本级暂未收录文件。",""]
+        elif not library.leads[code] and not library.rules[code]:
+            row += ["本级暂未登记文件。",""]
         if children[code]:
-            row += ["| 地名 | 类别 | 代码 | 已收录（含下级） |", "|---|---|---|---:|"]
+            prov = node['level']==1
+            row += ["| 地名 | 类别 | 代码 | "+("规章文本 | " if prov else "")+"线索（含下级） | Lean 模型（含下级） |",
+                    "|---|---|---|"+("---:|" if prov else "")+"---:|---:|"]
             for k in children[code]:
                 ch, name = nodes[k], nodes[k]['name']
-                link = f"[{name}]({name}/README.md)" if ch['level']<4 or local[k] else name
+                link = f"[{name}]({name}/README.md)" if ch['level']<4 or local[k] or library.leads[k] else name
                 if local[k] and not totals[k]:
                     link += "（待复核）"
-                row.append(f"| {link} | {ch['kind']} | {k} | {totals[k]} |")
+                count = f"[{library.totals[k]}]({name}/本级/规章目录.md)" if library.totals[k] else "—"
+                cell = (count+" | ") if prov else ""
+                row.append(f"| {link} | {ch['kind']} | {k} | {cell}{library.lead_totals[k]} | {totals[k]} |")
         put(path/'README.md',row)
     return files
 

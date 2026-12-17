@@ -1,6 +1,6 @@
 # 收录口径与核验方法
 
-[首页](README.md) · [文件清单](CATALOG.md) · [地区索引](地区/README.md)
+[首页](README.md) · [条款模型](CATALOG.md) · [地区索引](地区/README.md) · [文本与官方线索](SOURCES.md)
 
 ## 为什么分成两个库
 
@@ -34,6 +34,8 @@ python3 -B scripts/catalog.py --check --against ../China-Local-Law-in-Lean/data/
 日常核验离线运行。需要重建区划表时，下载[固定版本 JSON](https://raw.githubusercontent.com/slightlee/regions-data/aaf2d5e395a85eddc169dd32b17525a8af8ca328/data/processed/regions_20261109_105900.json)，运行 `python3 scripts/areas.py /path/to/regions.json`。脚本先校验 SHA-256，再转换为分省 CSV。变更快照前先核对代码、隶属关系和受影响的历史文件。
 
 ## 收录步骤
+
+以下步骤针对人工条款模型。批量规章文本的来源、去重和重建步骤见[资料来源](SOURCES.md)。仅有官方目录、转载或待核文种时先登记来源线索。
 
 1. 在官方门户核对制定机关、法定类别、文件标题、文号、日期、版本与具体条款。按制定机关所在地区填写完整地名路径。网页上线日和印发日有别时，用 `dateNote` 注明日期口径。
 2. 在 [data](data) 的 JSON 数组登记一件文件，参考 [county.json](data/county.json)。`article` 记录具体条款或附件，`status` 记录时效依据，`rule` 以中文概述条件和结果，`limit` 明确模型未覆盖的事项。来源存在疑点时设 `review` 为“待复核”，不计入收录数。

@@ -50,7 +50,7 @@ class TestRegistry(unittest.TestCase):
         for doc in files:
             for target in re.findall(r'\]\(([^)]+)\)', doc.read_text(encoding="utf-8")):
                 link = target.split("#",1)[0]
-                if link and not link.startswith("https://"):
+                if link and not link.startswith(("https://","http://")):
                     self.assertTrue((doc.parent/link).exists(), (doc,link))
 
     def test_counts_exclude_pending(self):
