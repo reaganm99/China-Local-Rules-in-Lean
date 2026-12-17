@@ -14,8 +14,6 @@
 
 - [和平县人民政府规范性文件库](https://www.heping.gov.cn/gkmlpt/search?type=standardSearch)
   - 县政府信息公开平台的县政府规范性文件库；动态入口，完整时间覆盖未核
-- [和平县规范性文件](https://www.heping.gov.cn/zwgk/index.html?jump=false)
-  - 县政府政务公开页内明确的规范性文件栏目；该入口同页还含其他分类，完整时间覆盖未核
 
 | 地名 | 类别 | 代码 | 其他规范性文件（含下级） | 线索（含下级） | Lean 模型（含下级） |
 |---|---|---|---:|---:|---:|

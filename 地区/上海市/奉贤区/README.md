@@ -10,6 +10,11 @@
 
 - [奉贤区关于进一步促进就业创业工作的实施意见](本级/规范性文件原文/n3413413afc57b2e.txt) · [官网](https://service.shanghai.gov.cn/XingZhengWenDangKuJyh/XZGFDetails.aspx?docid=260611140635IjkEtAAht81HYDACpDk)
 
+## 本级官方目录与清理记录
+
+- [上海市行政规范性文件数据库（奉贤区）](https://service.shanghai.gov.cn/XingZhengWenDangKuJyh/XZGFList.aspx?departid1=FX_)
+  - 上海市人民政府门户数据库，2026年12月核读该区直链及首屏目录；跨年度动态更新，覆盖奉贤区政府及其部门，非仅区政府本级、非全量现行有效清单；未逐件核全文。
+
 | 地名 | 类别 | 代码 | 其他规范性文件（含下级） | 线索（含下级） | Lean 模型（含下级） |
 |---|---|---|---:|---:|---:|
 | 西渡街道 | 街道 | 310120001 | 0 | 0 | 0 |

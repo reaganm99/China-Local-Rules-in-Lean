@@ -10,6 +10,11 @@
 
 - [关于印发《黄浦区中小微企业贷款贴息支持办法》的通知](本级/规范性文件原文/n5f0b776d78cf80a.txt) · [官网](https://service.shanghai.gov.cn/xingzhengwendangkujyh/XZGFDetails.aspx?docid=26060915002407VLF1SSUGNWnevAumr)
 
+## 本级官方目录与清理记录
+
+- [上海市行政规范性文件数据库（黄浦区）](https://service.shanghai.gov.cn/XingZhengWenDangKuJyh/XZGFList.aspx?departid1=HP_)
+  - 上海市人民政府门户数据库，2026年12月核读该区直链及首屏目录；跨年度动态更新，覆盖黄浦区政府及其部门，非仅区政府本级、非全量现行有效清单；未逐件核全文。
+
 | 地名 | 类别 | 代码 | 其他规范性文件（含下级） | 线索（含下级） | Lean 模型（含下级） |
 |---|---|---|---:|---:|---:|
 | 南京东路街道 | 街道 | 310101002 | 0 | 0 | 0 |

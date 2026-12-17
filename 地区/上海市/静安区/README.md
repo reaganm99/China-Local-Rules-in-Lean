@@ -10,6 +10,11 @@
 
 - [关于印发《静安区企业技术中心管理办法》的通知](本级/规范性文件原文/nd6ff5976cc3026d.txt) · [官网](https://service.shanghai.gov.cn/xingzhengwendangkujyh/XZGFDetails.aspx?docid=2607091631420kl1tXYoeAZDzWGQylG)
 
+## 本级官方目录与清理记录
+
+- [上海市行政规范性文件数据库（静安区）](https://service.shanghai.gov.cn/XingZhengWenDangKuJyh/XZGFList.aspx?departid1=JA_)
+  - 上海市人民政府门户数据库，2026年12月核读该区直链及首屏目录；跨年度动态更新，覆盖静安区政府及其部门，非仅区政府本级、非全量现行有效清单；未逐件核全文。
+
 | 地名 | 类别 | 代码 | 其他规范性文件（含下级） | 线索（含下级） | Lean 模型（含下级） |
 |---|---|---|---:|---:|---:|
 | 江宁路街道 | 街道 | 310106006 | 0 | 0 | 0 |
