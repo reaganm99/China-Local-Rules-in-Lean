@@ -8,7 +8,9 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [灵武市人民政府关于保留、宣布失效、废止行政规范性文件的决定](本级/规范性文件原文/n09375c928ebf74e.txt) · [官网](https://www.nxlw.gov.cn/zwgk/zfbmzsjgxxgk/lwszfb/xxgkml_29024/xzgfxwj/szf_72562/202401/t20240103_4404593.html)
 - [灵武市人民政府关于宣布失效、废止和修改部分行政规范性文件的决定](本级/规范性文件原文/nfae7e049a2d89d2.txt) · [官网](https://www.nxlw.gov.cn/zwgk/zfbmzsjgxxgk/lwszfb/xxgkml_29024/xzgfxwj/szf_72562/202608/t20260825_5322577.html)
+- [灵武市人民政府办公室关于印发《灵武市运动员教练员参加体育比赛奖励办法》的通知](本级/规范性文件原文/n233b780affcdb44.txt) · [官网](https://www.nxlw.gov.cn/zwgk/zfbmzsjgxxgk/lwszfb/xxgkml_29024/xzgfxwj/szfb_72563/202604/t20260430_5230242.html)
 
 ## 本级官方目录与清理记录
 

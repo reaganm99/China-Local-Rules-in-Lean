@@ -11,6 +11,7 @@
 - [关于印发《黄浦区中小微企业贷款贴息支持办法》的通知](本级/规范性文件原文/n5f0b776d78cf80a.txt) · [官网](https://service.shanghai.gov.cn/xingzhengwendangkujyh/XZGFDetails.aspx?docid=26060915002407VLF1SSUGNWnevAumr)
 - [黄浦区关于优化和加强投资促进工作推动法律服务业高质量发展的实施办法](本级/规范性文件原文/ne576796e580b01b.txt) · [官网](https://www.shanghai.gov.cn/nw12344/20250107/6f4da87f404649ae9116b45133d5cd49.html)
 - [黄浦区历史风貌保护项目实施主体公开遴选操作细则](本级/规范性文件原文/n7576080a7808996.txt) · [官网](https://www.shanghai.gov.cn/nw12344/20250307/8710148d337a4fe2bccfe7e89e9d3106.html)
+- [黄浦区贯彻执行〈上海市国有土地上房屋征收与补偿实施细则〉的若干意见](本级/规范性文件原文/ne0206b6af622ca6.txt) · [官网](https://service.shanghai.gov.cn/xingzhengwendangkujyh/XZGFDetails.aspx?docid=261010150003PTDNZuBTThfvVX6TGc9)
 
 ## 本级官方目录与清理记录
 

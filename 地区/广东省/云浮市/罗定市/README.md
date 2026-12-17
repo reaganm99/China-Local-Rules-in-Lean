@@ -13,7 +13,9 @@
 - [罗定市人民政府办公室关于印发《罗定市市属企业资产租赁管理办法》的通知](本级/规范性文件原文/n645da03fa6d5b8f.txt) · [官网](https://www.luoding.gov.cn/gkmlpt/content/1/1931/post_1931392.html)
 - [罗定市人民政府办公室关于印发《罗定市市属企业资产租赁管理暂行办法（试行）》的通知](本级/规范性文件原文/nc56dad925dc9e34.txt) · [官网](https://www.luoding.gov.cn/ldsrmzf/zwgk/zcfg/content/mpost_1719454.html) · 原定期限届满
 - [罗定市人民政府办公室关于印发罗定市促进房地产市场高质量发展若干措施的通知](本级/规范性文件原文/n9087de1ab1d9858.txt) · [官网](https://www.luoding.gov.cn/gkmlpt/content/1/1909/post_1909466.html)
+- [罗定市人民政府办公室关于印发罗定市大中型水库移民后期扶持项目实施细则的通知](本级/规范性文件原文/naf1c9beffc5e997.txt) · [官网](https://www.luoding.gov.cn/ldsrmzf/zwgk/zcfg/content/post_1921345.html)
 - [罗定市人民政府办公室关于印发罗定市工业用地相关指标调整有关事宜的规定的通知](本级/规范性文件原文/n1fb57e7748aa7db.txt) · [官网](https://www.luoding.gov.cn/ldsrmzf/zwgk/zfwj/content/post_1424767.html) · 原定期限届满
+- [罗定市人民政府办公室关于印发罗定市政府性资源（资产）管理办法的通知](本级/规范性文件原文/n836eca5e10e4ff4.txt) · [官网](https://www.luoding.gov.cn/gkmlpt/content/1/1854/post_1854750.html)
 - [罗定市人民政府办公室关于印发罗定市现役军人立功受奖人员奖励实施办法的通知](本级/规范性文件原文/n9df60da0995b126.txt) · [官网](https://www.luoding.gov.cn/gkmlpt/content/2/2027/post_2027218.html)
 - [罗定市人民政府办公室关于印发罗定市自建房用户国有建设用地使用权划拨土地办理协议出让手续的若干规定的通知](本级/规范性文件原文/nece21b98cce73fa.txt) · [官网](https://www.luoding.gov.cn/ldsrmzf/zwgk/zcfg/content/mpost_1536435.html) · 原定期限届满
 - [罗定市人民政府办公室关于废止《罗定市人民政府办公室关于印发罗定市重大企业高水平人才子女入读义务教育阶段学校实施办法（试行）的通知》的决定](本级/规范性文件原文/n7bd0100d92c1616.txt) · [官网](https://www.luoding.gov.cn/ldsrmzf/zwgk/zcfg/content/post_2042730.html)

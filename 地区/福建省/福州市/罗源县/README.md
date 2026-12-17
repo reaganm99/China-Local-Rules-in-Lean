@@ -13,6 +13,8 @@
 
 ## 本级官方目录与清理记录
 
+- [福州市行政规范性文件库（罗源县）](https://minhou.fuzhou.gov.cn/zfxxgkzl/szfbmjxsqxxgk/szfbmxxgk/fzsrmzf/zc/gfxwj/)
+  - 选择“罗源县”。市级政府专栏设县市区入口。只查所选县市区制定的规范性文件。
 - [罗源县2025年度政府报送备案的行政规范性文件目录](https://www.fuzhou.gov.cn/zwgk/tzgg/202604/P020260414391685172552.pdf#page=4)
   - 福州市司法局2026年4月14日公布，直达第4页罗源县小节。限2025年度本级政府或政府办公室向市政府报备文件，附文号和标题，无逐件正文，不能作为完整现行有效目录。
 - [罗源县人民政府关于公布行政规范性文件清理结果的决定](https://www.luoyuan.gov.cn/xjwz/zwgk/zfxxgk/zc/xzgfxwj/202512/P020260330626072139291.pdf)

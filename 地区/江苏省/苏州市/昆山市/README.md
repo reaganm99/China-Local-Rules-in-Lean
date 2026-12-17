@@ -8,7 +8,11 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [市政府关于印发昆山市困难人群住院自费医疗费用补助实施办法（试行）的通知](本级/规范性文件原文/n3398c4c2fe99faf.txt) · [官网](https://www.ks.gov.cn/kss/zcwj/201212/5d427278778e478095d4abcbbc491bc2.shtml)
 - [市政府关于印发昆山市燃气管道设施保护办法的通知](本级/规范性文件原文/n3dea9283f72f495.txt) · [官网](https://data.ks.gov.cn/kss/zcwj/201111/27d05f3bc55844cc91c4d59d5462fb0d.shtml)
+- [市政府关于印发昆山市老城区房屋征收实行货币补偿奖励意见的通知](本级/规范性文件原文/n8b9b6d872a8f220.txt) · [官网](https://www.ks.gov.cn/kss/zcwj/201510/393d6a8de1404359a6502e1de6f534f8.shtml)
+- [市政府办公室关于印发昆山市涉审社会中介机构管理办法的通知](本级/规范性文件原文/n095efc8fabaefd2.txt) · [官网](https://www.ks.gov.cn/kss/zcwj/201903/4b826a1714dd4bbda869094bd6368b98.shtml) · [已废止](https://www.ks.gov.cn/kss/c112598/202508/7085bf9d6cc24f349abbf10ee05697ed.shtml)
+- [昆山市人民政府关于修改和废止部分行政规范性文件的决定](本级/规范性文件原文/n6915f660fb8138f.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/d4bf2318-3fe7-4c14-850b-2050183eff6e)
 - [昆山市地方政府储备粮管理办法](本级/规范性文件原文/n732c8af92061b1d.txt) · [官网](https://www.ks.gov.cn/kss/zdjcygk/202301/98955f173f7b49e59934afd9c5ffc341.shtml)
 - [昆山市城乡居民基本养老保险实施细则](本级/规范性文件原文/n76c6d3a6b21af7f.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/79a74b33-645e-47a0-b1c4-1b17e9781024)
 - [昆山市新建成品住房建设管理办法](本级/规范性文件原文/n7cedd6c6e0c3015.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/5a27f248-16ab-45f7-9caf-aac5199b7e72)

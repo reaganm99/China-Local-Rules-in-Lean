@@ -8,7 +8,12 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [西乡县人民政府关于公布规范性文件清理结果的通知](本级/规范性文件原文/n18fe3d742d395ee.txt) · [官网](https://www.snxx.gov.cn/xxxzf/xxzwgk/xxgknr/zfwj/zfwj/202608/40286ba5b446466ba65b5335372e7414.shtml)
+- [西乡县人民政府关于印发《西乡县烟花爆竹燃放安全管理规定（修订）》的通知](本级/规范性文件原文/ne5b375675dd2de5.txt) · [官网](https://www.snxx.gov.cn/xxxzf/xxzwgk/xxgknr/zfwj/zfwj/202407/99a3b13ead7f4e75b1195f8d95d9189a.shtml)
+- [西乡县人民政府关于禁止从疫区调运苗木及木制品的通告（第1号）](本级/规范性文件原文/n0c486c061cdc1ae.txt) · [官网](https://www.snxx.gov.cn/xxxzf/xxzwgk/xxgknr/zfwj/gfxwj/202407/da20ca43002e4704b0e41f2f4c6ca7ed.shtml)
 - [西乡县人民政府办公室关于印发《西乡县政府投资建设项目审计监督办法》的通知](本级/规范性文件原文/n683374ac1aaf9d2.txt) · [官网](https://www.snxx.gov.cn/xxxzf/xxzwgk/xxgknr/zfwj/gfxwj/202409/1a04845af846408880056043f1e92851.shtml) · 原定期限届满
+- [西乡县人民政府办公室关于印发《西乡县湿地保护管理暂行办法》的通知](本级/规范性文件原文/nd2a6af8e33aeb15.txt) · [官网](https://www.snxx.gov.cn/xxxzf/xxzwgk/xxgknr/zfwj/gfxwj/202409/4a2a181393d04833bb1905e97b9de84c.shtml) · 原定期限届满
+- [西乡县人民政府办公室关于印发《西乡县网上中介服务超市管理办法（试行）》的通知](本级/规范性文件原文/n19d34b230bee1f7.txt) · [官网](https://www.snxx.gov.cn/xxxzf/xxzwgk/xxgknr/zfwj/gfxwj/202409/f6a9de0869f64d1da7b91aed8ebb8d4d.shtml)
 
 ## 本级官方目录与清理记录
 

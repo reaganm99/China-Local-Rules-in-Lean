@@ -8,7 +8,10 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [霍林郭勒市人民政府关于印发《霍林郭勒市禁牧管理办法》的通知](本级/规范性文件原文/n4a0abc2aa411f30.txt) · [官网](http://www.hlgls.gov.cn/zwgk/zfxxgk/zc_1/qtwj/202307/t20230718_355689.html) · 原定期限届满
 - [霍林郭勒市人民政府关于印发《霍林郭勒市财政投资建设项目评审管理办法》的通知](本级/规范性文件原文/n171512dc0d0e5f5.txt) · [官网](https://www.hlgls.gov.cn/zwgk/zfxxgk/fdzdgknr/bmxzgfxwj/zfzfb/wj1/202601/t20260127_1030694.html?slb=true)
+- [霍林郭勒市人民政府关于印发霍林郭勒市社会文艺团体星级管理办法的通知](本级/规范性文件原文/n328f8436e618ac6.txt) · [官网](http://www.hlgls.gov.cn/zwgk/zfxxgk/zc_1/qtwj/202307/t20230718_355686.html) · 原定期限届满
+- [霍林郭勒市人民政府关于印发霍林郭勒文艺作品名录管理办法的通知](本级/规范性文件原文/n9ca423c3d9875d7.txt) · [官网](http://www.hlgls.gov.cn/zwgk/zfxxgk/zc_1/qtwj/202307/t20230718_355687.html) · 原定期限届满
 
 ## 本级官方目录与清理记录
 

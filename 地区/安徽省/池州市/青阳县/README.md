@@ -8,7 +8,8 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
-- [青阳县人民政府办公室关于印发青阳县质量提升奖励扶持暂行办法的通知](本级/规范性文件原文/n777f573af404dd5.txt) · [官网](https://www.ahqy.gov.cn/OpennessContent/show/260424.html) · 原页标注失效
+- [青阳县人民政府办公室关于印发《青阳县质量提升奖励扶持办法》的通知](本级/规范性文件原文/neb05a50b381a48b.txt) · [官网](https://www.ahqy.gov.cn/OpennessContent/show/785020.html) · 原页标注失效
+- [青阳县人民政府办公室关于印发青阳县质量提升奖励扶持暂行办法的通知](本级/规范性文件原文/n777f573af404dd5.txt) · [官网](https://www.ahqy.gov.cn/OpennessContent/show/260424.html) · [已废止](https://www.ahqy.gov.cn/OpennessContent/show/785020.html)
 
 | 地名 | 类别 | 代码 | 其他规范性文件（含下级） | 线索（含下级） | Lean 模型（含下级） |
 |---|---|---|---:|---:|---:|

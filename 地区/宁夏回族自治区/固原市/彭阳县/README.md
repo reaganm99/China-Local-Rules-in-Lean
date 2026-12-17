@@ -9,6 +9,7 @@
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
 - [彭阳县人民政府关于印发《彭阳县市政工程施工破损管理办法》的通知](本级/规范性文件原文/nca885e3b78629b6.txt) · [官网](https://www.pengyang.gov.cn/xxgk_13872/zc/wjfb/gfxwj/202601/t20260105_5127221.html)
+- [彭阳县人民政府办公室关于印发《彭阳县医疗救助办法（试行）》的通知](本级/规范性文件原文/ne8f55eaaeb5ae65.txt) · [官网](https://www.pengyang.gov.cn/xxgk_13872/zc/wjfb/gfxwj/201808/t20180819_979610.html) · [已废止](https://www.pengyang.gov.cn/xxgk_13872/zfgb/202409/P020241009549721744813.pdf#page=23)
 - [彭阳县人民政府彭阳县人民武装部关于落实固原市征集高素质兵员激励政策的十条措施](本级/规范性文件原文/n36c081b93983b3b.txt) · [官网](https://www.pengyang.gov.cn/xxgk_13872/zc/wjfb/gfxwj/202006/t20200612_2136779.html) · 原定期限届满
 
 ## 本级官方目录与清理记录

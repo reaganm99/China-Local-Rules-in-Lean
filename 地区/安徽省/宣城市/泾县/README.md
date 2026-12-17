@@ -10,18 +10,31 @@
 
 - [关于修改《泾县公共租赁住房管理办法》的通知](本级/规范性文件原文/n3f2526ad39af31d.txt) · [官网](https://www.ahjx.gov.cn/Xzgfxwjk/show/3759834.html)
 - [关于印发《“宣纸”地理标志证明商标使用管理办法（试行）》的通知](本级/规范性文件原文/n0c3a0c01f929273.txt) · [官网](https://www.ahjx.gov.cn/OpennessContent/show/3616976.html)
+- [关于印发《泾县机动车停放服务收费管理实施办法》的通知](本级/规范性文件原文/neb2b8ccd20a4319.txt) · [官网](https://www.ahjx.gov.cn/OpennessContent/show/3666021.html)
 - [关于印发《泾县物业专项维修资金使用暂行办法》的通知](本级/规范性文件原文/n603758cffd7ee9b.txt) · [官网](https://www.ahjx.gov.cn/OpennessContent/show/3831740.html)
 - [泾县人民政府关于加强陆生野生动物猎捕管理的通告](本级/规范性文件原文/ncb9b9dae90c966d.txt) · [官网](https://www.ahjx.gov.cn/OpennessContent/show/3762463.html)
 - [泾县人民政府办公室关于印发《泾县地方政府专项债券管理办法》的通知](本级/规范性文件原文/ndf7cd40bf934168.txt) · [官网](https://www.ahjx.gov.cn/OpennessContent/show/3655268.html)
 
 ## 本级官方目录与清理记录
 
+- [宣城市2024年第一季度规范性文件备案目录（泾县）](https://amr.xuancheng.gov.cn/OpennessContent/show/3248783.html)
+  - 宣城市司法局公布的当期报备表，第39项为泾政办〖2023〗26号。仅查泾县政府及办公室条目，后续效力另核。
+- [宣城市2024年第二季度规范性文件备案目录（泾县）](https://sfj.xuancheng.gov.cn/OpennessContent/show/3338568.html)
+  - 宣城市司法局公布的当期报备表，第16项为泾政秘〔2024〕114号。仅查泾县政府及办公室条目，后续效力另核。
+- [宣城市2025年第三季度规范性文件备案目录（泾县）](https://sfj.xuancheng.gov.cn/OpennessContent/show/3625689.html)
+  - 宣城市司法局公布的当期报备表，第12项为泾政〔2025〕26号。仅查泾县政府及办公室条目，后续效力另核。
+- [宣城市2025年第四季度规范性文件备案目录（泾县）](https://sfj.xuancheng.gov.cn/OpennessContent/show/3656357.html)
+  - 宣城市司法局公布的当期报备表，第6项为泾政办[2025]13号。仅查泾县政府及办公室条目，后续效力另核。
+- [宣城市2026年第一季度规范性文件备案目录（泾县）](https://sfj.xuancheng.gov.cn/OpennessContent/show/3722485.html)
+  - 宣城市司法局公布的当期报备表，第6项为泾政办〔2026〕1号。仅查泾县政府及办公室条目，后续效力另核。
 - [泾县人民政府现行有效的行政规范性文件目录（57件）](https://www.ahjx.gov.cn/OpennessContent/show/3790537.html)
   - 县政府动态清单；第10项为泾政办〔2025〕13号专项债券管理办法，具体效力以目录更新时间和单件原文为准。
 - [泾县人民政府行政规范性文件库](https://www.ahjx.gov.cn/Xzgfxwjk/)
   - 宣城市政府规范性文件库下的县区政府直链，已核对本级专栏。动态更新，原文、效力与历史版本需逐份核对。
 - [宣城市2026年第3季度规范性文件报备目录（泾县）](https://www.xuancheng.gov.cn/OpennessContent/show/3849535.html)
   - 宣城市政府公布的季度表第4项，泾政办〔2026〕12号。仅作该地当季度报备记录，不能据此推断现行效力。
+- [宣城市政策文件库行政规范性文件专栏（泾县）](https://www.xuancheng.gov.cn/PolicyContent/xzgfxwj?dataType=11)
+  - 选择“泾县”。按县市区政府筛选制定机关，仅登记本级政府文件入口，市级部门等材料除外。
 
 | 地名 | 类别 | 代码 | 其他规范性文件（含下级） | 线索（含下级） | Lean 模型（含下级） |
 |---|---|---|---:|---:|---:|

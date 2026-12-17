@@ -10,7 +10,10 @@
 
 - [上海市金山区超标排放加价污水处理费征收实施细则](本级/规范性文件原文/n3a072bee955de03.txt) · [官网](https://service.shanghai.gov.cn/xingzhengwendangkujyh/XZGFDetails.aspx?docid=250214134631l5n7qVwtIEVbY9dfoZC)
 - [关于印发新修订《金山区群众体育赛事活动管理办法》的通知](本级/规范性文件原文/ncb8467d37101fe8.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=260511102016FCrO5BZgLxOpGZZiD2K&type=xzgfxwj)
+- [关于延长《关于本区农业户籍上海市城乡居民基本医疗保险参保人员继续保留相关过渡政策的通知》有效期的通知](本级/规范性文件原文/nf62b98d5ee85095.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=251223101059EwbhzP1QjvMqGweWDK0&type=xzgfxwj)
+- [关于本区农业户籍上海市城乡居民基本医疗保险参保人员继续保留相关过渡政策的通知](本级/规范性文件原文/n177696682fa918f.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=250122141437I3HUTCJzodVuzXaN9pp&type=xzgfxwj) · [延长有效期](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=251223101059EwbhzP1QjvMqGweWDK0&type=xzgfxwj)
 - [金山区人民政府延长《关于金山区改善农民生活居住条件和乡村风貌推进农民相对集中居住的实施意见》有效期的通知](本级/规范性文件原文/ncc87833e0fb855b.txt) · [官网](https://service.shanghai.gov.cn/XingZhengWenDangKuJyh/XZGFDetails.aspx?docid=250102132213QwfxslwBWpgo0qjaNBP)
+- [金山区审计局关于延长《金山区区级政府投资项目审计监督办法》有效期的通知](本级/规范性文件原文/n94086e3ad3093c0.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=260114093545PzUvOBUIibNn1sM3cid&type=xzgfxwj)
 
 ## 本级官方目录与清理记录
 

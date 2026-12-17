@@ -8,9 +8,15 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [县人民政府关于公布行政规范性文件全面清理结果的决定](本级/规范性文件原文/nc158fe89d263b93.txt) · [官网](http://www.tongshan.gov.cn/zc/zc/gfxwj/202512/t20251212_4157437.shtml)
 - [县人民政府关于印发《通山县停车服务管理办法》的通知](本级/规范性文件原文/ndbbf2f979820930.txt) · [官网](https://www.tongshan.gov.cn/zc/zc/gfxwj/202504/t20250421_3972645.shtml)
 - [县人民政府关于印发通山县严重精神障碍患者救治和监护资金管理办法的通知](本级/规范性文件原文/ndc2357ee7faace7.txt) · [官网](http://www.tongshan.gov.cn/zc/zc/gfxwj/202306/t20230625_3134811.shtml)
 - [县人民政府关于印发通山县企业进规入限奖励办法的通知](本级/规范性文件原文/nef4d8d998d500a1.txt) · [官网](http://www.tongshan.gov.cn/zc/zc/gfxwj/202303/t20230327_3013425.shtml)
+- [县人民政府关于印发通山县支持工业高质量发展若干政策的通知](本级/规范性文件原文/n11ab1ce1ea735e6.txt) · [官网](http://www.tongshan.gov.cn/zc/zc/gfxwj/202412/t20241209_3835080.shtml)
+- [县人民政府关于印发通山县涉嫌非法集资线索举报奖励办法的通知](本级/规范性文件原文/n351d1dcbae52438.txt) · [官网](http://www.tongshan.gov.cn/zc/zc/gfxwj/202301/t20230130_2943955.shtml)
+- [县人民政府办公室关于印发《通山县通羊城区禁止燃放烟花爆竹实施办法》的通知](本级/规范性文件原文/n91ab48e67da0018.txt) · [官网](http://www.tongshan.gov.cn/zc/zc/gfxwj/202301/t20230116_2931277.shtml)
+- [县人民政府办公室关于印发通山县严重精神障碍患者救治资金管理办法的通知](本级/规范性文件原文/n4ecd236f8ef473b.txt) · [官网](http://www.tongshan.gov.cn/zc/zc/gfxwj/202106/t20210603_2332383.shtml) · [已废止](http://www.tongshan.gov.cn/zc/zc/gfxwj/202211/t20221130_2882888.shtml)
+- [县人民政府办公室关于印发通山县非法集资案件举报奖励暂行办法的通知](本级/规范性文件原文/n17c1478aff2e742.txt) · [官网](http://www.tongshan.gov.cn/zc/zc/gfxwj/202106/t20210603_2332373.shtml) · [已废止](http://www.tongshan.gov.cn/zc/zc/gfxwj/202301/t20230130_2943955.shtml)
 
 ## 本级官方目录与清理记录
 

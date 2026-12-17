@@ -8,6 +8,7 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [上海市徐汇区人民政府关于印发《上海市徐汇区经营主体住所登记管理实施细则》的通知](本级/规范性文件原文/na7fadab15eb4aee.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=241024142641vXlOsRPkRZ5tSzKZi6n&type=xzgfxwj)
 - [关于对本区征地养老人员发放2026年度一次性节日补助费的通知](本级/规范性文件原文/ne93be7a24314b00.txt) · [官网](https://www.xuhui.gov.cn/xxgk/portal/article/detail?id=8a4c0c069a97abda019c4f5aaecc0fb7&menuCode=xhxxgk_rbj_bmwj_xzgfxwj)
 - [徐汇区人民代表大会常务委员会关于规范性文件备案审查的实施办法（试行）](本级/规范性文件原文/n01cfb2f2a19c6bf.txt) · [官网](https://fgk.shrd.gov.cn/fgk/qrdShow?id=9B14D96F541D410CAE420335177BEE89&type=qrdgfxwj)
 - [徐汇区人民代表大会常务委员会规范性文件备案审查的工作办法](本级/规范性文件原文/n6126596ab967690.txt) · [官网](https://fgk.shrd.gov.cn/fgk/qrdShow?id=197D375534C64C9D51FF851891D8ECA1&type=qrdgfxwj)

@@ -13,8 +13,16 @@
 
 ## 本级官方目录与清理记录
 
+- [宣城市2024年第二季度规范性文件备案目录（宣州区）](https://sfj.xuancheng.gov.cn/OpennessContent/show/3338568.html)
+  - 宣城市司法局公布的当期报备表，第30项为宣区政秘〔2024〕15号。仅查宣州区政府及办公室条目，后续效力另核。
+- [宣城市2025年第三季度规范性文件备案目录（宣州区）](https://sfj.xuancheng.gov.cn/OpennessContent/show/3625689.html)
+  - 宣城市司法局公布的当期报备表，第6项为宣区政秘〔2025〕46号。仅查宣州区政府及办公室条目，后续效力另核。
+- [宣城市2026年第一季度规范性文件备案目录（宣州区）](https://sfj.xuancheng.gov.cn/OpennessContent/show/3722485.html)
+  - 宣城市司法局公布的当期报备表，第1项为宣区政办秘〔2026〕7号。仅查宣州区政府及办公室条目，后续效力另核。
 - [宣城市2026年第3季度规范性文件报备目录（宣州区）](https://www.xuancheng.gov.cn/OpennessContent/show/3849535.html)
   - 宣城市政府公布的季度表第13项，宣区政秘〔2026〕20号。仅作该地当季度报备记录，不能据此推断现行效力。
+- [宣城市政策文件库行政规范性文件专栏（宣州区）](https://www.xuancheng.gov.cn/PolicyContent/xzgfxwj?dataType=11)
+  - 选择“宣州区”。按县市区政府筛选制定机关，仅登记本级政府文件入口，市级部门等材料除外。
 - [宣州区规范性文件库](https://www.xuanzhou.gov.cn/Gfxwj/)
   - 区政府本级和区政府办公室文件标题、文号和成文日期目录，核宣区政秘〔2025〕52号和2024年清理结果等。
 - [宣州区人民政府关于公布区政府行政规范性文件清理结果的通知](https://www.xuanzhou.gov.cn/OpennessContent/show/3475988.html)

@@ -8,6 +8,7 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [翁源县人民政府关于印发《翁源县林票管理办法（试行）》的通知](本级/规范性文件原文/ne9f1eb9c8357109.txt) · [官网](https://www.wengyuan.gov.cn/gkmlpt/content/2/2807/post_2807261.html)
 - [翁源县人民政府办公室关于印发《翁源县普惠性民办幼儿园认定、扶持和管理办法》的通知](本级/规范性文件原文/n6bfce50d98279f6.txt) · [官网](https://www.wengyuan.gov.cn/gkmlpt/content/2/2030/post_2030970.html) · 原定期限届满
 - [翁源县农业农村局关于印发《翁源县规模畜禽粪污综合治理试点管理办法》的通知](本级/规范性文件原文/n6ba012a5ef90092.txt) · [官网](https://www.wengyuan.gov.cn/gkmlpt/content/2/2883/post_2883965.html)
 

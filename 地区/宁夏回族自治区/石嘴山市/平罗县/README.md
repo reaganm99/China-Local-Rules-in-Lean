@@ -10,8 +10,12 @@
 
 - [县人民政府关于印发《平罗县农业用水精准补贴及节水奖惩办法》的通知](本级/规范性文件原文/na07f1fda2428eeb.txt) · [官网](https://www.pingluo.gov.cn/xxgk/bmxxgk/plxrmzfbgs/fdzdgknr/gfxwj/xzf/202510/t20251021_5058945.html)
 - [县人民政府关于印发《平罗县引黄灌区水费收缴使用管理办法》的通知](本级/规范性文件原文/n1f0619144f07329.txt) · [官网](https://www.pingluo.gov.cn/xxgk/zfxxgkml/wj/zfbwj/202208/t20220822_3681633.html) · [已有修改](https://www.pingluo.gov.cn/xxgk/zfxxgkml/zfgb/202405/P020240508672351334968.pdf#page=5)
+- [县人民政府关于印发《平罗县招商引资优惠政策（试行）》的通知](本级/规范性文件原文/n397c2fe9cbc6fb7.txt) · [官网](https://www.pingluo.gov.cn/xxgk/bmxxgk/plxrmzfbgs/fdzdgknr/gfxwj/xzf/202406/t20240607_4562410.html) · [已废止](https://www.pingluo.gov.cn/xxgk/bmxxgk/plxrmzfbgs/fdzdgknr/gfxwj/xzf/202406/t20240607_4562410.html)
 - [县人民政府关于印发《平罗县用水权交易收益分配办法》的通知](本级/规范性文件原文/n5b7857c8d4729ae.txt) · [官网](https://www.pingluo.gov.cn/xxgk/zfxxgkml/zfgb/202405/P020240508672351334968.pdf#page=5) · [已有修改](https://www.pingluo.gov.cn/xxgk/zfxxgkml/zfgb/202405/P020240508672351334968.pdf#page=5)
+- [县人民政府关于印发《平罗县用水权使用费收缴和使用办法》的通知](本级/规范性文件原文/n0338c3954d3d924.txt) · [官网](https://www.pingluo.gov.cn/xxgk/bmxxgk/plxrmzfbgs/fdzdgknr/gfxwj/xzf/202510/t20251021_5058956.html)
+- [县人民政府关于印发平罗县优质粮食工程项目管理办法的通知](本级/规范性文件原文/n10f38f243aa541d.txt) · [官网](https://www.pingluo.gov.cn/xxgk/bmxxgk/plxrmzfbgs/fdzdgknr/gfxwj/xzf/202305/t20230510_4069593.html) · [宣布失效](https://www.pingluo.gov.cn/xxgk/bmxxgk/plxrmzfbgs/fdzdgknr/gfxwj/xzf/202305/t20230510_4069593.html)
 - [县人民政府关于印发平罗县光荣院入住人员床位费和护理费收费标准（试行）的通知](本级/规范性文件原文/naa1378cd5884156.txt) · [官网](https://www.pingluo.gov.cn/xxgk/zfxxgkml/wj/xzgfxwj/xzf/202609/t20260906_5334596.html)
+- [县人民政府关于印发平罗县农村公路养护管理办法的通知](本级/规范性文件原文/n855319adabb3459.txt) · [官网](https://www.pingluo.gov.cn/xxgk/bmxxgk/plxrmzfbgs/fdzdgknr/gfxwj/xzf/202305/t20230510_4069569.html) · [已废止](https://www.pingluo.gov.cn/xxgk/bmxxgk/plxrmzfbgs/fdzdgknr/gfxwj/xzf/202305/t20230510_4069569.html)
 - [县人民政府关于印发平罗县农民工工资应急周转金管理办法的通知](本级/规范性文件原文/ne1938a3995f7460.txt) · [官网](https://www.pingluo.gov.cn/xxgk/zfxxgkml/wj/xzgfxwj/xzf/202104/W020231211610894283108.pdf)
 - [县人民政府关于机构改革涉及行政规范性文件规定的行政机关职责调整问题的决定](本级/规范性文件原文/nc482bfb212af2d9.txt) · [官网](https://www.pingluo.gov.cn/xxgk/bmxxgk/plxrmzfbgs/fdzdgknr/gfxwj/xzf/202305/t20230510_4069546.html)
 

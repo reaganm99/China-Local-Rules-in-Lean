@@ -8,6 +8,9 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [关于印发勉县城市公共卫生间及垃圾转运站规划建设管理办法的通知](本级/规范性文件原文/n7df84ac89b69c59.txt) · [官网](https://www.mianxian.gov.cn/mxzf/xxgk/fgwj/gfxwj/202203/173d2925192e400b9f548a866c6c667d.shtml)
+- [关于进一步规范长江流域重点禁捕水域垂钓行为的通告](本级/规范性文件原文/n2d126e27f344f7d.txt) · [官网](https://www.mianxian.gov.cn/mxzf/xxgk/fgwj/gfxwj/202202/d2af15a106a447ada396aeb0a5b46c17.shtml)
+- [勉县人民政府办公室关于印发勉县农村供水县域统管工作实施细则（试行）的通知](本级/规范性文件原文/na1ff2f5dc216237.txt) · [官网](https://www.mianxian.gov.cn/mxzf/xxgk/fgwj/gfxwj/202511/fbaac361e80d49a4b0b29f71d7673bbc.shtml)
 - [勉县人民政府办公室关于印发勉县限额以下项目电子招投标实施办法（试行）的通知](本级/规范性文件原文/n6ba95eafdabe342.txt) · [官网](https://www.mianxian.gov.cn/mxzf/xxgk/fgwj/gfxwj/202501/648f6a4cf194477e8f8fe26105fef0be.shtml)
 
 ## 本级官方目录与清理记录

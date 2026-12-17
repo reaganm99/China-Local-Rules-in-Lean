@@ -9,9 +9,13 @@
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
 - [关于印发《常熟市全民健身设施管理办法》的通知](本级/规范性文件原文/nefeabc7392d0f19.txt) · [官网](https://www.changshu.gov.cn/zgcs/c100355/202501/db0e5aa5dbc44a088c3ad2eb22bfd0f2.shtml)
+- [关于废止《常熟市水利工程质量监督管理规定实施细则》的通知](本级/规范性文件原文/nbad8c16be7b7e9a.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/f2148606-a435-4521-801f-36f01eec4675)
 - [市政府关于印发《常熟市优租房租赁管理办法》的通知](本级/规范性文件原文/nf8fa740fb4eef26.txt) · [官网](https://www.changshu.gov.cn/zgcs/c108191/201710/ee44e597e3054dc2947d0b235665ea6e.shtml)
+- [市政府关于印发《常熟市劳动模范评选和管理办法》的通知](本级/规范性文件原文/n87693b763eb569f.txt) · [官网](https://www.changshu.gov.cn/zgcs/c108191/201412/21a09982d4a44219a7a5beb1626a04d7.shtml)
 - [市政府关于印发《常熟市历史文化名城保护办法》的通知](本级/规范性文件原文/nf9dd5c0a2ef7414.txt) · [官网](https://www.suzhou.gov.cn/szsrmzf/gbzfgfxwj/202606/6258092bc2eb4f418a275406fa471c9a.shtml)
 - [市政府关于印发《常熟市商品住宅专项维修资金应急使用管理办法（试行）》的通知](本级/规范性文件原文/ned61f1941c6bc46.txt) · [官网](https://www.changshu.gov.cn/zgcs/c108191/201811/0dd009e590c142de8890f9a3c4d57399.shtml) · [已废止](https://www.changshu.gov.cn/zgcs/c108191/202508/39f6f4e0a9fe4412ab28422e00e2a403.shtml)
+- [市政府关于印发《常熟市建设工程扬尘污染防治管理实施办法》的通知](本级/规范性文件原文/nb029dbad66f0844.txt) · [官网](https://www.changshu.gov.cn/zgcs/c108191/201707/4fcf9d4772e04df193cb5a9fa4766ae1.shtml)
+- [市政府关于印发《常熟市消火栓维护和管理办法》的通知](本级/规范性文件原文/n542382096c15c21.txt) · [官网](https://www.changshu.gov.cn/zgcs/c108191/201710/9c66038ae4044e46a5bec1403c319ea3.shtml)
 - [市政府关于调整划定常熟市禁止使用高排放非道路移动机械区域的通告](本级/规范性文件原文/n6b7c4422500867c.txt) · [官网](https://www.changshu.gov.cn/zgcs/c108191/202112/e1b1e8e5b95643a9b88a75b0e1d6b9d8.shtml)
 - [市政府办公室关于印发《常熟市城市景观照明管理办法》的通知](本级/规范性文件原文/n0b0372301b533f6.txt) · [官网](https://www.changshu.gov.cn/zgcs/c100355/202412/4d8b19d3f066419ea2c7bb36d341c5d8.shtml)
 - [市政府印发《关于商品房屋起居室（厅）不得隔断出租居住的规定》的通知](本级/规范性文件原文/n776912398be1d8d.txt) · [官网](https://www.changshu.gov.cn/zgcs/c108191/202312/1092af867ad649edbd252c4fefd49648.shtml)

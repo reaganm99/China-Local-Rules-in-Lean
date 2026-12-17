@@ -8,6 +8,7 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [东至县人民政府办公室关于印发东至县产业发展引导基金管理办法的通知](本级/规范性文件原文/n88ba0f5db1b8c51.txt) · [官网](https://www.dongzhi.gov.cn/OpennessContent/show/264700.html) · 原页标注失效
 - [东至县人民政府办公室关于印发东至县新型产业园工业地产预售备案和监管实施办法（试行）的通知](本级/规范性文件原文/n5b6518cafee2ce4.txt) · [官网](https://www.dongzhi.gov.cn/OpennessContent/show/260615.html) · [废止或失效](https://www.dongzhi.gov.cn/OpennessContent/show/1673075.html)
 
 ## 本级官方目录与清理记录

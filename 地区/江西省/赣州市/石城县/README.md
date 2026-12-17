@@ -12,6 +12,8 @@
 - [石城县人民政府关于废止石府办发〔2024〕4号文件的决定](本级/规范性文件原文/nf4d9eeb37e622d9.txt) · [官网](https://www.shicheng.gov.cn/scxxxgk/sc91570/202507/87da1e0db18440d3810043d1ca6e89e3.shtml)
 - [石城县人民政府关于废止石府发〔2020〕11号等文件的决定](本级/规范性文件原文/nfd6b7da069d86ee.txt) · [官网](https://www.shicheng.gov.cn/scxxxgk/sc91570/202505/508150a773c044a6b41afc56cdf438a2.shtml)
 - [石城县人民政府办公室关于印发江西石城赣江源国家湿地公园管理办法（试行）的通知](本级/规范性文件原文/nfeb2238c1d34815.txt) · [官网](https://www.shicheng.gov.cn/scxxxgk/sc91570/202102/febcd3dd97b54248b4a3589a0f76728a.shtml)
+- [石城县人民政府办公室关于印发石城县城区既有住宅加装电梯暂行办法的通知](本级/规范性文件原文/n4e4bc447d16d55a.txt) · [官网](https://www.shicheng.gov.cn/scxxxgk/sc91570/202012/82f6ef4844ae4dd5b7f0b4115ea0c432.shtml) · [已废止](https://www.shicheng.gov.cn/scxxxgk/sc91570/202012/82f6ef4844ae4dd5b7f0b4115ea0c432.shtml)
+- [石城县人民政府办公室关于印发石城县林业经营收益权登记管理办法（试行）的通知](本级/规范性文件原文/ndc07dd97ec7f76a.txt) · [官网](https://www.shicheng.gov.cn/scxxxgk/sc91570/202601/9a827f3490624f81baa9f79825636871.shtml)
 
 ## 本级官方目录与清理记录
 

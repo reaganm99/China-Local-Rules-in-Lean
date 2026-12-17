@@ -9,12 +9,15 @@
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
 - [洋规[2015]003-县政府002关于印发洋县获得驰著名商标称号企业奖励办法的通知](本级/规范性文件原文/n0d91d7e3947674f.txt) · [官网](https://www.yangxian.gov.cn/yxzf/yxzwgk/zfwj/gfxwj/201611/d50cadd66f9a415bad755ef100d238e9.shtml)
+- [洋规[2015]005—县政办003关于印发《洋县GAP认证奖励管理办法》的通知](本级/规范性文件原文/n97cbc438b33ad57.txt) · [官网](https://www.yangxian.gov.cn/yxzf/yxzwgk/zfwj/gfxwj/201611/df8f3a9e84104372a1ed0d76a9e5385a.shtml) · 原页标注失效
 - [洋规[2017]006-县政府001关于印发《洋县促进科技成果转化的实施办法（试行）》的通知](本级/规范性文件原文/n76179bd96cb4303.txt) · [官网](https://www.yangxian.gov.cn/yxzf/yxzwgk/zfwj/gfxwj/201707/a9e1a034f6af48cf938fb2dedbdefa8c.shtml)
 - [洋规〔2015〕001-县政办001关于印发洋县烟花爆竹燃放安全管理办法的通知](本级/规范性文件原文/n590a4e8ea269312.txt) · [官网](https://www.yangxian.gov.cn/yxzf/yxzwgk/zfwj/gfxwj/202010/83c823e0dfce4208b3df7a120a934ff7.shtml) · 原定期限届满
 - [洋规〔2015〕002-县政府001关于印发企业节能减排认证奖励暂行办法的通知](本级/规范性文件原文/nfc9a1354b1f2d16.txt) · [官网](https://www.yangxian.gov.cn/yxzf/yxzwgk/zfwj/gfxwj/201611/1b4b711c26b743449248e7757db2a9a0.shtml)
+- [洋规〔2016〕002—县政办002关于印发洋县专利奖励办法的通知](本级/规范性文件原文/nd6067088dc0cd8a.txt) · [官网](https://www.yangxian.gov.cn/yxzf/yxzwgk/zfwj/gfxwj/201611/1e5e6e3586454ff8afc06a2add333e92.shtml) · [已废止](https://www.yangxian.gov.cn/yxzf/yxzwgk/zfwj/gfxwj/201611/1e5e6e3586454ff8afc06a2add333e92.shtml)
 - [洋规〔2017〕007-县政府002关于印发培育和奖励“四上”企业申报入库实施办法的通知](本级/规范性文件原文/ncea8a5235fa46ba.txt) · [官网](https://www.yangxian.gov.cn/yxzf/yxzwgk/zfwj/gfxwj/201707/74e9d8d289d74af38682a64814f91a2f.shtml)
 - [洋规〔2017〕009—县政府003关于加强城区车辆停放管理的通告](本级/规范性文件原文/n9cda76ada3e1858.txt) · [官网](https://www.yangxian.gov.cn/yxzf/yxzwgk/zfwj/gfxwj/201708/44df6a0aca8f4c839ab209256ffdad80.shtml) · 历史文件
 - [洋规〔2018〕004—县政府001关于印发洋县城区烟花爆竹禁止燃放管理规定的通知](本级/规范性文件原文/n354896120440cbe.txt) · [官网](https://www.yangxian.gov.cn/yxzf/yxzwgk/zfwj/gfxwj/201810/7524ba8976bb419da74ec458e8997a61.shtml) · 原定期限届满
+- [洋规〔2019〕003-县政府001关于建立县域国家级自然保护区建设用地审批制度的通知](本级/规范性文件原文/n909d55381516815.txt) · [官网](https://www.yangxian.gov.cn/yxzf/yxzwgk/zfwj/gfxwj/201904/a01f800d2d8349499fcc3a5a9ea8ba6f.shtml)
 - [洋规〔2019〕004-县政办002关于印发洋县农村安全饮水管理制度的通知](本级/规范性文件原文/n906668379012487.txt) · [官网](https://www.yangxian.gov.cn/yxzf/yxzwgk/zfwj/gfxwj/201910/a5b83cf2a54b481e93f18c6f6cecb23c.shtml)
 - [洋规〔2020〕002—县政府001关于印发洋县城市污水排入排水管网许可管理暂行办法的通知](本级/规范性文件原文/nd71e997e175ace2.txt) · [官网](https://www.yangxian.gov.cn/yxzf/yxzwgk/zfwj/gfxwj/202101/24c8232c83b94c79ade277af037d833a.shtml) · 原定期限届满
 - [洋规〔2020〕003—县政办002关于印发洋县县级储备粮油管理办法的通知](本级/规范性文件原文/nca218c194756524.txt) · [官网](https://www.yangxian.gov.cn/yxzf/yxzwgk/zfwj/gfxwj/202102/5b68708358d242c58ed064144bc04918.shtml)

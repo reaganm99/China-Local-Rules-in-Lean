@@ -13,6 +13,7 @@
 - [关于印发《乌恰县地方国有企业国有资产监督管理办法》的通知](本级/规范性文件原文/n78a29b7a1f56438.txt) · [官网](https://www.xjwqx.gov.cn/xjwqx/c102983/202209/dacfa01680824e46b2189ffc57713675.shtml) · [已废止](https://www.xjwqx.gov.cn/xjwqx/c102982/202501/a6cdeaa1bbb6485e8396b9e8a612204f.shtml)
 - [关于印发《乌恰县城市规划区和城乡结合部居民房屋征收补偿安置办法》的通知](本级/规范性文件原文/nbea6b40737e2a26.txt) · [官网](https://www.xjwqx.gov.cn/xjwqx/c112134/202209/99a4027904a640cd81d46b6910939575.shtml)
 - [关于废止《乌恰县城市热力管理办法》的决定](本级/规范性文件原文/n9b7bad1e16e466c.txt) · [官网](http://www.xjwqx.gov.cn/xjwqx/c103032/202605/0ce72b25fb60475fa4485e5c9945e764.shtml)
+- [关于废止《乌恰县殡葬管理规定（试行）》等6件规范性文件的通知](本级/规范性文件原文/n2755aaf5ae9f6e3.txt) · [官网](http://www.xjwqx.gov.cn/xjwqx/c102728/202112/22a219b3399a42ee82eb4c3060c250ad.shtml)
 
 ## 本级官方目录与清理记录
 

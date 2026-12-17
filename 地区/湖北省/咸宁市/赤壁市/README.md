@@ -8,6 +8,7 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [2022年关于公布规范性文件清理结果的决定](本级/规范性文件原文/n15b51be32e2cc5b.txt) · [官网](http://www.chibi.gov.cn/xxgk/zc/gfxwj/202206/t20220616_2671102.shtml)
 - [关于印发《赤壁市城市建筑垃圾管理实施细则》的通知](本级/规范性文件原文/na11ff07f2569031.txt) · [官网](http://www.chibi.gov.cn/xxgk/dfbmptlj/bmxxgkpt/cgzfj/zc_35896/gfxwj_35897/202604/t20260409_4804738.shtml)
 
 ## 本级官方目录与清理记录

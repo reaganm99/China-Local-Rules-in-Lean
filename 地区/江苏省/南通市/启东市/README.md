@@ -10,8 +10,11 @@
 
 - [关于加强启东市新建、改建和扩建项目排水工程管理的通知](本级/规范性文件原文/n143a77887b6796d.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/47a4b7f0-8575-4dcb-9917-b69226024ee7)
 - [启东市人民政府关于印发启东市道路货物装载源头超限超载管理办法的通知](本级/规范性文件原文/nb5bad05b05d7b6d.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/916867fd-fab1-4153-92a5-e484b772e04a)
+- [启东市人民政府关于禁止燃放烟花爆竹的通告](本级/规范性文件原文/nb82f13150ceca8d.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/7e62d1f8-ad73-411b-a714-03ccdfd29963)
+- [启东市公共资源交易标后监督管理办法（试行）](本级/规范性文件原文/n4189c4ef5483c95.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/0a601d32-2294-45e7-adf5-6ca3c638553a)
 - [启东市工贸行业企业安全生产标准化建设奖励办法](本级/规范性文件原文/n3c63a74076920e0.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/339c6136-0f9c-4edc-aeb3-1ba8c3112478)
 - [启东市市政府关于委托区镇行使农村宅基地行政执法权的指导意见](本级/规范性文件原文/n68e79b3bda25475.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/dfeb6cf7-acfe-4895-9d08-0b527896cb2a)
+- [市政府关于印发启东市户外广告和招牌设施设置管理办法](本级/规范性文件原文/n2b6a237b545df74.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/e6b28fad-4954-4d47-ba8a-0b39f1082c25)
 
 ## 本级官方目录与清理记录
 

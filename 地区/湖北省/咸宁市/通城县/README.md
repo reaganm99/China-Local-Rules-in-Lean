@@ -8,8 +8,11 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
-- [县人民政府关于印发通城县县城城市规划区现存个人建房历史遗留土地问题处置实施办法（试行）的通知](本级/规范性文件原文/n23f9d68d648bde2.txt) · [官网](http://www.zgtc.gov.cn/xxgk/zc/zfwj/202207/t20220711_2714578.shtml) · 原定期限届满
-- [县人民政府办公室关于印发通城县城区生活垃圾处理费征收管理办法的通知](本级/规范性文件原文/n6b5794cc167e617.txt) · [官网](http://www.zgtc.gov.cn/xxgk/zc/zfwj/202112/t20211207_2455913.shtml) · 原定期限届满
+- [县人民政府关于印发《通城县县级储备粮管理办法》的通知](本级/规范性文件原文/n4a746f7670f8a4f.txt) · [官网](http://www.zgtc.gov.cn/xxgk/zc/zfwj/202110/t20211008_2407066.shtml) · [延长有效期](http://www.zgtc.gov.cn/xxgk/zc/zfwj/202609/t20260911_5426424.shtml)
+- [县人民政府关于印发《通城县城镇小区配套幼儿园建设管理实施办法》的通知](本级/规范性文件原文/nbf3f6c7fecdefd3.txt) · [官网](http://www.zgtc.gov.cn/xxgk/zc/zfwj/202009/t20200901_2175702.shtml)
+- [县人民政府关于印发通城县县城城市规划区现存个人建房历史遗留土地问题处置实施办法（试行）的通知](本级/规范性文件原文/n23f9d68d648bde2.txt) · [官网](http://www.zgtc.gov.cn/xxgk/zc/zfwj/202207/t20220711_2714578.shtml) · [已废止](http://www.zgtc.gov.cn/xxgk/zc/zfwj/202609/t20260911_5426424.shtml)
+- [县人民政府办公室关于印发通城县城区生活垃圾处理费征收管理办法的通知](本级/规范性文件原文/n6b5794cc167e617.txt) · [官网](http://www.zgtc.gov.cn/xxgk/zc/zfwj/202112/t20211207_2455913.shtml) · [延长有效期](http://www.zgtc.gov.cn/xxgk/zc/zfwj/202609/t20260911_5426424.shtml)
+- [通城县人民政府办公室关于公布通城县行政规范性文件清理结果的通知](本级/规范性文件原文/nc05d845b6c840a4.txt) · [官网](http://www.zgtc.gov.cn/xxgk/zc/zfwj/202609/t20260911_5426424.shtml)
 - [通城县城市管理执法局企业分级分类监督管理实施办法](本级/规范性文件原文/nebb273c07af0be7.txt) · [官网](http://www.zgtc.gov.cn/xxgk/dfbmptlj/bmxxgkpt/xcgj/zc_22242/zfwj_22243/202512/t20251224_4177524.shtml)
 
 ## 本级官方目录与清理记录
