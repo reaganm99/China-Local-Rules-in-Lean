@@ -9,6 +9,8 @@
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
 - [小金县人民政府办公室关于印发《小金县户外活动管理办法（试行）》的通知](本级/规范性文件原文/nc1091577a2cc4cf.txt) · [官网](https://xiaojin.gov.cn/xjxrmzf/c101589/202412/d68daeab1e6143009fff6a5d16080070.shtml) · [宣布失效](https://www.xiaojin.gov.cn/xjxrmzf/c101589/202611/42f280d153434b8c9f85ec5bc5c15c9a.shtml)
+- [小金县人民政府办公室关于印发《小金县野生动植物保护举报奖励暂行办法》的通知](本级/规范性文件原文/n6d9534e71773905.txt) · [官网](https://www.xiaojin.gov.cn/xjxrmzf/c101589/202505/e990b78bf71844f4a5f4e3ab6adc5561.shtml)
+- [小金县人民政府办公室关于印发《小金县陆生野生动物致害补偿实施细则（试行）》的通知](本级/规范性文件原文/n42f7eb51d6e54da.txt) · [官网](https://xiaojin.gov.cn/xjxrmzf/c101589/202505/a6f91cd94f1c4bd8b3dd1c083b7045b4.shtml)
 
 ## 本级官方目录与清理记录
 

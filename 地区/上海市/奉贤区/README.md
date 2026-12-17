@@ -8,6 +8,8 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [上海市奉贤区人民政府关于印发《关于进一步加强本区重大工程项目建设和管理的实施意见》的通知](本级/规范性文件原文/n31b0fe7bfc7b15b.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=2501061355426uEqeoYXz1JbgOUqZE1&type=xzgfxwj)
+- [关于印发《奉贤区政府性投资项目财务监理管理办法》的通知](本级/规范性文件原文/nf4000ad5b3fe053.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=251223090811UuCKCvQTZ3JzEdktQ8u&type=xzgfxwj)
 - [奉贤区关于进一步促进就业创业工作的实施意见](本级/规范性文件原文/n3413413afc57b2e.txt) · [官网](https://service.shanghai.gov.cn/XingZhengWenDangKuJyh/XZGFDetails.aspx?docid=260611140635IjkEtAAht81HYDACpDk)
 
 ## 本级官方目录与清理记录

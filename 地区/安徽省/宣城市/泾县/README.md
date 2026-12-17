@@ -9,10 +9,15 @@
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
 - [关于修改《泾县公共租赁住房管理办法》的通知](本级/规范性文件原文/n3f2526ad39af31d.txt) · [官网](https://www.ahjx.gov.cn/Xzgfxwjk/show/3759834.html)
+- [关于印发《“宣纸”地理标志证明商标使用管理办法（试行）》的通知](本级/规范性文件原文/n0c3a0c01f929273.txt) · [官网](https://www.ahjx.gov.cn/OpennessContent/show/3616976.html)
+- [关于印发《泾县物业专项维修资金使用暂行办法》的通知](本级/规范性文件原文/n603758cffd7ee9b.txt) · [官网](https://www.ahjx.gov.cn/OpennessContent/show/3831740.html)
 - [泾县人民政府关于加强陆生野生动物猎捕管理的通告](本级/规范性文件原文/ncb9b9dae90c966d.txt) · [官网](https://www.ahjx.gov.cn/OpennessContent/show/3762463.html)
+- [泾县人民政府办公室关于印发《泾县地方政府专项债券管理办法》的通知](本级/规范性文件原文/ndf7cd40bf934168.txt) · [官网](https://www.ahjx.gov.cn/OpennessContent/show/3655268.html)
 
 ## 本级官方目录与清理记录
 
+- [泾县人民政府现行有效的行政规范性文件目录（57件）](https://www.ahjx.gov.cn/OpennessContent/show/3790537.html)
+  - 县政府动态清单；第10项为泾政办〔2025〕13号专项债券管理办法，具体效力以目录更新时间和单件原文为准。
 - [泾县人民政府行政规范性文件库](https://www.ahjx.gov.cn/Xzgfxwjk/)
   - 宣城市政府规范性文件库下的县区政府直链，已核对本级专栏。动态更新，原文、效力与历史版本需逐份核对。
 - [宣城市2026年第3季度规范性文件报备目录（泾县）](https://www.xuancheng.gov.cn/OpennessContent/show/3849535.html)

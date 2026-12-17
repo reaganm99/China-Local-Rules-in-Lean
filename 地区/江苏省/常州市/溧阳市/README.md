@@ -10,12 +10,16 @@
 
 - [市政府关于印发《溧阳市城乡居民基本养老保险实施办法》的通知](本级/规范性文件原文/n2889070149c2405.txt) · [官网](https://www.liyang.gov.cn/html/czly/2022/OPBCQFLQ_0413/29470.html)
 - [市政府关于印发《溧阳市文物保护管理办法》的通知](本级/规范性文件原文/n5adc1d5b825346c.txt) · [官网](https://www.liyang.gov.cn/html/czly/2022/OPBCQFLQ_1021/30269.html)
+- [市政府关于印发溧阳市市级财政专项资金管理办法的通知](本级/规范性文件原文/nc7638a8132c4dca.txt) · [官网](https://www.liyang.gov.cn/html/czly/2022/OPBCQFLQ_0701/29829.html)
 - [市政府关于印发溧阳市禁止燃放烟花爆竹管理规定（修订稿）的通知](本级/规范性文件原文/na8bd1aa7357afab.txt) · [官网](https://www.liyang.gov.cn/html/czly/2021/OPBCQFLQ_1230/28998.html) · [已有修改](https://www.liyang.gov.cn/html/czly/2026/OPEHQFEL_0204/34661.html)
+- [市政府印发《关于贯彻的实施办法》的通知](本级/规范性文件原文/n86cadff2631200a.txt) · [官网](https://www.liyang.gov.cn/html/czly/2022/OPBCQFLQ_0601/29723.html)
 - [溧阳市人民政府关于调整溧阳市征地区片综合地价执行标准的通知](本级/规范性文件原文/n1b8972c0879da39.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/1ec21988-2699-4d17-adda-211d97e307c6)
 - [溧阳市餐厨废弃物管理办法](本级/规范性文件原文/n1448095234b93de.txt) · [官网](https://www.liyang.gov.cn/html/czly/2021/OPBCQFLQ_0720/28234.html)
 
 ## 本级官方目录与清理记录
 
+- [溧阳市市政府规范性文件列表](https://www.liyang.gov.cn/index.php?a=lists&c=index&catid=40777&m=content&template=templates%2Fczly%2Fzwgk_class_min.html)
+  - 市政府依题名、文号、成文日列规范性文件；所核包括溧政规〔2023〕2号清理结果及溧政规〔2022〕3号市级财政专项资金办法。
 - [市政府关于公布政府规范性文件清理结果的通知](https://www.liyang.gov.cn/uploadfile/czly/2024/0515/20240515111734_30107.pdf#page=146)
   - 溧阳市人民政府，2023年，限市政府规范性文件，政府公报第144页起刊清理通知及保留、废止或失效、修改目录。
 

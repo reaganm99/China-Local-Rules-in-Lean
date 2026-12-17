@@ -8,6 +8,7 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [关于限制105国道穿行城区路段大中型货车、工程车及危化品用车通行的通告](本级/规范性文件原文/n63f4ff279d272a0.txt) · [官网](https://www.lianping.gov.cn/gkmlpt/content/0/521/post_521138.html)
 - [连平县人民政府关于加强生猪屠宰管理工作的通告](本级/规范性文件原文/n8b52586e2477e2c.txt) · [官网](https://www.lianping.gov.cn/gkmlpt/content/0/605/post_605773.html)
 
 ## 本级官方目录与清理记录

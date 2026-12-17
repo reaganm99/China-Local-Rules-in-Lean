@@ -10,6 +10,7 @@
 
 - [若尔盖县人民政府2025-2026年度草原防火命令](本级/规范性文件原文/n2d20bb5c184b660.txt) · [官网](https://www.ruoergai.gov.cn/regxrmzf/c101734/202510/72aad055bac14622a6d1d24f947fbfcc.shtml) · 历史文件
 - [若尔盖县人民政府关于印发《关于禁止燃放烟花爆竹、孔明灯的通告》的通知](本级/规范性文件原文/nfc13502d0956cd7.txt) · [官网](https://www.ruoergai.gov.cn/regxrmzf/c101734/202301/423ad2cdd3db4ffda75c15bd329fb31d.shtml) · 原定期限届满
+- [若尔盖县人民政府办公室关于印发《若尔盖县住宅专项维修资金管理实施办法》的通知](本级/规范性文件原文/n556392c2ba73eed.txt) · [官网](https://www.ruoergai.gov.cn/regxrmzf/c101736/202610/09acdd026cfd4d688986eed75175bcbc.shtml)
 
 | 地名 | 类别 | 代码 | 其他规范性文件（含下级） | 线索（含下级） | Lean 模型（含下级） |
 |---|---|---|---:|---:|---:|

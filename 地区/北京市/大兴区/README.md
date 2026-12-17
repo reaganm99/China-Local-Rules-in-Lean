@@ -9,6 +9,7 @@
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
 - [北京市大兴区人民政府关于废止和修订部分行政规范性文件的通知](本级/规范性文件原文/n112b2887229cbb6.txt) · [官网](https://www.bjdx.gov.cn/bjsdxqrmzf/zwfw/zfwj67/zfwj/2380625/index.html)
+- [北京市大兴区雪茄烟专业店零售点合理布局规定](本级/规范性文件原文/n1e403aeb82402c9.txt) · [官网](https://www.bjdx.gov.cn/bjsdxqrmzf/zwfw/zfwj67/2131367/2365036/index.html)
 
 ## 本级官方目录与清理记录
 

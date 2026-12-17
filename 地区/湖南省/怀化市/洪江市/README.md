@@ -8,6 +8,7 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [洪江市人民政府关于印发《洪江市重大行政决策合法性审查办法》的通知](本级/规范性文件原文/n9e31fdd7a546485.txt) · [官网](https://www.hjs.gov.cn/hjs/c106178/201602/ca69cc9d691f442e8acda0747cbcb744.shtml) · [宣布失效](https://www.hjs.gov.cn/hjs/zfgb/202203/0d68b120e07c4d6fac34c4ae377a92a8/files/de980b9adcb747bebf68e1ebccb0d3d7.pdf#page=21)
 - [洪江市人民政府关于深化改革推进出租汽车行业健康发展的实施意见](本级/规范性文件原文/n1d1f8cad5bddc61.txt) · [官网](https://www.hjs.gov.cn/hjs/c106175/201811/b670f03ecb254d9e81f8448b543b4628.shtml)
 
 ## 本级官方目录与清理记录

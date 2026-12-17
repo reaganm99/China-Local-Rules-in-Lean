@@ -9,6 +9,7 @@
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
 - [关于印发《常熟市全民健身设施管理办法》的通知](本级/规范性文件原文/nefeabc7392d0f19.txt) · [官网](https://www.changshu.gov.cn/zgcs/c100355/202501/db0e5aa5dbc44a088c3ad2eb22bfd0f2.shtml)
+- [市政府关于印发《常熟市优租房租赁管理办法》的通知](本级/规范性文件原文/nf8fa740fb4eef26.txt) · [官网](https://www.changshu.gov.cn/zgcs/c108191/201710/ee44e597e3054dc2947d0b235665ea6e.shtml)
 - [市政府关于印发《常熟市历史文化名城保护办法》的通知](本级/规范性文件原文/nf9dd5c0a2ef7414.txt) · [官网](https://www.suzhou.gov.cn/szsrmzf/gbzfgfxwj/202606/6258092bc2eb4f418a275406fa471c9a.shtml)
 - [市政府关于印发《常熟市商品住宅专项维修资金应急使用管理办法（试行）》的通知](本级/规范性文件原文/ned61f1941c6bc46.txt) · [官网](https://www.changshu.gov.cn/zgcs/c108191/201811/0dd009e590c142de8890f9a3c4d57399.shtml) · [已废止](https://www.changshu.gov.cn/zgcs/c108191/202508/39f6f4e0a9fe4412ab28422e00e2a403.shtml)
 - [市政府关于调整划定常熟市禁止使用高排放非道路移动机械区域的通告](本级/规范性文件原文/n6b7c4422500867c.txt) · [官网](https://www.changshu.gov.cn/zgcs/c108191/202112/e1b1e8e5b95643a9b88a75b0e1d6b9d8.shtml)

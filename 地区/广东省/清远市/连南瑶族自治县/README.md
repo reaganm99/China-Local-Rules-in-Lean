@@ -11,6 +11,7 @@
 - [关于印发《连南瑶族自治县公园广场管理暂行规定（2022-2025年）》的通知](本级/规范性文件原文/na24c109a034c57b.txt) · [官网](https://www.liannan.gov.cn/zwgk/gfxwj/content/post_1609497.html) · 原定期限届满
 - [关于印发《连南瑶族自治县关于对落实计划生育政策的农村纯生二女结扎户给予优惠的规定》的通知](本级/规范性文件原文/n367064d6ecce17f.txt) · [官网](https://www.liannan.gov.cn/zwgk/gfxwj/content/post_1602215.html)
 - [连南瑶族自治县人民政府办公室关于印发《连南瑶族自治县人民政府法律顾问管理办法》的通知](本级/规范性文件原文/n8f5c8d308f24644.txt) · [官网](https://www.liannan.gov.cn/zwgk/gfxwj/content/post_1285479.html) · 原定期限届满
+- [连南瑶族自治县人民政府办公室关于调整连南瑶族自治县城市规划区城市基础设施配套费收费标准的通知](本级/规范性文件原文/n98972b7b7f4569f.txt) · [官网](https://www.liannan.gov.cn/zwgk/gfxwj/content/post_1198006.html) · [延长有效期](https://www.liannan.gov.cn/zwgk/gfxwj/content/post_2043023.html)
 - [连南瑶族自治县经济发展促进局连南瑶族自治县教育局连南瑶族自治县财政局《关于调整连南瑶族自治县民族高级中学（高中）住宿费收费标准的通知》](本级/规范性文件原文/nf8f7f01513a8f76.txt) · [官网](https://www.liannan.gov.cn/zwgk/gfxwj/content/post_1414072.html) · [延长有效期](https://www.liannan.gov.cn/qylnjjcjj/gkmlpt/content/2/2165/post_2165688.html)
 
 ## 本级官方目录与清理记录

@@ -10,9 +10,14 @@
 
 - [沙县人民政府关于印发调动农民种粮积极性促进粮食生产八条措施的通知](本级/规范性文件原文/n538a34d0463e4ac.txt) · [官网](https://www.fjsx.gov.cn/zfxxgkzl/zc/xzgfxwjql/202007/t20200730_1555191.htm) · 原定期限届满
 - [沙县人民政府关于开征城市生活垃圾处理费的通告](本级/规范性文件原文/n0231288460db68a.txt) · [官网](https://www.fjsx.gov.cn/zfxxgkzl/zc/xzgfxwj/200712/t20071226_461900.htm) · 历史文件
+- [沙县人民政府办公室关于印发沙县城区餐厨垃圾无害化收运处置管理办法的通知](本级/规范性文件原文/n9f82ac6c53dadf0.txt) · [官网](https://www.fjsx.gov.cn/zfxxgkzl/zc/xzgfxwj/201301/t20130109_464606.htm) · [已废止](https://www.fjsx.gov.cn/zfxxgkzl/zc/xzgfxwj/202308/t20230824_1935559.htm)
 
 ## 本级官方目录与清理记录
 
+- [三明市沙县区人民政府关于公布行政规范性文件清理结果的通知](https://www.fjsx.gov.cn/zfxxgkzl/zc/xzgfxwj/202308/t20230824_1935559.htm)
+  - 沙县区政府公布区政府与原沙县规范性文件清理表，同号载原沙县沙政办〔2013〕2号等失效废止文件，原件及清理状态分别查。
+- [沙县区人民政府行政规范性文件库（区政府）](https://www.fjsx.gov.cn/zfxxgkzl/zc/xzgfxwj/qxzf.htm)
+  - 区政府本级规范性文件目录，按公开题名、文号检索。
 - [三明市沙县区人民政府行政规范性文件清理栏目](https://www.fjsx.gov.cn/zfxxgkzl/zc/xzgfxwjql/)
   - 区政府门户清理栏目，展示标题、文号、日期及失效或废止标签并链接具体文件。动态公开，未公布完整时段，无现行有效清单。
 

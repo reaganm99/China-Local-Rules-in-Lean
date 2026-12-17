@@ -11,6 +11,8 @@
 - [关于印发《张家港市市级财政农业保险保费补贴资金管理办法》的通知](本级/规范性文件原文/n00c9b34bd8a8ea4.txt) · [官网](https://www.zjg.gov.cn/zjgszwz/fgw01kpcpuegmqtmtdktkgmd/202512/a99a961ffe6d4594a43cf15466582703.shtml)
 - [关于废止部分规范性文件的决定](本级/规范性文件原文/n32bd2e0c3b1558a.txt) · [官网](https://www.zjg.gov.cn/zjgszwz/fgw01kpcpuegmqtmtd/202309/174a69201c834d1095e5e1a489dc26b2.shtml)
 - [市政府关于印发《张家港市污水处理费征收使用管理办法》的通知](本级/规范性文件原文/n18e9c85cd4bf021.txt) · [官网](https://www.zjg.gov.cn/zjg/c100038/202109/745f9f556c3f41c2b0f0e2ac1f41abaa.shtml)
+- [市政府关于印发《张家港市落实<苏州市户籍准入管理办法>设置过渡期规定》的通知](本级/规范性文件原文/n8b9184bd0bd2e0f.txt) · [官网](https://www.zjg.gov.cn/zjg/szfwj01/202012/fbfe484eb6124ed6bb110cb228988ce8.shtml) · [已废止](https://www.zjg.gov.cn/zjg/c100038/202304/a41cf83ee0ef4f668e3012d06458622c.shtml)
+- [市政府关于废止和宣布失效部分规范性文件的决定](本级/规范性文件原文/n40d01a55fda4799.txt) · [官网](http://www.zjg.gov.cn/zjg/c100038/202102/050a84ae36064da09e9b30ff8d30fc84.shtml)
 - [市政府关于废止部分规范性文件的决定](本级/规范性文件原文/nc8b3c7b92ca7e79.txt) · [官网](https://www.zjg.gov.cn/zjg/c100038/202607/d795d28b0dbc4cc79dd19be54046259c.shtml)
 - [市政府关于调整市区禁止使用高排放非道路移动机械有关规定的通告](本级/规范性文件原文/n679572d34ec52d9.txt) · [官网](https://www.zjg.gov.cn/zjg/c100038/202211/183a57f0f1054844bb5e5375da396852.shtml)
 - [张家港市人民政府关于印发张家港市节约用水管理办法的通知](本级/规范性文件原文/n3b941783f87bb07.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/d4c14c0f-dccc-43b6-84ce-bed3634ca8cc)
@@ -19,6 +21,10 @@
 
 ## 本级官方目录与清理记录
 
+- [张家港市政府关于公布继续施行和拟修改规范性文件目录的通告（2021年）](https://www.zjg.gov.cn/zjg/c100038/202102/57ac510ad2de43f886d27f4713aa7f4b.shtml)
+  - 2021年清理目录，第79项可查张政发规〔2020〕3号。后续变动须另查。
+- [张家港市政府关于废止部分规范性文件的决定（2023年）](https://www.zjg.gov.cn/zjg/c100038/202306/0aef1dccae25480ba233180edea89daa.shtml)
+  - 2023年5月清理决定第20项列张政发规〔2020〕3号。此前张政发规〔2023〕7号亦有明示废止条款。
 - [张家港市人民政府关于公布继续施行和拟修改行政规范性文件目录的通告](https://www.zjg.gov.cn/zjg/c100038/202408/47d97370a4a94d90a14e23c46600ca46.shtml)
   - 张家港市人民政府，2024年，限市政府本级继续施行和拟修改文件。
 

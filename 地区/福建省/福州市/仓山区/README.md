@@ -9,6 +9,7 @@
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
 - [仓山区人民政府关于印发《关于支持加快海丝法务区福州片区仓山区块法务产业集聚若干措施》的通知](本级/规范性文件原文/n096e30d86948855.txt) · [官网](https://www.fzcangshan.gov.cn/xjwz/xxgk/zfxxgk/qzfwj/gzhgf/202611/t20261111_5392126.htm)
+- [仓山区人民政府办公室关于印发《仓山区建设项目多余砂石土处置监管工作机制》的通知](本级/规范性文件原文/n67592a5cb88633b.txt) · [官网](https://www.fzcangshan.gov.cn/xjwz/xxgk/zfxxgk/dfbmptlj/zfjzfgzbm/qrmzfbgs/fdzdgknr/gzhgf/202607/t20260723_5349639.htm)
 
 ## 本级官方目录与清理记录
 

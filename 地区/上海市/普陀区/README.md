@@ -11,6 +11,7 @@
 - [上海市普陀区人力资源和社会保障局上海市普陀区财政局关于2024年调整本区征地养老人员生活费发放标准的通知](本级/规范性文件原文/nafd3387240b33c2.txt) · [官网](https://www.shpt.gov.cn/zhengwu/gfxwj-rsjzcwj/2024/221/190828.html) · 原定期限届满
 - [上海市普陀区人力资源和社会保障局上海市普陀区财政局关于2025年调整本区征地养老人员生活费发放标准的通知](本级/规范性文件原文/n692580f51b4f833.txt) · [官网](https://www.shpt.gov.cn/zhengwu/wwbjgfxwjml-gfxwj/2025/231/198240.html) · 原定期限届满
 - [上海市普陀区人民政府关于印发《上海市普陀区房屋协议置换管理办法》的通知](本级/规范性文件原文/nf0714313f63cc15.txt) · [官网](https://service.shanghai.gov.cn/XingZhengWenDangKuJyh/XZGFDetails.aspx?docid=251204140039KnOvlq8KQDdloV3KLY4)
+- [上海市普陀区人民政府关于批转区财政局、区国资委制订的《上海市普陀区企业国有资本收益收缴管理办法》的通知](本级/规范性文件原文/ne1356435fa3e9f2.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=250225103355j2SyLIKonI97Wfnuk4M&type=xzgfxwj)
 - [关于印发《普陀区关于促进低保等低收入困难群体自立自强的实施办法》的通知](本级/规范性文件原文/n445cf62d03dfa4a.txt) · [官网](https://www.shanghai.gov.cn/nw12344/20251126/a8f8ef37b9a74a8090b51abbcb3a44bf.html)
 
 ## 本级官方目录与清理记录

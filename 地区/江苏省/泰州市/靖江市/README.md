@@ -8,6 +8,7 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [靖江市政府关于修订靖江市城市管理相对集中行政处罚权实施办法的通知](本级/规范性文件原文/n3684b90ea32ccba.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/51af4354-42a8-4c27-8cb6-6265b230478e)
 - [靖江市烟花爆竹燃放管理规定](本级/规范性文件原文/n6c29f05e6b77b5f.txt) · [官网](https://www.jingjiang.gov.cn/xxgk/fdzdgknr/fggw/szfwj/art/2021/art_7149680ed20345baa250b334d2fc1798.html) · [延长有效期](https://www.jingjiang.gov.cn/xxgk/fdzdgknr/fggw/szfwj/art/2026/art_21153987845a452ba5f43c2c8a60f088.html)
 - [靖江市重大行政决策程序实施办法](本级/规范性文件原文/nad089f1b49a1a02.txt) · [官网](https://www.jingjiang.gov.cn/xxgk/fdzdgknr/fggw/szfwj/art/2022/art_812ccc1a9a2b4807999d3125b1fba418.html)
 

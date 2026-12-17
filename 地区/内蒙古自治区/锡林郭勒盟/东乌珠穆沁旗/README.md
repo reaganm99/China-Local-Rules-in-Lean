@@ -10,6 +10,7 @@
 
 - [东乌旗人民政府办公室关于印发《东乌珠穆沁旗天然打草场管理办法》的通知](本级/规范性文件原文/nb9d554cddd7f7bc.txt) · [官网](https://www.dwq.gov.cn/dwq/zwgk/zfxxgkzl/fdzdgknr/xzgfxwj/nmylysl/2024051410154595953/index.html)
 - [东乌旗人民政府办公室关于印发《东乌珠穆沁旗惠民殡葬政策实施细则》的通知](本级/规范性文件原文/n4f07f6221e2397e.txt) · [官网](https://www.dwq.gov.cn/dwq/zwgk/zfxxgkzl/fdzdgknr/xzgfxwj/mzxczx/2025072210192829792/index.html)
+- [东乌旗人民政府办公室关于印发《东乌珠穆沁旗本级行政事业单位国有资产出租出借实施细则》的通知](本级/规范性文件原文/nd99ec63f3861983.txt) · [官网](https://www.dwq.gov.cn/dwq/zwgk/zfxxgkzl/fdzdgknr/xzgfxwj/zhzw/2024061715165486941/index.html)
 - [东乌珠穆沁旗人民政府关于印发《东乌珠穆沁旗以联营（入股）方式办理集体用地审批暂行规定》的通知](本级/规范性文件原文/nf926584c530f2db.txt) · [官网](https://www.dwq.gov.cn/dwq/zwgk/zfxxgkzl/fdzdgknr/xzgfxwj/gtzyny/2025101415165213018/index.html)
 
 ## 本级官方目录与清理记录

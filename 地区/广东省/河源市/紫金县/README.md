@@ -9,6 +9,7 @@
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
 - [紫金县人民政府办公室关于印发紫金县城镇国有历史建设用地容积率处理办法的通知](本级/规范性文件原文/n0342233b7bdb82c.txt) · [官网](https://www.zijin.gov.cn/gkmlpt/content/0/458/post_458785.html) · 原定期限届满
+- [紫金县人民政府办公室关于印发紫金县病媒生物预防控制管理规定实施办法的通知](本级/规范性文件原文/n520efc3e4b0dd39.txt) · [官网](http://www.zijin.gov.cn/gkmlpt/content/0/354/post_354581.html) · [已有修改](https://www.zijin.gov.cn/gkmlpt/content/0/474/post_474629.html)
 
 ## 本级官方目录与清理记录
 

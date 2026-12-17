@@ -8,12 +8,15 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [宣州区人民政府关于加强陆生野生动物猎捕管理的通告](本级/规范性文件原文/na38d326fcee93d4.txt) · [官网](https://www.xuanzhou.gov.cn/OpennessContent/show/3627154.html)
 - [宣州区人民政府办公室关于印发宣州区建筑垃圾管理办法（试行）的通知](本级/规范性文件原文/n7363f2b27d47664.txt) · [官网](https://www.xuanzhou.gov.cn/OpennessContent/show/3358427.html)
 
 ## 本级官方目录与清理记录
 
 - [宣城市2026年第3季度规范性文件报备目录（宣州区）](https://www.xuancheng.gov.cn/OpennessContent/show/3849535.html)
   - 宣城市政府公布的季度表第13项，宣区政秘〔2026〕20号。仅作该地当季度报备记录，不能据此推断现行效力。
+- [宣州区规范性文件库](https://www.xuanzhou.gov.cn/Gfxwj/)
+  - 区政府本级和区政府办公室文件标题、文号和成文日期目录，核宣区政秘〔2025〕52号和2024年清理结果等。
 - [宣州区人民政府关于公布区政府行政规范性文件清理结果的通知](https://www.xuanzhou.gov.cn/OpennessContent/show/3475988.html)
   - 据官网留存记录，2024-03-29，宣区政秘〔2024〕15号。仅反映本轮清理结果。完整范围以原页及附件为准。
 

@@ -10,6 +10,7 @@
 
 - [太仓市人民政府关于调整国Ⅲ及以下排放标准柴油货车限制通行的通告](本级/规范性文件原文/ndca65ccf3caadde.txt) · [官网](https://www.taicang.gov.cn/taicang/zfwj/202312/85735cad669442afafddf8b329f4a05a.shtml)
 - [太仓市人社局关于调整太仓市工伤保险费率及明确工伤保险参保生效时效的通知](本级/规范性文件原文/n7b11068bc426937.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/b8465dd2-6c5b-44ec-901f-d5eec6c91441)
+- [太仓市市级公共文化发展专项资金管理办法](本级/规范性文件原文/ndecdb168b47fa24.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/b9e1dbef-4ca4-4f2c-a9e6-08aca96c7939) · [已废止](https://www.taicang.gov.cn/taicang/tcczj05/202406/6cf5855345b8444290765bb7e678a872.shtml)
 - [太仓市社会工作者在职继续教育资助办法（试行）](本级/规范性文件原文/n4bb4dba7aa76b4f.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/11bcdfa7-9df0-4ee5-87f4-b6914dffb3f1)
 - [市政府关于印发《太仓市城市管理相对集中行政处罚权实施办法》的通知](本级/规范性文件原文/ncad731769934c4d.txt) · [官网](https://www.taicang.gov.cn/taicang/zfwj/202511/6dd7751f0f214e878e3b7237d182542f.shtml)
 - [市政府关于印发《太仓市城市绿线管理实施细则（修订）》的通知](本级/规范性文件原文/n0e07d3d2734ea17.txt) · [官网](https://www.taicang.gov.cn/taicang/zfwj/202605/ab97801d614d40488860306c74d7b866.shtml)

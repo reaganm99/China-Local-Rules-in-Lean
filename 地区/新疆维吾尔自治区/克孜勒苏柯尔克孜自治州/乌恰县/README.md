@@ -8,8 +8,10 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [关于乌恰县进一步规范政府采购工程采购活动的通知](本级/规范性文件原文/n0284fbb4ef206f3.txt) · [官网](https://www.xjwqx.gov.cn/xjwqx/c102975/202209/52e90919b7a94271afd6cc59295e87bc.shtml) · [已废止](https://www.xjwqx.gov.cn/xjwqx/c102975/202209/52e90919b7a94271afd6cc59295e87bc.shtml)
 - [关于印发《乌恰县农业水价综合改革精准补贴和节水奖励办法(试行)》的通知](本级/规范性文件原文/nfd26d9bc8b5b656.txt) · [官网](https://www.xjwqx.gov.cn/xjwqx/c112134/202303/7eef6a9bd6bc450589e58621f2b4f037.shtml) · [已废止](https://www.xjwqx.gov.cn/xjwqx/c112134/202505/300bfc31363e480b8c7632be6ed56712.shtml)
 - [关于印发《乌恰县地方国有企业国有资产监督管理办法》的通知](本级/规范性文件原文/n78a29b7a1f56438.txt) · [官网](https://www.xjwqx.gov.cn/xjwqx/c102983/202209/dacfa01680824e46b2189ffc57713675.shtml) · [已废止](https://www.xjwqx.gov.cn/xjwqx/c102982/202501/a6cdeaa1bbb6485e8396b9e8a612204f.shtml)
+- [关于印发《乌恰县城市规划区和城乡结合部居民房屋征收补偿安置办法》的通知](本级/规范性文件原文/nbea6b40737e2a26.txt) · [官网](https://www.xjwqx.gov.cn/xjwqx/c112134/202209/99a4027904a640cd81d46b6910939575.shtml)
 - [关于废止《乌恰县城市热力管理办法》的决定](本级/规范性文件原文/n9b7bad1e16e466c.txt) · [官网](http://www.xjwqx.gov.cn/xjwqx/c103032/202605/0ce72b25fb60475fa4485e5c9945e764.shtml)
 
 ## 本级官方目录与清理记录

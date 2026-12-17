@@ -11,6 +11,7 @@
 - [关于印发《连州市农村饮水工程运行经费保障制度》的通知](本级/规范性文件原文/nf1253cfeed33ef4.txt) · [官网](https://www.lianzhou.gov.cn/attachment/0/35/35802/1353566.pdf#page=53) · 原定期限届满
 - [连州市人民政府办公室关于《连州市市区城市基础设施配套费收费标准》延长有效期的通知](本级/规范性文件原文/n70f31ebe34b75c3.txt) · [官网](https://www.lianzhou.gov.cn/attachment/0/146/146865/1855455.pdf#page=40)
 - [连州市人民政府办公室关于印发《连州市实施“房地一体”农村不动产确权登记发证办法》的通知](本级/规范性文件原文/n6c828d34f0eca00.txt) · [官网](https://www.lianzhou.gov.cn/xxgk/fggw/gfxwj/content/post_1822027.html)
+- [连州市人民政府办公室关于废止《连州市“三旧”改造实施办法和配套政策的补充意见》的通知](本级/规范性文件原文/n352fb4031d17983.txt) · [官网](https://www.lianzhou.gov.cn/attachment/0/140/140227/1816555.pdf#page=96)
 
 ## 本级官方目录与清理记录
 

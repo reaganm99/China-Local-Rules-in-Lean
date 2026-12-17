@@ -11,9 +11,14 @@
 - [尤溪县人民政府关于印发尤溪县财政补贴城市公交管理暂行办法的通知](本级/规范性文件原文/n21df49a09af5dfd.txt) · [官网](https://www.fjyx.gov.cn/zfxxgkzl/zc/xzgfxwjql/201711/t20171124_1019718.htm) · [已废止](https://www.fjyx.gov.cn/zfxxgkzl/zc/xzgfxwj/202308/t20230809_1930960.htm)
 - [尤溪县人民政府关于扶持限额以上商贸企业和规模以上服务业企业发展措施的通知](本级/规范性文件原文/n172f8ae0298ead1.txt) · [官网](https://www.fjyx.gov.cn/zfxxgkzl/zc/xzgfxwjql/202206/t20220616_1797751.htm) · 原定期限届满
 - [尤溪县人民政府办公室关于印发尤溪县森林生态效益补偿资金管理实施办法的通知](本级/规范性文件原文/n6639938c613f0af.txt) · [官网](https://www.fjyx.gov.cn/zfxxgkzl/zc/xzgfxwjql/202308/t20230815_1932702.htm) · [已废止](https://www.fjyx.gov.cn/zfxxgkzl/zc/xzgfxwj/202510/t20251022_2163098.htm)
+- [尤溪县人民政府办公室关于印发尤溪县烈士纪念设施保护管理办法的通知](本级/规范性文件原文/nf186336e0e5173f.txt) · [官网](http://www.fjyx.gov.cn/zfxxgkzl/zc/xzgfxwj/202204/t20220408_1775081.htm)
 
 ## 本级官方目录与清理记录
 
+- [尤溪县人民政府关于公布行政规范性文件清理结果的通知](https://www.fjyx.gov.cn/zfxxgkzl/zc/xzgfxwj/202308/P020230828431135281413.pdf)
+  - 尤政规〔2023〕4号，四个附表提供继续有效、失效、废止、拟修改的规范性文件目录，第9页继续有效表第63项列尤政办〔2022〕3号。
+- [尤溪县人民政府行政规范性文件库（县政府）](https://www.fjyx.gov.cn/zfxxgkzl/zc/xzgfxwj/qxzf.htm)
+  - 县政府规范性文件库按标题文号检索，所核为县政府文件列表。
 - [尤溪县行政规范性文件清理](https://www.fjyx.gov.cn/zfxxgkzl/zc/xzgfxwjql/)
   - 县政府规范性文件清理专栏，含历史文件和效力标记，不能用栏目条数代替有效文件总数。
 

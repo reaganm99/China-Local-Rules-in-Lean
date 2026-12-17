@@ -8,6 +8,7 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [上海市松江区人民代表大会常务委员会讨论决定重大事项的规定](本级/规范性文件原文/n2799d80fbd66279.txt) · [官网](https://fgk.shrd.gov.cn/fgk/qrdShow?id=EACCEEC99D83485E09BE2C9F4D66FEBF&type=qrdgfxwj)
 - [上海市松江区人民政府关于印发《松江区政府质量奖管理办法》的通知](本级/规范性文件原文/nf2c5cb8ee416b1d.txt) · [官网](https://service.shanghai.gov.cn/xingzhengwendangkujyh/XZGFDetails.aspx?docid=260720142152LtrCQLvwJgb2bGMJVrs)
 
 ## 本级官方目录与清理记录

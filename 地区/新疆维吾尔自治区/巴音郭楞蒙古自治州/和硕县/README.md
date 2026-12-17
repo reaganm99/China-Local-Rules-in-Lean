@@ -10,6 +10,7 @@
 
 - [关于伯斯阿木水库供水定价的通知](本级/规范性文件原文/ndf133a00154db61.txt) · [官网](https://www.xjhs.gov.cn/xjhsx/c110584/202607/efd8f8a94da24d8082ff79eb5a27aca7.shtml)
 - [关于印发《关于禁止猎捕陆生野生动物的通告》的通知](本级/规范性文件原文/n9a4c47716e65f05.txt) · [官网](https://www.xjhs.gov.cn/xjhsx/c110584/202604/160a687550da4e8690dc864f58980dd0.shtml)
+- [关于印发《和硕县人民政府禁火通告》的通知](本级/规范性文件原文/n28bd5c2a7865615.txt) · [官网](https://www.xjhs.gov.cn/xjhsx/c110584/202305/548ddc2ed609499eaa7b2952a66efd31.shtml)
 - [关于调整和硕县普通住宅小区物业服务价格的通知](本级/规范性文件原文/n1bfa2888225b82f.txt) · [官网](https://www.xjhs.gov.cn/xjhsx/c110584/202407/2eccef8017cb4fb3ae0ffc2fc9839026.shtml)
 - [关于调整和硕县污水处理收费标准的通知](本级/规范性文件原文/nf6592724328183c.txt) · [官网](https://www.xjhs.gov.cn/xjhsx/c110584/202410/94560be4bef04823abfe9ab7109aae2a.shtml)
 

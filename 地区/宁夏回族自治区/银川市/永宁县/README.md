@@ -8,7 +8,10 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [永宁县人民政府关于印发《永宁县农村污水处理费征收管理办法》的通知](本级/规范性文件原文/n4932a16b707f4c9.txt) · [官网](https://www.nxyn.gov.cn/zwgk/gkbm/ynxzfbgs/fdzdgknr_65328/xzgfxwj_72512/xzf_72513/202512/t20251229_5121587.html)
+- [永宁县人民政府关于印发永宁县实行国家公务员医疗补助暂行办法的通知](本级/规范性文件原文/nc4c8aa428925dba.txt) · [官网](https://www.nxyn.gov.cn/zwgk/gkbm/ynxzfbgs/fdzdgknr_65328/xzgfxwj_72512/xzfb_72514/202311/t20231115_4351334.html)
 - [永宁县人民政府办公室关于修改部分行政规范性文件的决定](本级/规范性文件原文/n501600886622dce.txt) · [官网](https://www.nxyn.gov.cn/zwgk/gkbm/ynxzfbgs/fdzdgknr_65328/xzgfxwj_72512/xzfb_72514/202606/t20260630_5278028.html)
+- [永宁县人民政府办公室关于印发《永宁县高标准农田建设项目建后管护办法（试行）》的通知](本级/规范性文件原文/n3e3cf1b0e8e4bea.txt) · [官网](https://www.nxyn.gov.cn/zwgk/gkbm/ynxzfbgs/fdzdgknr_65328/xzgfxwj_72512/xzfb_72514/202503/t20250303_4842696.html)
 
 ## 本级官方目录与清理记录
 

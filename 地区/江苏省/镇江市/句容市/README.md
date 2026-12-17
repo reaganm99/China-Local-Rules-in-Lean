@@ -10,6 +10,7 @@
 
 - [句容市人民政府关于印发《句容市市政管线规划管理规定》的通知](本级/规范性文件原文/n9410cfb49b348fe.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/c8be9dd1-2ce4-409c-bbd5-ead96f202ac1)
 - [句容市市级农民合作社示范社评定及监测暂行办法](本级/规范性文件原文/ncd74002fa65797e.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/90c043b1-e248-41e6-bd66-1f50d7364cab)
+- [句容市政府采购信用管理暂行办法](本级/规范性文件原文/n1ce85d35844639e.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/23c9ad87-e6af-4496-b4cd-14cae74806c8)
 - [宁句城际轨道交通句容段管理办法](本级/规范性文件原文/n449efb543ad16e5.txt) · [官网](https://www.jurong.gov.cn/jurong/c100277/202312/82894580754f4fe186a5b621c18341f8.shtml) · 原定期限届满
 
 ## 本级官方目录与清理记录
