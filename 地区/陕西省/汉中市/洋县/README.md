@@ -10,6 +10,7 @@
 
 - [洋规[2015]003-县政府002关于印发洋县获得驰著名商标称号企业奖励办法的通知](本级/规范性文件原文/n0d91d7e3947674f.txt) · [官网](https://www.yangxian.gov.cn/yxzf/yxzwgk/zfwj/gfxwj/201611/d50cadd66f9a415bad755ef100d238e9.shtml)
 - [洋规[2015]005—县政办003关于印发《洋县GAP认证奖励管理办法》的通知](本级/规范性文件原文/n97cbc438b33ad57.txt) · [官网](https://www.yangxian.gov.cn/yxzf/yxzwgk/zfwj/gfxwj/201611/df8f3a9e84104372a1ed0d76a9e5385a.shtml) · 原页标注失效
+- [洋规[2016]006-政府办004关于印发《洋县农民工工资保证金管理暂行办法》的通知](本级/规范性文件原文/n3e2ca7a9cbfa0ec.txt) · [官网](https://www.yangxian.gov.cn/yxzf/yxzwgk/zfwj/gfxwj/201612/71a8464a97e54951be07ebd4e196e09b.shtml)
 - [洋规[2017]006-县政府001关于印发《洋县促进科技成果转化的实施办法（试行）》的通知](本级/规范性文件原文/n76179bd96cb4303.txt) · [官网](https://www.yangxian.gov.cn/yxzf/yxzwgk/zfwj/gfxwj/201707/a9e1a034f6af48cf938fb2dedbdefa8c.shtml)
 - [洋规〔2015〕001-县政办001关于印发洋县烟花爆竹燃放安全管理办法的通知](本级/规范性文件原文/n590a4e8ea269312.txt) · [官网](https://www.yangxian.gov.cn/yxzf/yxzwgk/zfwj/gfxwj/202010/83c823e0dfce4208b3df7a120a934ff7.shtml) · 原定期限届满
 - [洋规〔2015〕002-县政府001关于印发企业节能减排认证奖励暂行办法的通知](本级/规范性文件原文/nfc9a1354b1f2d16.txt) · [官网](https://www.yangxian.gov.cn/yxzf/yxzwgk/zfwj/gfxwj/201611/1b4b711c26b743449248e7757db2a9a0.shtml)

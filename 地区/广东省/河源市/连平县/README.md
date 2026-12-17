@@ -10,6 +10,7 @@
 
 - [关于限制105国道穿行城区路段大中型货车、工程车及危化品用车通行的通告](本级/规范性文件原文/n63f4ff279d272a0.txt) · [官网](https://www.lianping.gov.cn/gkmlpt/content/0/521/post_521138.html)
 - [连平县人民政府关于加强生猪屠宰管理工作的通告](本级/规范性文件原文/n8b52586e2477e2c.txt) · [官网](https://www.lianping.gov.cn/gkmlpt/content/0/605/post_605773.html)
+- [连平县人民政府关于连平县农村宅基地分配资格认定的指导意见](本级/规范性文件原文/n79538d129c37597.txt) · [官网](http://www.lianping.gov.cn/gkmlpt/content/0/408/post_408420.html) · 原定期限届满
 
 ## 本级官方目录与清理记录
 

@@ -8,6 +8,7 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [无锡市江阴市农田水利工程运行管护市级专项资金管理办法](本级/规范性文件原文/na31d87e5d151a53.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/4d1a8de4-778e-4ef5-a0a1-4aa1367c7e27) · [已废止](https://wjk.jsrd.gov.cn:8004/details/4d1a8de4-778e-4ef5-a0a1-4aa1367c7e27)
 - [无锡市江阴市城乡居民基本养老保险办法](本级/规范性文件原文/n4efb49d57e47219.txt) · [官网](https://www.jiangyin.gov.cn/doc/2020/12/17/911364.shtml)
 - [无锡市江阴市家庭经济困难学生认定实施细则](本级/规范性文件原文/ndbd5aaae3e8e696.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/4197c56a-c601-4bfc-988c-49120debbd74)
 - [无锡市江阴市病死生猪和病害猪产品无害化处理管理办法](本级/规范性文件原文/n65d3a42f91590ce.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/08ade084-b1d7-44cc-ab2c-831597931f42)

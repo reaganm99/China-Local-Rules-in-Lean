@@ -8,6 +8,7 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [花山区人民政府关于印发《花山区鼓励科技创新若干政策》的通知](本级/规范性文件原文/nc8acb413690f165.txt) · [官网](https://www.mashsq.gov.cn/xxgk/xzgfxwjk/detail/62e1e9d9886688550f8b46ae.html) · [已废止](https://www.mashsq.gov.cn/xxgk/xzgfxwjk/detail/62e1e9d9886688550f8b46ae.html)
 - [花山区人民政府办公室关于印发《花山区政府投资（建设）项目招投标监督管理办法》的通知](本级/规范性文件原文/n117b1cbbabb6333.txt) · [官网](https://www.mashsq.gov.cn/xxgk/xzgfxwjk/detail/637ee548886688627c8b456d.html) · [已废止](https://www.mashsq.gov.cn/xxgk/openness/detail/content/6611ed37886688d0188b4577.html)
 
 ## 本级官方目录与清理记录

@@ -8,6 +8,10 @@
 
 - [巩义市人民政府继续有效的行政规范性文件目录](https://public.gongyishi.gov.cn/attachment/%E9%99%84%E4%BB%B6.pdf?vqayI8PEmbw4sZANOKBLAQ9CCroor4sOk9UQPD9NnctHlVOmhriqe_FoH9F6m8sAOzFsObt12BKBqQwauyy7zlBskEM5bnal=)
   - 巩义市政府2024年行政规范性文件清理决定的官网附表，配套官方说明确认清理截至2024年4月30日市政府及办公室公布的文件。官方PDF可读，继续有效目录列118件，已抽查多页。
+- [2023年第二季度郑州市行政规范性文件备案目录（巩义市）](https://zzsfj.zhengzhou.gov.cn/gfxwjgl/7821991.jhtml)
+  - 在区县报送表中按文号检索巩政文〔2023〕21号、巩政办〔2023〕7号、巩政〔2023〕5号。需另核报备备注、文件性质和效力。
+- [2023年第四季度郑州市行政规范性文件备案目录（巩义市）](https://zzsfj.zhengzhou.gov.cn/gfxwjgl/8208298.jhtml)
+  - 在区县报送表中按文号检索巩政办〔2023〕18号、巩政办〔2023〕16号、巩政办〔2023〕15号。需另核报备备注、文件性质和效力。
 - [2024年第一季度郑州市行政规范性文件备案目录（巩义市）](https://zzsfj.zhengzhou.gov.cn/gfxwjgl/8618120.jhtml)
   - 郑州市司法局备案表巩义市分栏第1项，文号为巩政通〔2024〕1号。限当期列明的县级备案项目，排除标为非规的条目。
 - [2024年第二季度郑州市行政规范性文件备案目录（巩义市）](https://zzsfj.zhengzhou.gov.cn/gfxwjgl/8634538.jhtml)

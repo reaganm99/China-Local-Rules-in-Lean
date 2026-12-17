@@ -9,6 +9,7 @@
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
 - [关于印发《秦淮区国有房产出租管理办法》的通知](本级/规范性文件原文/n47bbebdc2e07a0a.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/cfb333bb-02e2-4c6b-94d4-d7cfd84ed484)
+- [南京市人民政府关于印发《秦淮区扶持“江苏网络文学谷”产业发展的政策措施》的通知](本级/规范性文件原文/n40b99e4a08ccca3.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/0f2e2238-0d75-429a-ba7b-7e663c131150)
 - [南京市秦淮区国有土地上房屋征收补偿补助奖励规定](本级/规范性文件原文/nda693faa2dda1f9.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/fe8a6775-2025-45da-867d-8e04a178688f)
 - [南京市秦淮区推进古民居保护与利用管理办法](本级/规范性文件原文/n0e928dc3aadd07a.txt) · [官网](https://www.njqh.gov.cn/qhqrmzf/202309/t20230914_4010957.html)
 

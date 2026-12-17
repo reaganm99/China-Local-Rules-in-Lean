@@ -4,12 +4,20 @@
 
 县级 · 市辖区 · 440113
 
+## 本级其他规范性文件正文
+
+按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
+
+- [关于恢复市桥城区步行街灯光夜市车辆昼夜通行的通告](本级/规范性文件原文/n6a2c04da44708a1.txt) · [官网](http://www.panyu.gov.cn/zwgk/zcwj/fzqzfwj/content/post_4456894.html) · 原页标注失效
+- [印发关于加快广州国际商品展贸城招商引资的若干扶持措施的通知](本级/规范性文件原文/n08ebf01cbffa513.txt) · [官网](https://www.panyu.gov.cn/zwgk/zcwj/fzqzfwj/content/post_4491649.html) · 原页标注失效
+- [印发广州市番禺区困难群众、优抚对象及退役士兵临时救助实施办法的通知（番府办〔2010〕50号）](本级/规范性文件原文/nad53a0f9b08ac92.txt) · [官网](http://www.panyu.gov.cn/gkmlpt/content/5/5014/post_5014549.html) · 原页标注失效
+- [印发广州市番禺区实施《广州市重大行政决策程序规定》办法的通知](本级/规范性文件原文/ne87bf696ce6fa1a.txt) · [官网](https://www.panyu.gov.cn/zwgk/zcwj/fzqzfwj/content/post_4457451.html) · 原页标注失效
+- [印发解决外来务工人员子女在番禺区接受义务教育暂行办法（试行）的通知（番府〔2010〕110号）](本级/规范性文件原文/nf11fde85ff40d98.txt) · [官网](http://www.panyu.gov.cn/gkmlpt/content/4/4943/post_4943505.html) · 历史文件
+
 ## 本级官方目录与清理记录
 
 - [番禺区政府规范性文件库](https://www.panyu.gov.cn/zwgk/zfgfxwjk/index.html)
   - 区政府动态库；逐件正文入口，完整时间覆盖未核
-
-本级正文待补。
 
 | 地名 | 类别 | 代码 | 其他规范性文件（含下级） | 线索（含下级） | Lean 模型（含下级） |
 |---|---|---|---:|---:|---:|

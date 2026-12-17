@@ -9,6 +9,8 @@
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
 - [东源县人民政府关于印发《东源县行政规范性文件管理规定》的通知](本级/规范性文件原文/nb87f032c17b0f51.txt) · [官网](http://www.gddongyuan.gov.cn/dyzw/zwwj/gfxwj/content/post_483104.html)
+- [东源县人民政府办公室印发东源县促进企业上规上限有关奖励措施的通知](本级/规范性文件原文/n0a7ff64515acc30.txt) · [官网](http://www.gddongyuan.gov.cn/dyzw/zwwj/gfxwj/content/post_502365.html) · [已废止](https://www.gddongyuan.gov.cn/dyzw/zwwj/gfxwj/content/post_615262.html)
+- [东源县人民政府办公室印发东源县促进企业上规上限有关奖励措施（修订）的通知](本级/规范性文件原文/nd6fc2e7f0d365c2.txt) · [官网](http://www.gddongyuan.gov.cn/gkmlpt/content/0/560/post_560201.html) · 历史文件
 - [东源县关于促进乡村民宿发展推动乡村产业振兴的指导意见](本级/规范性文件原文/n124affd8a753bff.txt) · [官网](https://www.gddongyuan.gov.cn/dyzw/zwwj/gfxwj/content/post_448390.html) · 原定期限届满
 
 ## 本级官方目录与清理记录

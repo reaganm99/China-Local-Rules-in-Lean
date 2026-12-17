@@ -10,6 +10,7 @@
 
 - [乌审旗人民政府关于公布乌审旗公共租赁住房管理实施细则的通知](本级/规范性文件原文/n2574ec7d24d212a.txt) · [官网](https://wsq.gov.cn/zwgk/zc/xzgfxwj/xxyxgfxwjk/202311/t20231104_1751629.html)
 - [乌审旗人民政府办公室关于印发《乌审旗矿山地质环境治理恢复基金使用办法》的通知](本级/规范性文件原文/naed03a110f606e0.txt) · [官网](https://wsq.gov.cn/zwgk/zc/xzgfxwj/xxyxgfxwjk/202411/t20241111_1751631.html)
+- [乌审旗民政局关于印发《乌审旗绿色惠民殡葬实施细则》的通知](本级/规范性文件原文/nbb0e88c144e56a7.txt) · [官网](https://wsq.gov.cn/zwgk/zc/xzgfxwj/xxyxgfxwjk/202512/t20251212_1751635.html)
 
 ## 本级官方目录与清理记录
 

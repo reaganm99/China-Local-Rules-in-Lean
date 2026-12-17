@@ -12,6 +12,7 @@
 - [关于印发阳山县特殊遗体火化管理工作暂行规定的通知](本级/规范性文件原文/ncb39753a3caf745.txt) · [官网](https://www.yangshan.gov.cn/xxgk/jcgk/content/post_1642119.html) · [已废止](https://www.yangshan.gov.cn/gkmlpt/content/2/2201/post_2201554.html)
 - [关于调整阳山县公办幼儿园收费标准的通知](本级/规范性文件原文/n11a02baa1404a94.txt) · [官网](https://www.yangshan.gov.cn/xxgk/fgwj/gfxwj/content/post_1457617.html) · 原定期限届满
 - [阳山县人民政府关于印发阳山县城镇垃圾处理费收费管理规定的通知](本级/规范性文件原文/n40b6023da21e6d0.txt) · [官网](https://www.yangshan.gov.cn/xxgk/fgwj/gfxwj/content/post_1554891.html)
+- [阳山县人民政府关于印发阳山县管道燃气工程建设管理规定的通知](本级/规范性文件原文/n1231e3598054f0a.txt) · [官网](https://www.yangshan.gov.cn/xxgk/fgwj/gfxwj/content/post_1911954.html)
 - [阳山县人民政府关于废止《关于全面实行遗体火葬的规定》等5份文件的通知](本级/规范性文件原文/n5631f24cd586f53.txt) · [官网](https://www.yangshan.gov.cn/gkmlpt/content/2/2201/post_2201554.html)
 
 ## 本级官方目录与清理记录

@@ -11,6 +11,7 @@
 - [泾源县人民政府关于保留、宣布失效和修订部分涉企行政规范性文件、涉企政策性文件的决定](本级/规范性文件原文/n5e820434c393724.txt) · [官网](https://www.nxjy.gov.cn/xxgk_13518/zfxxgkml/wjyfg/zcfg/gfxwjian/202410/t20241029_4711021.html)
 - [泾源县人民政府办公室关于印发《泾源县中小微企业转贷资金使用管理暂行办法》的通知](本级/规范性文件原文/ncc82cd84edce767.txt) · [官网](https://www.nxjy.gov.cn/xxgk_13518/zfxxgkml/wjyfg/zcfg/gfxwjian/202607/t20260716_5290834.html)
 - [泾源县人民政府办公室关于印发《泾源县农业用水精准补贴和节水奖励机制方案》的通知](本级/规范性文件原文/n19ce28b3e67d7a3.txt) · [官网](https://www.nxjy.gov.cn/xxgk_13518/zfxxgkml/wjyfg/zcfg/gfxwjian/202310/t20231013_4309371.html) · 原定期限届满
+- [泾源县人民政府办公室关于印发《泾源县政府投资项目竣工验收管理办法（试行）》的通知](本级/规范性文件原文/nef9982450e9c95b.txt) · [官网](https://www.nxjy.gov.cn/xxgk_13518/zfxxgkml/wjyfg/zcfg/gfxwjian/202101/t20210122_2577135.html) · 原定期限届满
 - [泾源县人民政府办公室关于调整泾源县公办幼儿园及普惠性民办幼儿园保育教育费收费标准的通知](本级/规范性文件原文/ne9048ef0bb9c40b.txt) · [官网](https://www.nxjy.gov.cn/xxgk_13518/zfxxgkml/wjyfg/zcfg/gfxwjian/)
 
 ## 本级官方目录与清理记录

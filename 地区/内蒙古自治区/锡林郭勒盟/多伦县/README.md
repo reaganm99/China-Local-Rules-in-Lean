@@ -9,6 +9,7 @@
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
 - [多伦县人民政府关于印发《多伦县河道清淤疏浚采砂管理办法》的通知](本级/规范性文件原文/n370ae9b90d5933f.txt) · [官网](https://www.dlx.gov.cn/dlx/zwgk/zfxxgk/fdzdgknr/gfxwj/nmylysl/2025071717474776380/index.html)
+- [多伦县人民政府关于印发《多伦县草畜平衡和禁牧管理办法（暂行）》的通知](本级/规范性文件原文/nc54294f8e40df2b.txt) · [官网](https://www.dlx.gov.cn/dlx/zwgk/zfxxgk/fdzdgknr/gfxwj/nmylysl/2024040709450276347/index.html) · 原定期限届满
 
 | 地名 | 类别 | 代码 | 其他规范性文件（含下级） | 线索（含下级） | Lean 模型（含下级） |
 |---|---|---|---:|---:|---:|

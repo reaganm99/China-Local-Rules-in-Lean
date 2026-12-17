@@ -8,6 +8,7 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [射阳县公益性公墓管理办法（试行）](本级/规范性文件原文/n09ca7d10b514bc3.txt) · [官网](https://www.sheyang.gov.cn/art/2024/1/12/art_12387_4134090.html)
 - [射阳县国有土地上房屋征收与补偿办法的补充意见（试行）](本级/规范性文件原文/n40e41b04a84cac2.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/e993e4ad-7d14-41eb-abca-889a62618233)
 - [盐城市射阳县县长质量奖管理办法](本级/规范性文件原文/nef19b1043025e16.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/15c98b23-f995-4a9b-8543-be597a092f9c)
 - [盐城市射阳县安全生产专项资金管理办法](本级/规范性文件原文/nbb4e31ba3db37f0.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/f00e3140-e780-47b5-b2ba-6fa26aff0711)

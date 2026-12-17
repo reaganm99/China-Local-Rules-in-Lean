@@ -8,6 +8,8 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [源城区人民政府办公室关于印发源城区促进制造业高质量发展若干措施的通知](本级/规范性文件原文/n933dcf553d5ced6.txt) · [官网](https://www.gdyc.gov.cn/zwgk/ztlm/gfxwj/content/post_575193.html) · [已废止](https://www.gdyc.gov.cn/zwgk/ztlm/gfxwj/content/post_575193.html)
+- [源城区人民政府办公室关于印发源城区制造业招商引资奖励办法的通知](本级/规范性文件原文/n02c20bca2292a98.txt) · [官网](https://www.gdyc.gov.cn/zwgk/zfgb/gfxwj/content/post_598673.html) · [已废止](https://www.gdyc.gov.cn/zwgk/zfgb/gfxwj/content/post_598673.html)
 - [源城区财政局源城区农业农村局源城区水务局关于印发《源城区农业水价综合改革精准补贴及节水奖励办法》的通知](本级/规范性文件原文/n6e48d33f3f6ff64.txt) · [官网](https://www.gdyc.gov.cn/hyycczj/gkmlpt/content/0/628/post_628498.html)
 
 ## 本级官方目录与清理记录

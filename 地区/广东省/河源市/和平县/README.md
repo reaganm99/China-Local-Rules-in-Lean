@@ -8,7 +8,15 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [和平县人民政府关于印发《和平县农村公益性公墓管理办法》的通知](本级/规范性文件原文/n12be42dceae2e04.txt) · [官网](https://www.heping.gov.cn/gkmlpt/content/0/714/post_714037.html)
+- [和平县人民政府关于印发《和平县水电气价格优惠政策》的通知](本级/规范性文件原文/ndba5c130cb19806.txt) · [官网](https://www.heping.gov.cn/gkmlpt/content/0/705/post_705104.html)
+- [和平县人民政府关于印发和平县农村公益性公墓管理办法（试行）的通知](本级/规范性文件原文/nef3351476fce59f.txt) · [官网](http://www.heping.gov.cn/gkmlpt/content/0/473/post_473840.html) · 原定期限届满
+- [和平县人民政府关于在县城规定范围内禁止燃放烟花爆竹的通告](本级/规范性文件原文/n95efaa803f4b23f.txt) · [官网](https://www.heping.gov.cn/gkmlpt/content/0/479/post_479230.html) · [已废止](https://www.heping.gov.cn/gkmlpt/content/0/639/post_639147.html)
+- [和平县人民政府关于城区禁止燃放烟花爆竹的通告](本级/规范性文件原文/n7db7eece60b7a25.txt) · [官网](https://www.heping.gov.cn/gkmlpt/content/0/639/post_639147.html)
+- [和平县人民政府办公室关于印发《和平县公共资源有偿使用管理办法（试行）》的通知](本级/规范性文件原文/nb79d912a954e262.txt) · [官网](https://www.heping.gov.cn/gkmlpt/content/0/626/post_626513.html)
 - [和平县人民政府办公室关于印发《和平县涉河建设项目管理规定》的通知](本级/规范性文件原文/nf7f3edfa6ebc620.txt) · [官网](https://www.heping.gov.cn/gkmlpt/content/0/704/post_704175.html)
+- [和平县人民政府办公室关于印发和平县农村饮用水工程供水价格管理办法的通知](本级/规范性文件原文/n9142ec800bd8726.txt) · [官网](https://www.heping.gov.cn/gkmlpt/content/0/379/post_379073.html) · 原定期限届满
+- [和平县人民政府办公室关于印发和平县新上规模以上服务业、限额以上商贸业主体奖励标准的通知](本级/规范性文件原文/n7949d445d5096d6.txt) · [官网](https://www.heping.gov.cn/gkmlpt/content/0/714/post_714039.html)
 
 ## 本级官方目录与清理记录
 

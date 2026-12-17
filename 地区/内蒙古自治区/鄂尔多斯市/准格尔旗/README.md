@@ -8,6 +8,7 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [准格尔旗人民政府关于印发《准格尔旗学生校外托管机构管理办法》的通知](本级/规范性文件原文/n6601978f9b2d1c9.txt) · [官网](https://zge.gov.cn/zwgk/zfxxgk/zc/xzgfxwj/xxyxgfxwjk/202411/t20241108_1911271.html)
 - [准格尔旗人民政府关于印发《准格尔旗工矿商贸企业及景区办公生活用房建设管理办法》的通知](本级/规范性文件原文/nff034637131888d.txt) · [官网](https://www.zge.gov.cn/zwgk/zfxxgk/fdzdgknr1/xzgfxwj2026/202406/t20240624_1911265.html)
 - [准格尔旗人民政府关于印发《准格尔旗电动汽车充换电基础设施建设运营管理办法》的通知](本级/规范性文件原文/n8368617a406b483.txt) · [官网](https://www.zge.gov.cn/zwgk/zfxxgk/zc/xzgfxwj/xxyxgfxwjk/202507/t20250701_1911276.html)
 

@@ -9,8 +9,15 @@
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
 - [县人民政府关于公布涉企规范性文件专项清理结果的决定](本级/规范性文件原文/n0c02b65fd4e4f81.txt) · [官网](http://www.jiayu.gov.cn/xxgk/zc/zfwj_12198/202412/t20241226_3856149.shtml)
+- [县人民政府关于印发促进外贸发展实施办法的通知](本级/规范性文件原文/nef83f21c000bda5.txt) · [官网](http://www.jiayu.gov.cn/xxgk/zc/zfwj_12198/201410/t20141008_1307862.shtml) · [已废止](http://www.jiayu.gov.cn/xxgk/zc/zfwj_12198/202401/t20240111_3436139.shtml)
 - [县人民政府办公室关于印发嘉鱼县农村集体经营性建设用地入市土地增值收益调节金征收使用管理办法的通知](本级/规范性文件原文/n68df9eeae0ae3e0.txt) · [官网](http://www.jiayu.gov.cn/xxgk/zc/zfwj_12198/202611/t20261103_9081645.shtml)
 - [县人民政府办公室关于印发嘉鱼县农村饮水安全工程维修养护基金管理暂行办法的通知](本级/规范性文件原文/ne7db370ad08012d.txt) · [官网](http://www.jiayu.gov.cn/xxgk/zc/zfwj_12198/202504/t20250425_3975194.shtml)
+- [县人民政府办公室关于印发嘉鱼县工程建设项目竣工联合验收管理办法（试行）的通知](本级/规范性文件原文/n63da5bb18cd56dd.txt) · [官网](http://www.jiayu.gov.cn/xxgk/zc/zfwj_12198/201907/t20190710_1784102.shtml) · [已废止](http://www.jiayu.gov.cn/xxgk/zc/zfwj_12198/202401/t20240111_3436139.shtml)
+- [县人民政府办公室关于印发嘉鱼县成品油加油站（点、码头）规划与建设管理办法的通知](本级/规范性文件原文/n6ddb1ec1b969d58.txt) · [官网](http://www.jiayu.gov.cn/xxgk/zc/zfwj_12198/201508/t20150831_1307856.shtml) · [已废止](http://www.jiayu.gov.cn/xxgk/zc/zfwj_12198/202401/t20240111_3436139.shtml)
+- [县人民政府办公室关于印发嘉鱼县梯度培育市场主体购房补贴措施的通知](本级/规范性文件原文/n8da9322895de88f.txt) · [官网](http://www.jiayu.gov.cn/xxgk/zc/zfwj_12198/202503/t20250319_3945491.shtml)
+- [县人民政府办公室关于印发地理标志保护产品嘉鱼莲藕专用标志使用管理办法的通知](本级/规范性文件原文/n889273ccfd7298a.txt) · [官网](http://www.jiayu.gov.cn/xxgk/zc/zfwj_12198/201801/t20180104_1307976.shtml) · [宣布失效](http://www.jiayu.gov.cn/xxgk/zc/zfwj_12198/202401/t20240111_3436139.shtml)
+- [县人民政府办公室关于印发地理标志保护产品嘉鱼鱼圆专用标志使用管理办法的通知](本级/规范性文件原文/na4e963ff5222d3b.txt) · [官网](http://www.jiayu.gov.cn/xxgk/zc/zfwj_12198/201508/t20150819_1307879.shtml) · [已废止](http://www.jiayu.gov.cn/xxgk/zc/zfwj_12198/202112/t20211201_2448968.shtml)
+- [县人民政府办公室关于调整房产税和城镇土地使用税征收范围及土地征收等级的通知](本级/规范性文件原文/n2bc82a2c05fc0bb.txt) · [官网](http://www.jiayu.gov.cn/xxgk/zc/zfwj_12198/201701/t20170111_1307907.shtml)
 - [嘉鱼县人民政府关于公布行政规范性文件清理结果的决定](本级/规范性文件原文/n52e1a157b2f91be.txt) · [官网](http://www.jiayu.gov.cn/xxgk/zc/zfwj_12198/202401/t20240111_3436139.shtml)
 
 ## 本级官方目录与清理记录

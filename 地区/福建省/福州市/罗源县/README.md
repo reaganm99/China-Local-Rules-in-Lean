@@ -9,12 +9,15 @@
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
 - [罗源县人民政府关于印发罗源县农村宅基地“一户一宅”认定标准指导意见的通知](本级/规范性文件原文/n2d3b238a166071d.txt) · [官网](https://www.luoyuan.gov.cn/xjwz/zwgk/zfxxgk/zc/xzgfxwj/202406/t20240613_4842271.htm)
+- [罗源县人民政府办公室关于印发《罗源县公共租赁住房管理办法》的通知](本级/规范性文件原文/nfa357877ee5198b.txt) · [官网](https://www.luoyuan.gov.cn/xjwz/zwgk/zfxxgk/dfbmptlj/xrmzfgzbmhgljg/rmzfbgs/zc/xzgfxwj/201305/t20130523_1235255.htm)
 - [罗源县人民政府办公室关于印发罗源县免除基本殡葬服务费实施方案的通知](本级/规范性文件原文/n2537c54a6722c3c.txt) · [官网](https://www.luoyuan.gov.cn/xjwz/zwgk/zfxxgk/dfbmptlj/xrmzfgzbmhgljg/rmzfbgs/zc/xzgfxwj/202303/t20230330_4576651.htm)
 
 ## 本级官方目录与清理记录
 
 - [福州市行政规范性文件库（罗源县）](https://minhou.fuzhou.gov.cn/zfxxgkzl/szfbmjxsqxxgk/szfbmxxgk/fzsrmzf/zc/gfxwj/)
   - 选择“罗源县”。市级政府专栏设县市区入口。只查所选县市区制定的规范性文件。
+- [罗源县政府2024年度行政规范性文件报送备案目录](https://sfj.fuzhou.gov.cn/xxgk/tzgg/202504/P020250411375624218753.pdf#page=5)
+  - 福州市司法局2025-04-11公布县级备案附件2，跳至罗源县第十一节起始页，当年报送备案5件，列文号及标题。只反映当年报送福州市政府备案范围。
 - [罗源县2025年度政府报送备案的行政规范性文件目录](https://www.fuzhou.gov.cn/zwgk/tzgg/202604/P020260414391685172552.pdf#page=4)
   - 福州市司法局2026年4月14日公布，直达第4页罗源县小节。限2025年度本级政府或政府办公室向市政府报备文件，附文号和标题，无逐件正文，不能作为完整现行有效目录。
 - [罗源县人民政府关于公布行政规范性文件清理结果的决定](https://www.luoyuan.gov.cn/xjwz/zwgk/zfxxgk/zc/xzgfxwj/202512/P020260330626072139291.pdf)

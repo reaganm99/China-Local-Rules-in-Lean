@@ -10,8 +10,11 @@
 
 - [贺兰县人民政府关于公布2023年行政规范性文件清理结果的决定](本级/规范性文件原文/nf13f6652e6ee84a.txt) · [官网](https://www.nxhl.gov.cn/xxgk_7799/zfbmzsjgxxgkml/hlxzfb/xxgkml/xzgfxwj_72537/xzf_72538/202402/t20240209_4457238.html)
 - [贺兰县人民政府关于印发《贺兰县促进商贸服务业重点领域高质量发展的若干政策》的通知](本级/规范性文件原文/n2813ed82d283e9e.txt) · [官网](https://www.nxhl.gov.cn/xxgk_7799/zfbmzsjgxxgkml/hlxzfb/xxgkml/xzgfxwj_72537/xzf_72538/202409/t20240930_4680844.html) · 原定期限届满
+- [贺兰县人民政府关于印发《贺兰县非经营性政府投资项目代建制管理办法（试行）》的通知](本级/规范性文件原文/n495c2efa6506ed5.txt) · [官网](https://www.nxhl.gov.cn/xxgk_7799/zfbmzsjgxxgkml/hlxzfb/xxgkml/xzgfxwj_72537/xzf_72538/202603/t20260311_5189677.html)
 - [贺兰县人民政府办公室关于印发《贺兰县2026年新能源汽车下乡专项活动实施方案》的通知](本级/规范性文件原文/n910f183ae7765d3.txt) · [官网](https://www.nxhl.gov.cn/xxgk_7799/zfbmzsjgxxgkml/hlxzfb/xxgkml/xzgfxwj_72537/xzfb_72539/202608/t20260825_5321543.html)
 - [贺兰县人民政府办公室关于印发《贺兰县关于逐步推行免费学前教育实施方案》的通知](本级/规范性文件原文/n57a6fd089ab027c.txt) · [官网](https://www.nxhl.gov.cn/xxgk_7799/zfbmzsjgxxgkml/hlxzfb/xxgkml/xzgfxwj_72537/xzfb_72539/202512/t20251211_5105801.html)
+- [贺兰县人民政府办公室关于印发《贺兰县帮扶项目资产监督管理办法(试行)》的通知](本级/规范性文件原文/nfe5ea4d25d11304.txt) · [官网](https://www.nxhl.gov.cn/xxgk_7799/zfbmzsjgxxgkml/hlxzfb/xxgkml/xzgfxwj_72537/xzfb_72539/202509/t20250919_5028601.html)
+- [贺兰县人民政府办公室关于印发《贺兰县打击整治传销举报奖励办法》的通知](本级/规范性文件原文/nfc30c2ad676d299.txt) · [官网](https://www.nxhl.gov.cn/xxgk_7799/zfbmzsjgxxgkml/hlxzfb/xxgkml/xzgfxwj_72537/xzfb_72539/202509/t20250911_5017367.html)
 - [贺兰县人民政府办公室关于印发《贺兰县推动科技创新引领高质量发展的实施意见（2024-2026）（修订）》的通知](本级/规范性文件原文/nc7db95166bb9329.txt) · [官网](https://www.nxhl.gov.cn/xxgk_7799/zfbmzsjgxxgkml/hlxzfb/xxgkml/xzgfxwj_72537/xzfb_72539/202601/t20260107_5129285.html)
 - [贺兰县人民政府办公室关于废止贺兰县招商顾问管理办法（试行）的决定](本级/规范性文件原文/n8f6214a1dc316b2.txt) · [官网](https://www.nxhl.gov.cn/xxgk_7799/zfbmzsjgxxgkml/hlxzfb/xxgkml/xzgfxwj_72537/xzfb_72539/202509/t20250911_5017377.html)
 

@@ -12,6 +12,7 @@
 - [如皋市人民政府关于宣布失效一批政策文件的通知](本级/规范性文件原文/n8aa1d2cae867e5f.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/2474c431-1614-45c6-972a-67e7709d2af3)
 - [如皋市停车场建设和管理办法（试行）](本级/规范性文件原文/nbc351c191104cff.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/3935d02c-ad91-4fbc-aa6b-7655c056fb81)
 - [如皋市关于进一步规范住宅室内装饰装修行为的意见](本级/规范性文件原文/n5375cf5466ee869.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/32eddac8-f81b-4cdb-abb1-710f359027c5)
+- [如皋市农业农村局关于印发《如皋市犬类狂犬病定点免疫点免疫行为规范》的公告](本级/规范性文件原文/n9e93b6b00b9b7f4.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/03fe6608-9cf2-422c-8620-ca4b2b32979b)
 - [如皋市教育局关于继续施行《如皋市义务教育阶段市直学校招生工作方案》的公告](本级/规范性文件原文/n812a2709367b7d2.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/96eff5b5-ccbc-4cc5-82a8-ec652aee2716)
 
 ## 本级官方目录与清理记录

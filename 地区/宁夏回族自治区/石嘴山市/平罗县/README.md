@@ -9,6 +9,7 @@
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
 - [县人民政府关于印发《平罗县农业用水精准补贴及节水奖惩办法》的通知](本级/规范性文件原文/na07f1fda2428eeb.txt) · [官网](https://www.pingluo.gov.cn/xxgk/bmxxgk/plxrmzfbgs/fdzdgknr/gfxwj/xzf/202510/t20251021_5058945.html)
+- [县人民政府关于印发《平罗县国有土地上房屋征收与补偿办法》的通知](本级/规范性文件原文/n2cb7b0b65db1c5a.txt) · [官网](https://www.pingluo.gov.cn/xxgk/bmxxgk/plxrmzfbgs/fdzdgknr/gfxwj/xzf/202512/t20251215_5109324.html)
 - [县人民政府关于印发《平罗县引黄灌区水费收缴使用管理办法》的通知](本级/规范性文件原文/n1f0619144f07329.txt) · [官网](https://www.pingluo.gov.cn/xxgk/zfxxgkml/wj/zfbwj/202208/t20220822_3681633.html) · [已有修改](https://www.pingluo.gov.cn/xxgk/zfxxgkml/zfgb/202405/P020240508672351334968.pdf#page=5)
 - [县人民政府关于印发《平罗县招商引资优惠政策（试行）》的通知](本级/规范性文件原文/n397c2fe9cbc6fb7.txt) · [官网](https://www.pingluo.gov.cn/xxgk/bmxxgk/plxrmzfbgs/fdzdgknr/gfxwj/xzf/202406/t20240607_4562410.html) · [已废止](https://www.pingluo.gov.cn/xxgk/bmxxgk/plxrmzfbgs/fdzdgknr/gfxwj/xzf/202406/t20240607_4562410.html)
 - [县人民政府关于印发《平罗县用水权交易收益分配办法》的通知](本级/规范性文件原文/n5b7857c8d4729ae.txt) · [官网](https://www.pingluo.gov.cn/xxgk/zfxxgkml/zfgb/202405/P020240508672351334968.pdf#page=5) · [已有修改](https://www.pingluo.gov.cn/xxgk/zfxxgkml/zfgb/202405/P020240508672351334968.pdf#page=5)

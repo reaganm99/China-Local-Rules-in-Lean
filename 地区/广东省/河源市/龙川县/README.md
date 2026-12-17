@@ -9,6 +9,8 @@
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
 - [龙川县人民政府关于禁止燃放孔明灯的通告](本级/规范性文件原文/n843fbe6c7bfbe96.txt) · [官网](https://www.longchuan.gov.cn/gkmlpt/content/0/286/post_286885.html)
+- [龙川县人民政府办公室关于印发龙川县市政消火栓管理办法的通知](本级/规范性文件原文/nb0e86308748cbbd.txt) · [官网](https://www.heyuan.gov.cn/zwgk/zfgb/2022/09/xqzfbgswj/content/post_522245.html)
+- [龙川县人民政府办公室关于印发龙川县涉河建设项目管理规定的通知](本级/规范性文件原文/nbbda754df0bce99.txt) · [官网](https://www.longchuan.gov.cn/gkmlpt/content/0/607/post_607106.html)
 
 ## 本级官方目录与清理记录
 

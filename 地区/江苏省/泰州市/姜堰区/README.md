@@ -10,7 +10,9 @@
 
 - [泰州市姜堰区人民政府关于公布姜堰区征地区片综合地价执行标准的通知](本级/规范性文件原文/nbf1ab3e9d3beb62.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/7f7ead6b-26de-455b-8d69-85f4682b9dc2)
 - [泰州市姜堰区人民政府关于加强企业用工服务工作的意见](本级/规范性文件原文/n6c4f3431f485b00.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/c7139213-aba1-4849-af63-1bacf7653b59) · [已废止](https://www.jiangyan.gov.cn/zfxxgk/zcwj/zfwj/art/2026/art_f46e29634bd94308bd0b1ba34167c86b.html)
+- [泰州市姜堰区人民政府关于印发《泰州市姜堰区设摊经营管理实施意见》的通知](本级/规范性文件原文/n733a7c455b5bd1e.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/445e75b9-dd0e-4f88-98d7-d5e5e2f7d504) · [已有修改](https://www.jiangyan.gov.cn/zfxxgk/zcwj/zfwj/art/2026/art_f46e29634bd94308bd0b1ba34167c86b.html)
 - [泰州市姜堰区农村河道建设管理办法](本级/规范性文件原文/n33eccc8ea2ecacc.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/34209d3c-1e00-40f1-a46a-e92545b83079)
+- [泰州市姜堰区城市管理局关于印发涉企轻微违法行为不予处罚和一般违法行为从轻减轻处罚清单的通知](本级/规范性文件原文/nf14498f067a0029.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/d0246df2-9fc9-4728-8b1c-dfc1f546463b)
 - [泰州市姜堰区政府关于加强企业用工服务工作的意见](本级/规范性文件原文/nbf2f8d2a2871972.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/8bd7df29-d1f4-433c-a601-f2e6d1a12b14)
 
 ## 本级官方目录与清理记录

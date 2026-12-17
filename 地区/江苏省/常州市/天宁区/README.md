@@ -8,8 +8,11 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [区政府关于印发《天宁区既有住宅加装电梯实施细则》的通知](本级/规范性文件原文/n6b31b30eb3f4d0a.txt) · [官网](https://www.cztn.gov.cn/html/cztn/2021/JLHLLBPK_1201/24874.html)
+- [区政府关于印发《常州市天宁区区级政府专项资金管理暂行办法（试行）》的通知](本级/规范性文件原文/nd616ada86f4c9c8.txt) · [官网](https://www.cztn.gov.cn/html/cztn/2019/JLHLLBPK_0814/20084.html)
 - [区政府关于印发《常州市天宁区重大行政决策程序实施细则》的通知](本级/规范性文件原文/nfab095f50495c84.txt) · [官网](https://www.cztn.gov.cn/html/cztn/2021/JLHLLBPK_1222/24994.html)
 - [天宁区政府关于公布区政府行政规范性文件清理结果的通知](本级/规范性文件原文/n1f0b81f61ecdc10.txt) · [官网](https://www.cztn.gov.cn/html/cztn/2024/JLHLLBPK_0522/31385.html)
+- [常州市天宁区农村集体经营性建设用地入市管理办法（试行）](本级/规范性文件原文/n2ac3eafeff33df3.txt) · [官网](https://www.cztn.gov.cn/html/cztn/2021/JLHLLBPK_0414/23471.html)
 
 ## 本级官方目录与清理记录
 

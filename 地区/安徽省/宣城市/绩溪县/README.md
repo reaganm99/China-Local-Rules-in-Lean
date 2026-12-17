@@ -9,6 +9,7 @@
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
 - [关于印发《绩溪县产业引导基金管理办法（试行）》的通知](本级/规范性文件原文/ndb29d35d6b3631d.txt) · [官网](https://www.cnjx.gov.cn/OpennessContent/show/3005725.html) · 原页标注失效
+- [关于延续《绩溪县促进房地产市场平稳健康发展的若干措施》补贴政策有效期的通知](本级/规范性文件原文/n88e2b7b9fc3ded6.txt) · [官网](https://www.cnjx.gov.cn/OpennessContent/show/3675577.html)
 
 ## 本级官方目录与清理记录
 

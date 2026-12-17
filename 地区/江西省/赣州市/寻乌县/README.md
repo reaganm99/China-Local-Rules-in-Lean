@@ -9,6 +9,7 @@
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
 - [关于调整我县农村客运基本运价的通知](本级/规范性文件原文/n87d809a48426792.txt) · [官网](https://www.xunwu.gov.cn/xwxxxgk/xw8180/201903/c51e960d4f0f4308a35cd48e71db30e6.shtml)
+- [寻乌县人民政府关于严厉打击大田露天和外来柑橘苗木的通告](本级/规范性文件原文/n448d4689e1992bc.txt) · [官网](https://www.xunwu.gov.cn/xwxxxgk/xw8180/201702/2a03ccc6d3234d1f910d633a80eadcad.shtml) · [宣布失效](https://www.xunwu.gov.cn/xwxxxgk/xw8180/202602/4a5479632f6b4c0ab51c6fd93b418858.shtml)
 - [寻乌县人民政府关于印发寻乌县城市规划区预拌混凝土管理办法的通知](本级/规范性文件原文/nb79c0a119d62546.txt) · [官网](https://www.xunwu.gov.cn/xwxxxgk/xw8180/201408/3d9f6eefeb544cc5b286738306454e22.shtml)
 - [寻乌县人民政府办公室关于印发关于印发江西寻乌东江源国家湿地公园管理办法的通知](本级/规范性文件原文/n38309a74043e1a8.txt) · [官网](https://www.xunwu.gov.cn/xwxxxgk/xw8180/201812/81bb559ea1274fe7a953156316f583fe.shtml)
 - [寻乌县人民政府办公室关于印发建立寻乌县城乡居民基本养老保险待遇确定和基础养老金正常调整机制实施办法的通知](本级/规范性文件原文/n0a0d9ec74b43edd.txt) · [官网](https://www.xunwu.gov.cn/xwxxxgk/xw8180/201901/bc3cd15ce96b4cd1b804c50933a0013b.shtml)
@@ -16,6 +17,10 @@
 
 ## 本级官方目录与清理记录
 
+- [赣州市2023年四季度登记备案的行政规范性文件目录（寻乌县）](https://sfj.ganzhou.gov.cn/gzssfj/xzgfxwj/202402/5fdaf74b4b3543e19a52037057773dbe.shtml)
+  - 可查第9项（寻府发〔2023〕5号）。限本期报备，另核正文及后续效力。
+- [赣州市2025年二季度报送备案的行政规范性文件目录（寻乌县）](https://www.ganzhou.gov.cn/zfxxgk/c143815/202507/e4cdd93e175045bf8fe5b7ae30da64a1.shtml)
+  - 可查第21项（寻府发〔2025〕4号）。限本期报备，另核正文及后续效力。
 - [关于公布寻乌县行政规范性文件清理结果的通知](https://www.xunwu.gov.cn/xwxxxgk/xw8180/202310/5d37b0ccc63547d3bb4b73e15b27fa19.shtml)
   - 据官网留存记录，2023-10-10。仅反映本轮清理结果。完整范围以原页及附件为准。
 

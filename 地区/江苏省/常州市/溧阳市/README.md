@@ -12,6 +12,7 @@
 - [市政府关于印发《溧阳市城乡居民基本养老保险实施办法》的通知](本级/规范性文件原文/n2889070149c2405.txt) · [官网](https://www.liyang.gov.cn/html/czly/2022/OPBCQFLQ_0413/29470.html)
 - [市政府关于印发《溧阳市文物保护管理办法》的通知](本级/规范性文件原文/n5adc1d5b825346c.txt) · [官网](https://www.liyang.gov.cn/html/czly/2022/OPBCQFLQ_1021/30269.html)
 - [市政府关于印发《溧阳市行政规范性文件管理办法》的通知](本级/规范性文件原文/na4ce9d15bde63dc.txt) · [官网](https://www.liyang.gov.cn/html/czly/2024/OPBCQFLQ_0918/32427.html)
+- [市政府关于印发《溧阳市违法建设处置暂行办法》的通知](本级/规范性文件原文/n77754ab77b712ae.txt) · [官网](https://www.liyang.gov.cn/html/czly/2022/OPBCQFLQ_0125/29188.html)
 - [市政府关于印发溧阳市市级财政专项资金管理办法的通知](本级/规范性文件原文/nc7638a8132c4dca.txt) · [官网](https://www.liyang.gov.cn/html/czly/2022/OPBCQFLQ_0701/29829.html)
 - [市政府关于印发溧阳市禁止燃放烟花爆竹管理规定（修订稿）的通知](本级/规范性文件原文/na8bd1aa7357afab.txt) · [官网](https://www.liyang.gov.cn/html/czly/2021/OPBCQFLQ_1230/28998.html) · [已有修改](https://www.liyang.gov.cn/html/czly/2026/OPEHQFEL_0204/34661.html)
 - [市政府印发《关于贯彻的实施办法》的通知](本级/规范性文件原文/n86cadff2631200a.txt) · [官网](https://www.liyang.gov.cn/html/czly/2022/OPBCQFLQ_0601/29723.html)

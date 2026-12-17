@@ -8,7 +8,9 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [市政府关于印发昆山市医疗纠纷预防与处理实施办法的通知](本级/规范性文件原文/n90897925bb13f4b.txt) · [官网](https://www.ks.gov.cn/kss/zcwj/201310/89c6ee97238744bcbd1fcd9e8d7bf8c0.shtml)
 - [市政府关于印发昆山市困难人群住院自费医疗费用补助实施办法（试行）的通知](本级/规范性文件原文/n3398c4c2fe99faf.txt) · [官网](https://www.ks.gov.cn/kss/zcwj/201212/5d427278778e478095d4abcbbc491bc2.shtml)
+- [市政府关于印发昆山市扶持民办养老服务机构暂行办法的通知](本级/规范性文件原文/nb9767174b49dcf0.txt) · [官网](https://data.ks.gov.cn/kss/zcwj/201203/48173619f19541f6910446d5600792a0.shtml)
 - [市政府关于印发昆山市燃气管道设施保护办法的通知](本级/规范性文件原文/n3dea9283f72f495.txt) · [官网](https://data.ks.gov.cn/kss/zcwj/201111/27d05f3bc55844cc91c4d59d5462fb0d.shtml)
 - [市政府关于印发昆山市老城区房屋征收实行货币补偿奖励意见的通知](本级/规范性文件原文/n8b9b6d872a8f220.txt) · [官网](https://www.ks.gov.cn/kss/zcwj/201510/393d6a8de1404359a6502e1de6f534f8.shtml)
 - [市政府办公室关于印发昆山市涉审社会中介机构管理办法的通知](本级/规范性文件原文/n095efc8fabaefd2.txt) · [官网](https://www.ks.gov.cn/kss/zcwj/201903/4b826a1714dd4bbda869094bd6368b98.shtml) · [已废止](https://www.ks.gov.cn/kss/c112598/202508/7085bf9d6cc24f349abbf10ee05697ed.shtml)
