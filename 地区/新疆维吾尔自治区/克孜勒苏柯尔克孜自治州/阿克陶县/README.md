@@ -12,6 +12,7 @@
 - [关于暂定阿克陶县木吉湿地泥火山群景区门票价格的通知](本级/规范性文件原文/nd86bafe3a374b82.txt) · [官网](https://www.xjakt.gov.cn/xjakt/c104810/202406/69663fe6511441f9a158be4396d260da.shtml) · 原定期限届满
 - [关于调整阿克陶县前期物业公共服务费的通知](本级/规范性文件原文/n313b597d06c715e.txt) · [官网](https://www.xjakt.gov.cn/xjakt/c104804/202505/3240ea3723994b9db6820cba70ea5805.shtml)
 - [关于调整阿克陶县巡游出租汽车运营价格的通知](本级/规范性文件原文/n2068376857e83f4.txt) · [官网](https://www.xjakt.gov.cn/xjakt/c104810/202403/99fbcad2bb004fdcacb554d56fb24155.shtml)
+- [关于阿克陶县巡游出租汽车计程计价收费的通告](本级/规范性文件原文/nbd66054b866f838.txt) · [官网](https://www.xjakt.gov.cn/xjakt/c117768/202404/92d80c1a281644a6a673c9b1a68ce76b.shtml)
 
 ## 本级官方目录与清理记录
 

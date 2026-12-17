@@ -8,9 +8,14 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [信丰县人民政府关于印发《信丰县园林绿化养护管理办法（试行）》的通知](本级/规范性文件原文/n96ad678e28dcd99.txt) · [官网](https://www.jxxf.gov.cn/xfxxxgk/gfxwj/202312/00e284dc76954419b973963031c23c88.shtml)
 - [信丰县人民政府关于印发《信丰县城市古树名木迁移审查监督实施办法（试行）》的通知](本级/规范性文件原文/na45a4956a71d51b.txt) · [官网](https://www.jxxf.gov.cn/xfxxxgk/gfxwj/202205/66285641cf97453f9377a05e3a7b41a7.shtml)
+- [信丰县人民政府关于印发《信丰县砍伐城市树木监管实施办法（试行）》的通知](本级/规范性文件原文/n8214102bb936d12.txt) · [官网](https://www.jxxf.gov.cn/xfxxxgk/gfxwj/202312/82750f70c12b40edb9d4a107355ceb51.shtml)
 - [信丰县人民政府关于宣布失效《信丰县统筹整合资金推进高标准农田建设“绿色通道”实施方案》的决定](本级/规范性文件原文/n0071b73f3d3f02a.txt) · [官网](https://www.jxxf.gov.cn/xfxxxgk/gfxwj/202610/856fc59423404b6cb57bc70a31faca65.shtml)
 - [信丰县人民政府办公室关于印发《信丰县全日制普通高等院校退役大学生士兵优待安置办法》的通知](本级/规范性文件原文/nebfc52b6bfa6fbf.txt) · [官网](https://www.jxxf.gov.cn/xfxxxgk/gfxwj/202312/62d22167b45a425e94fff08d0ddfc35c.shtml)
+- [信丰县人民政府办公室关于印发《信丰县村级光伏扶贫电站收益分配监督管理办法》的通知](本级/规范性文件原文/n7332b9325be0ef8.txt) · [官网](https://www.jxxf.gov.cn/xfxxxgk/gfxwj/202312/c2a14c0a1f104c1baba9c698e08f0170.shtml)
+- [信丰县人民政府办公室关于印发《新增商贸流通企业申报工作财政资金奖励办法》的通知](本级/规范性文件原文/nc1b9bfd8ae02a37.txt) · [官网](https://www.jxxf.gov.cn/xfxxxgk/gfxwj/201912/46bb260ac705411cb0ae422a83c1f2c3.shtml)
+- [关于调整中学路校园路段车辆限时禁行的公告](本级/规范性文件原文/n967a0f60f9755a6.txt) · [官网](https://www.jxxf.gov.cn/xfxxxgk/gfxwj/202605/6369206f8e0b48ac8c9da449c6a841db.shtml)
 
 ## 本级官方目录与清理记录
 

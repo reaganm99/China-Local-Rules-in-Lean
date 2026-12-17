@@ -8,6 +8,7 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [区人民政府关于公布行政规范性文件清理结果的通知](本级/规范性文件原文/n7fb7fde023f2725.txt) · [官网](https://www.caidian.gov.cn/zwgk/zc/gfxwj/202508/t20250825_2638000.shtml)
 - [区人民政府关于印发蔡甸区建筑垃圾管理办法的通知](本级/规范性文件原文/n6a633500f3aab42.txt) · [官网](https://www.caidian.gov.cn/zwgk/zc/gfxwj/202406/t20240618_2417171.shtml)
 - [区人民政府关于部分行政规范性文件清理废止的通知](本级/规范性文件原文/ne7537c72abc39c0.txt) · [官网](https://www.wuhan.gov.cn/gwfbpt/xzq/cdq_79902/qzf/202503/t20250305_2547421.shtml)
 - [区人民政府关于部分规范性文件清理废止的通知](本级/规范性文件原文/n2c0428d804e6709.txt) · [官网](https://www.caidian.gov.cn/zwgk/zc/gfxwj/202412/t20241225_2508037.shtml)

@@ -13,7 +13,9 @@
 - [太仓市社会工作者在职继续教育资助办法（试行）](本级/规范性文件原文/n4bb4dba7aa76b4f.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/11bcdfa7-9df0-4ee5-87f4-b6914dffb3f1)
 - [市政府关于印发《太仓市城市管理相对集中行政处罚权实施办法》的通知](本级/规范性文件原文/ncad731769934c4d.txt) · [官网](https://www.taicang.gov.cn/taicang/zfwj/202511/6dd7751f0f214e878e3b7237d182542f.shtml)
 - [市政府关于印发《太仓市城市绿线管理实施细则（修订）》的通知](本级/规范性文件原文/n0e07d3d2734ea17.txt) · [官网](https://www.taicang.gov.cn/taicang/zfwj/202605/ab97801d614d40488860306c74d7b866.shtml)
+- [市政府关于印发《太仓市景观照明管理办法》的通知](本级/规范性文件原文/nb2867d00fb9657e.txt) · [官网](https://www.taicang.gov.cn/taicang/zfwj/202302/2ab84fc667a54127a9b9fc74d71485eb.shtml)
 - [市政府关于印发《太仓市长江防洪工程管理实施细则》的通知](本级/规范性文件原文/n81e7a6fc00c47c8.txt) · [官网](https://www.taicang.gov.cn/taicang/zfwj/202412/163a699718404f0b9edd6fee129705ef.shtml)
+- [市政府办公室关于印发《太仓市市级公共文化发展专项资金使用办法》的通知](本级/规范性文件原文/na089f5de2d1bf7f.txt) · [官网](https://www.taicang.gov.cn/taicang/zfwj/202311/a6419c6b5a8049898dcc4437c9067b0d.shtml) · 原定期限届满
 - [市政府印发《关于贯彻落实〈苏州市户籍准入登记管理办法〉的实施意见》的通知](本级/规范性文件原文/nef78409221fa742.txt) · [官网](https://www.taicang.gov.cn/taicang/zfwj/202304/421f4ee49ceb40ca8c1251709514d33e.shtml) · 原定期限届满
 
 ## 本级官方目录与清理记录

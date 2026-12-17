@@ -8,6 +8,8 @@
 
 - [香格里拉市现行规范性文件目录](https://www.xianggelila.gov.cn/zfxxgk_xglls_zfbgs/zhengcewenjian/gfxwjgk/xxgfxwj/xxgfxwjml/202405/20240513_207325.html)
   - 香格里拉市政府办公室2024年5月发布，列市级文件和部门备案文件等分表，按表中分类和时限查询。
+- [香格里拉市人民政府行政规范性文件库](https://xianggelila.gov.cn/zfxxgk_xglls/xxgfxwj.html)
+  - 市政府动态规范性文件库，链接现行和清理结果，页面所见现行21件，实际以各件和清理更新为准。
 
 本级正文待补。
 

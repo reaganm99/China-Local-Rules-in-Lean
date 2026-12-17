@@ -4,7 +4,12 @@
 
 县级 · 县 · 440523
 
-本级暂未登记文件。
+## 本级官方目录与清理记录
+
+- [南澳县2023年度行政规范性文件清理清查目录清单](https://www.shantou.gov.cn/cnst/ztzl/sthqbmzczt/naxrmzfmhwz/zcwj/content/post_2293638.html)
+  - 汕头市政府官网南澳县分栏具名列出此县级清理清查清单，日期2023-12-29。核到市网正式栏目对应直链 https://www.shantou.gov.cn/cnst/ztzl/sthqbmzczt/naxrmzfmhwz/zcwj/ ，正文读取暂失败，县政府与县部门分表细节未复读。
+
+本级正文待补。
 
 | 地名 | 类别 | 代码 | 其他规范性文件（含下级） | 线索（含下级） | Lean 模型（含下级） |
 |---|---|---|---:|---:|---:|

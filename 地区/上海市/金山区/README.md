@@ -9,6 +9,7 @@
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
 - [上海市金山区超标排放加价污水处理费征收实施细则](本级/规范性文件原文/n3a072bee955de03.txt) · [官网](https://service.shanghai.gov.cn/xingzhengwendangkujyh/XZGFDetails.aspx?docid=250214134631l5n7qVwtIEVbY9dfoZC)
+- [金山区人民政府延长《关于金山区改善农民生活居住条件和乡村风貌推进农民相对集中居住的实施意见》有效期的通知](本级/规范性文件原文/ncc87833e0fb855b.txt) · [官网](https://service.shanghai.gov.cn/XingZhengWenDangKuJyh/XZGFDetails.aspx?docid=250102132213QwfxslwBWpgo0qjaNBP)
 
 ## 本级官方目录与清理记录
 

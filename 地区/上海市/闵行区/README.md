@@ -9,6 +9,8 @@
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
 - [关于印发《关于对本区重残无业人员继续实施生活补贴的通知》的通知](本级/规范性文件原文/n545982f95ac8a2f.txt) · [官网](https://service.shanghai.gov.cn/XingZhengWenDangKuJyh/XZGFDetails.aspx?docid=250902103336rmifWIamo42xcsi3Spz)
+- [关于印发《闵行区征地养老人员门诊大病、住院医疗费实施减负办法》的通知](本级/规范性文件原文/n1d16d3263a770a0.txt) · [官网](https://www.shanghai.gov.cn/jcsfbylfw/20250814/7edc5c688554456ab0a6b317176b5d3f.html)
+- [关于印发修订后的《关于进一步加强本区青年就业见习和大学生社会实践工作的实施意见》的通知](本级/规范性文件原文/n90d18dce1e06361.txt) · [官网](https://www.shanghai.gov.cn/rkqnjy3/20250814/c5a6129ccf8d43e682d87e7816c6703a.html)
 
 ## 官方来源线索
 

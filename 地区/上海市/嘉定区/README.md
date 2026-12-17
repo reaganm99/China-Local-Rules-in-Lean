@@ -9,6 +9,7 @@
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
 - [上海市嘉定区人民政府关于印发《嘉定区房屋协议置换管理办法》的通知](本级/规范性文件原文/nb771d28d30d749d.txt) · [官网](https://www.shanghai.gov.cn/gwk/search/content/5_197484)
+- [关于本区征地养老人员医疗待遇有关问题的通知](本级/规范性文件原文/n7b487b374a5e5e1.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=250117134941tkJweKO8HhxPNbhLXN2&type=xzgfxwj)
 
 ## 本级官方目录与清理记录
 

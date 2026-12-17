@@ -9,8 +9,10 @@
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
 - [上海市宝山区人民政府印发《关于做强律师事务所品牌促进宝山律师行业高质量发展的若干措施》的通知](本级/规范性文件原文/nd4c6f365e3513f0.txt) · [官网](https://xxgk.shbsq.gov.cn/article.html?infoid=2de9015e-ba51-449c-8cd1-0642cd0d2485)
+- [关于印发《宝山区菜市场考核评比办法》的通知](本级/规范性文件原文/nc8f8bbca6e320fa.txt) · [官网](https://www.shanghai.gov.cn/hsysjc-qykbqj9/20250606/884ab302f4a74915ae14e5d7e5e19a0f.html)
 - [关于延长《关于统一本区城乡居民基本养老保险过渡性养老金计发办法的通知》有效期的通知](本级/规范性文件原文/nca820912740bf76.txt) · [官网](https://xxgk.shbsq.gov.cn/article.html?infoid=4d6a32fb-7a66-459d-943b-e7cbf2355f8d)
-- [关于统一本区城乡居民基本养老保险过渡性养老金计发办法的通知](本级/规范性文件原文/n84ab0f1b9cbb57a.txt) · [官网](https://xxgk.shbsq.gov.cn/article.html?infoid=1c8bf8d4-4c1b-4695-b222-352d5283dfce)
+- [关于延长《宝山区农业绿色生产奖补实施方案》有效期的通知](本级/规范性文件原文/n5702e83f354cd91.txt) · [官网](https://xxgk.shbsq.gov.cn/article.html?infoid=021e229d-8da6-42dd-a57d-828119a41071)
+- [关于统一本区城乡居民基本养老保险过渡性养老金计发办法的通知](本级/规范性文件原文/n84ab0f1b9cbb57a.txt) · [官网](https://xxgk.shbsq.gov.cn/article.html?infoid=1c8bf8d4-4c1b-4695-b222-352d5283dfce) · [延长有效期](https://xxgk.shbsq.gov.cn/article.html?infoid=4d6a32fb-7a66-459d-943b-e7cbf2355f8d)
 
 ## 本级官方目录与清理记录
 

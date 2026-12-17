@@ -10,6 +10,7 @@
 
 - [关于调整莎车县城市生活垃圾处理收费标准的通知](本级/规范性文件原文/nda9944f6d8fbdcc.txt) · [官网](https://www.shache.gov.cn/scx/c108011/202603/edf10b436c6141dbb6d17eb80f2b8dfc.shtml)
 - [莎车县农业水费征收使用管理办法](本级/规范性文件原文/nc3c11348f959285.txt) · [官网](https://www.shache.gov.cn/scx/c108011/202411/b790b854d0564db4bfa6e655ebdacd0b.shtml)
+- [莎车县农村供水管理办法](本级/规范性文件原文/ncc4a5e9bcf219c4.txt) · [官网](https://www.shache.gov.cn/scx/c108011/202209/9b1f17a012944845b421703c29382e49.shtml)
 - [莎车县农田水利工程运行管理和保护办法](本级/规范性文件原文/na423c0fcc2d7682.txt) · [官网](https://www.shache.gov.cn/scx/c108011/202411/8a9d46c331a242dd88c3b6010091931c.shtml)
 
 ## 本级官方目录与清理记录

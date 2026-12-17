@@ -8,6 +8,7 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [闽侯县人民政府关于划定森林防火区与森林防火期的通告](本级/规范性文件原文/nab8f9f7a3dfb479.txt) · [官网](https://www.minhou.gov.cn/xjwz/zwgk/zfxxgkzl/xzfjqzcbm/xzf/gkml/xzfggzhgfxwj/202311/t20231120_4720447.htm)
 - [闽侯县人民政府关于发布陆生野生动物禁猎区禁猎期以及禁猎工具和方法的通告](本级/规范性文件原文/nc25c4aa7f1741cc.txt) · [官网](https://www.minhou.gov.cn/xjwz/zwgk/zfxxgkzl/xzfjqzcbm/xzf/zc/gfxwj/202311/t20231120_4720440.htm)
 - [闽侯县人民政府关于调整闽侯县征地补偿标准的通知](本级/规范性文件原文/nbc3a57203b62a88.txt) · [官网](https://www.minhou.gov.cn/xjwz/zwgk/zfxxgkzl/xzfjqzcbm/xzf/zc/gfxwj/202308/t20230815_4656070.htm) · 历史文件
 - [闽侯县人民政府印发关于调动农民种粮积极性促进粮食生产八条措施（2026-2028年度）的通知](本级/规范性文件原文/n39462332b32f2fe.txt) · [官网](https://www.minhou.gov.cn/xjwz/zwgk/zfxxgkzl/xzfjqzcbm/xzf/gkml/xzfggzhgfxwj/202605/t20260512_5320985.htm)

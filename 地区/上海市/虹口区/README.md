@@ -8,6 +8,7 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [上海市虹口区人民代表大会常务委员会关于办理落实审议意见的暂行办法](本级/规范性文件原文/n49e9a1e7c1e9757.txt) · [官网](https://fgk.shrd.gov.cn/fgk/qrdShow?id=98F6DDFA08E24FC5DBC32974DF40808A&type=qrdgfxwj)
 - [关于印发《虹口区区级建设财力项目管理办法》的通知](本级/规范性文件原文/n5b2160d83ead75a.txt) · [官网](https://service.shanghai.gov.cn/XingZhengWenDangKuJyh/XZGFDetails.aspx?docid=25021716594894mt4vdg1Zu5Ph01WPJ)
 
 ## 本级官方目录与清理记录

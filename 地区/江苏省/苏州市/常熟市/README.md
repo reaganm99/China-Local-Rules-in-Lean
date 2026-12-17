@@ -8,9 +8,14 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [关于印发《常熟市全民健身设施管理办法》的通知](本级/规范性文件原文/nefeabc7392d0f19.txt) · [官网](https://www.changshu.gov.cn/zgcs/c100355/202501/db0e5aa5dbc44a088c3ad2eb22bfd0f2.shtml)
 - [市政府关于印发《常熟市历史文化名城保护办法》的通知](本级/规范性文件原文/nf9dd5c0a2ef7414.txt) · [官网](https://www.suzhou.gov.cn/szsrmzf/gbzfgfxwj/202606/6258092bc2eb4f418a275406fa471c9a.shtml)
+- [市政府关于调整划定常熟市禁止使用高排放非道路移动机械区域的通告](本级/规范性文件原文/n6b7c4422500867c.txt) · [官网](https://www.changshu.gov.cn/zgcs/c108191/202112/e1b1e8e5b95643a9b88a75b0e1d6b9d8.shtml)
 - [市政府办公室关于印发《常熟市城市景观照明管理办法》的通知](本级/规范性文件原文/n0b0372301b533f6.txt) · [官网](https://www.changshu.gov.cn/zgcs/c100355/202412/4d8b19d3f066419ea2c7bb36d341c5d8.shtml)
 - [市政府印发《关于商品房屋起居室（厅）不得隔断出租居住的规定》的通知](本级/规范性文件原文/n776912398be1d8d.txt) · [官网](https://www.changshu.gov.cn/zgcs/c108191/202312/1092af867ad649edbd252c4fefd49648.shtml)
+- [市政府印发《关于授予常熟市荣誉市民、常熟市名誉市民称号的规定》的通知](本级/规范性文件原文/nbef7c284e503568.txt) · [官网](https://www.changshu.gov.cn/zgcs/c108191/201508/ee2d80894cb84ee2ac453a2d0d2b8405.shtml)
+- [市政府印发《关于贯彻落实〈苏州市户籍准入登记管理办法〉的实施意见》的通知](本级/规范性文件原文/na1479cb2c93fd61.txt) · [官网](https://www.changshu.gov.cn/zgcs/c108191/202303/3fca5732b0fa44828084fe3186f86ae6.shtml) · 原定期限届满
+- [常熟市人民政府关于禁止猎捕陆生野生动物的通告](本级/规范性文件原文/nc18ccc4c6c4320c.txt) · [官网](https://www.suzhou.gov.cn/szsrmzf/gbzfgfxwj/202601/fac062f1eb374b42b6def6bd3d9cd9b3.shtml)
 - [常熟市人民政府关于调整划定常熟市禁止使用高排放非道路移动机械区域的通告](本级/规范性文件原文/n98d09fa62981728.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/4924ffb5-9ba4-44b3-9da8-f5870ca86758)
 - [常熟市人民政府办公室关于印发《常熟市城市景观照明管理办法》的通知](本级/规范性文件原文/n044ebc0ab4a77b6.txt) · [官网](https://www.suzhou.gov.cn/szsrmzf/gbzfgfxwj/202502/4f2267a6b8ee488fbb28b5d4031b7cf0.shtml)
 - [常熟市财政局等关于印发《常熟市市监领域高质量发展专项资金管理办法》的通知](本级/规范性文件原文/nbcd4e18360efb98.txt) · [官网](https://www.changshu.gov.cn/zgcs/c107457/202512/29b39155a88b421a9f752aac9cfdfc61.shtml)

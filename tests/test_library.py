@@ -105,6 +105,15 @@ class TestArchive(unittest.TestCase):
             self.assertTrue(official(row['官方来源']))
             self.assertFalse(row['后续效力依据'])
 
+    def test_county_status_distinctions(self):
+        for key, label in [('na15a94c056d3efb', '废止或失效'),
+                           ('nf8f7f01513a8f76', '延长有效期'),
+                           ('n84ab0f1b9cbb57a', '延长有效期')]:
+            row = self.lib.proof[key]
+            self.assertEqual(row['后续变动'], label)
+            self.assertTrue(official(row['后续效力依据']))
+            self.assertIn(f"[{label}]({row['后续效力依据']})", status_note(row))
+
     def test_source_validation(self):
         self.assertTrue(official('https://www.gov.cn/zhengce/'))
         for bad in ['http://www.gov.cn.example.org/', 'https://example.org@www.gov.cn',

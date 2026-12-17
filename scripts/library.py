@@ -7,6 +7,10 @@ import csv
 import re
 
 
+LINKED_CHANGES = frozenset({'已废止', '宣布失效', '已有修改', '延长有效期', '废止或失效'})
+UNLINKED_CHANGES = frozenset({'', '原定期限届满', '原页标注期限届满', '原页标注失效'})
+
+
 def read(path):
     with path.open(encoding='utf-8', newline='') as stream:
         yield from csv.DictReader(stream)
@@ -83,8 +87,8 @@ class Library:
             code,key = r['地区代码'],r['编号']
             node = nodes[code]
             change = r['后续变动']
-            if (change not in ('', '已废止', '宣布失效', '已有修改', '原定期限届满', '原页标注期限届满', '原页标注失效')
-                    or bool(r['后续效力依据']) != (change in ('已废止', '宣布失效', '已有修改'))):
+            if (change not in LINKED_CHANGES and change not in UNLINKED_CHANGES
+                    or bool(r['后续效力依据']) != (change in LINKED_CHANGES)):
                 raise ValueError(('后续变动与依据不符',key))
             if (not re.fullmatch(r'n[0-9a-f]{15}',key) or key in self.proof or
                     key != 'n'+sha256(r['上游相对路径'].encode()).hexdigest()[:15] or
@@ -195,7 +199,7 @@ class Library:
         rows = ['# 其他规范性文件正文', '', '[首页](README.md) · [地区索引](地区/README.md) · [复核记录](data/规范性文件复核.csv) · [资料来源](SOURCES.md)', '',
                 f"共 {len(self.proof)} 份，地级 {counts[2]} 份、县级 {counts[3]} 份、乡镇和街道 {counts[4]} 份。按制定机关地区归档。点击题名查看本地文本。", '',
                 '本批核对了正式文件的来源、类别与内容，并筛查个人信息。上游文本可能压缩换行或脱离公报版式。入库不代表当前有效，也不表示整份已完成形式化。', '',
-                '已查到的废止、宣布失效和修改决定可从状态链接打开。“原页标注失效”仅转述官方原文页的效力标注。“原定期限届满”仅表示已过文本载明的期限，续期或重新公布情况须另查。原件保留发布时的文字。', '']
+                '点击状态链接可查看废止、宣布失效、修改或延期的依据。“废止或失效”表示官方清理表合并列示，未逐件区分。“原页标注失效”仅转述官方原文页的效力标注。“原定期限届满”仅表示已过文本载明的期限，续期或重新公布情况须另查。原件保留发布时的文字。', '']
         for level,title in [(4,'乡镇与街道'),(3,'县级'),(2,'地级')]:
             rows += ['## '+title,'','| 地区 | 类别 | 题名与正文 | 适用事项 | 出处 |','|---|---|---|---|---|']
             for code in sorted(self.norms):

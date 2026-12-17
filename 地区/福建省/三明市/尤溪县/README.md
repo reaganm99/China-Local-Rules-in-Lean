@@ -8,7 +8,9 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [尤溪县人民政府关于印发尤溪县财政补贴城市公交管理暂行办法的通知](本级/规范性文件原文/n21df49a09af5dfd.txt) · [官网](https://www.fjyx.gov.cn/zfxxgkzl/zc/xzgfxwjql/201711/t20171124_1019718.htm) · [已废止](https://www.fjyx.gov.cn/zfxxgkzl/zc/xzgfxwj/202308/t20230809_1930960.htm)
 - [尤溪县人民政府关于扶持限额以上商贸企业和规模以上服务业企业发展措施的通知](本级/规范性文件原文/n172f8ae0298ead1.txt) · [官网](https://www.fjyx.gov.cn/zfxxgkzl/zc/xzgfxwjql/202206/t20220616_1797751.htm) · 原定期限届满
+- [尤溪县人民政府办公室关于印发尤溪县森林生态效益补偿资金管理实施办法的通知](本级/规范性文件原文/n6639938c613f0af.txt) · [官网](https://www.fjyx.gov.cn/zfxxgkzl/zc/xzgfxwjql/202308/t20230815_1932702.htm) · [已废止](https://www.fjyx.gov.cn/zfxxgkzl/zc/xzgfxwj/202510/t20251022_2163098.htm)
 
 ## 本级官方目录与清理记录
 

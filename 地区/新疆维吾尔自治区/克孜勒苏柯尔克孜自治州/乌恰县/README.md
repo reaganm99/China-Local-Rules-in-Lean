@@ -8,6 +8,7 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [关于印发《乌恰县地方国有企业国有资产监督管理办法》的通知](本级/规范性文件原文/n78a29b7a1f56438.txt) · [官网](https://www.xjwqx.gov.cn/xjwqx/c102983/202209/dacfa01680824e46b2189ffc57713675.shtml) · [已废止](https://www.xjwqx.gov.cn/xjwqx/c102982/202501/a6cdeaa1bbb6485e8396b9e8a612204f.shtml)
 - [关于废止《乌恰县城市热力管理办法》的决定](本级/规范性文件原文/n9b7bad1e16e466c.txt) · [官网](http://www.xjwqx.gov.cn/xjwqx/c103032/202605/0ce72b25fb60475fa4485e5c9945e764.shtml)
 
 ## 本级官方目录与清理记录

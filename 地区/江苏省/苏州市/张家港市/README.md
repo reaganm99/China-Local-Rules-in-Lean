@@ -10,6 +10,8 @@
 
 - [关于印发《张家港市市级财政农业保险保费补贴资金管理办法》的通知](本级/规范性文件原文/n00c9b34bd8a8ea4.txt) · [官网](https://www.zjg.gov.cn/zjgszwz/fgw01kpcpuegmqtmtdktkgmd/202512/a99a961ffe6d4594a43cf15466582703.shtml)
 - [市政府关于印发《张家港市污水处理费征收使用管理办法》的通知](本级/规范性文件原文/n18e9c85cd4bf021.txt) · [官网](https://www.zjg.gov.cn/zjg/c100038/202109/745f9f556c3f41c2b0f0e2ac1f41abaa.shtml)
+- [市政府关于废止部分规范性文件的决定](本级/规范性文件原文/nc8b3c7b92ca7e79.txt) · [官网](https://www.zjg.gov.cn/zjg/c100038/202607/d795d28b0dbc4cc79dd19be54046259c.shtml)
+- [市政府关于调整市区禁止使用高排放非道路移动机械有关规定的通告](本级/规范性文件原文/n679572d34ec52d9.txt) · [官网](https://www.zjg.gov.cn/zjg/c100038/202211/183a57f0f1054844bb5e5375da396852.shtml)
 - [张家港市人民政府关于印发张家港市节约用水管理办法的通知](本级/规范性文件原文/n3b941783f87bb07.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/d4c14c0f-dccc-43b6-84ce-bed3634ca8cc)
 - [张家港市人民政府关于废止部分规范性文件的决定](本级/规范性文件原文/nbf0be03f0eb1904.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/3367916b-057a-4b71-bb2d-e842dc5bb3af)
 - [张家港市人民政府关于禁止猎捕陆生野生动物的通告](本级/规范性文件原文/nc4a0ea414eecfb8.txt) · [官网](https://www.zjg.gov.cn/zjg/c100038/202504/d8fb9cbbd887494cbb46e16a977194a4.shtml)

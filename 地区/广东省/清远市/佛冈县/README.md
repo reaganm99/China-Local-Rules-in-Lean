@@ -8,10 +8,13 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [佛冈县人民政府办公室关于印发《佛冈县人民政府法律顾问管理办法》的通知](本级/规范性文件原文/na90336cd7a0b3e9.txt) · [官网](https://www.fogang.gov.cn/fgxzwgk/zfxxgkml/content/post_1418388.html) · [已废止](https://www.fogang.gov.cn/zwgk/xzfwj/content/post_2182232.html)
 - [佛冈县人民政府办公室关于印发《佛冈县人民调解案件“以案定补”实施办法》的通知](本级/规范性文件原文/n95806f3f90a4b92.txt) · [官网](https://www.fogang.gov.cn/zwgk/gfxwj/content/post_2174862.html)
 - [佛冈县人民政府办公室关于印发《佛冈县农村集体资产管理办法》的通知](本级/规范性文件原文/nd496640cdbd7943.txt) · [官网](https://www.fogang.gov.cn/gkmlpt/content/1/1564/post_1564822.html?jump=true) · [已废止](https://www.fogang.gov.cn/zwgk/gfxwj/content/post_2197362.html)
 - [佛冈县人民政府办公室关于印发《佛冈县农村集体资源管理办法》的通知](本级/规范性文件原文/n4fdbe7ebc163ae6.txt) · [官网](https://www.fogang.gov.cn/gkmlpt/content/1/1564/post_1564831.html?jump=true) · [已废止](https://www.fogang.gov.cn/zwgk/gfxwj/content/post_2197362.html)
 - [佛冈县人民政府办公室关于印发《佛冈县永久基本农田保护经济补偿制度实施细则》的通知](本级/规范性文件原文/nb3385b2300b9fba.txt) · [官网](http://www.fogang.gov.cn/zwgk/gfxwj/content/post_2175171.html)
+- [佛冈县工业和信息化局关于印发《佛冈县引育人才团队助力制造业高质量发展的激励措施》的通知](本级/规范性文件原文/n4c8f864295612ef.txt) · [官网](https://www.fogang.gov.cn/zwgk/gfxwj/content/post_2080550.html)
+- [关于印发《佛冈县县级烈士纪念设施保护管理办法》的通知](本级/规范性文件原文/nf5fea394ac64ddb.txt) · [官网](https://www.fogang.gov.cn/zwgk/gfxwj/content/post_2103762.html)
 - [关于印发《佛冈县高岗镇、迳头镇、水头镇、龙山镇污水处理费收费方案》的通知](本级/规范性文件原文/n12b2c123f4ba39d.txt) · [官网](https://www.fogang.gov.cn/zwgk/gfxwj/content/post_2102881.html)
 
 ## 本级官方目录与清理记录

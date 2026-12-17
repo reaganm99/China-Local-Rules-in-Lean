@@ -9,8 +9,14 @@
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
 - [广州南沙开发区管委会办公室广州市南沙区人民政府办公室关于印发广州市南沙区促进旅游产业高质量发展扶持办法的通知](本级/规范性文件原文/n7e80e23f3fa082b.txt) · [官网](https://www.gzns.gov.cn/zwgk/zcwjjjd/zcwj/content/post_10801722.html)
+- [广州南沙开发区管委会办公室广州市南沙区人民政府办公室关于延续实施穗南开管办规〔2019〕5号文件的通知](本级/规范性文件原文/n87b4cffafe38175.txt) · [官网](https://www.gzns.gov.cn/zwgk/zcwjjjd/zcwj/content/post_10510015.html) · 原页标注失效
+- [广州南沙开发区管委会办公室广州市南沙区人民政府办公室关于延续实施穗南开管办规〔2020〕1号文件的通知](本级/规范性文件原文/n5925abd7ddc9fda.txt) · [官网](https://www.gzns.gov.cn/zwgk/zcwjjjd/zcwj/content/post_10510008.html) · 原页标注失效
 - [广州南沙开发区管委会办公室广州市南沙区人民政府办公室关于延续实施穗南开管办规〔2020〕3号文件的通知](本级/规范性文件原文/n7eaeab6e2b19153.txt) · [官网](https://www.gzns.gov.cn/zwgk/zcwjjjd/zcwj/content/mpost_10510016.html) · 原页标注失效
+- [广州南沙开发区管委会办公室广州市南沙区人民政府办公室关于延续实施穗南开管办规〔2020〕7号文件的通知](本级/规范性文件原文/ndfd243025191372.txt) · [官网](https://www.gzns.gov.cn/zwgk/zcwjjjd/zcwj/content/post_10510013.html) · 原页标注失效
 - [广州南沙开发区管理委员会广州市南沙区人民政府关于废止穗南开管规〔2019〕1号文件的通知](本级/规范性文件原文/nd7fc77ba74de348.txt) · [官网](https://www.gzns.gov.cn/zwgk/zcwjjjd/zcwj/content/post_10510067.html)
+- [广州南沙经济技术开发区人才发展局广州南沙经济技术开发区科学技术局广州市南沙区住房和城乡建设局广州南沙经济技术开发区口岸工作办公室广州南沙经济技术开发区金融工作局广州市南沙区教育局广州市公安局南沙区分局广州市南沙区人力资源和社会保障局广州市南沙区卫生健康局关于延续穗南开人发规字〔2020〕2号文件的通知](本级/规范性文件原文/ndc94023263a59b7.txt) · [官网](https://www.gzns.gov.cn/zwgk/zcwjjjd/zcwj/content/post_10510164.html) · 原页标注失效
+- [广州南沙经济技术开发区人才发展局广州市南沙区教育局关于广州南沙新区（自贸片区）集聚人才创新发展若干措施实施细则的补充通知](本级/规范性文件原文/nb4ff7743b7dfaf2.txt) · [官网](https://www.gz.gov.cn/gfxwj/qjgfxwj/nsq/qbm/content/post_6515802.html) · 原页标注失效
+- [广州南沙经济技术开发区人才发展局广州市南沙区教育局关于延续穗南开人发规字〔2020〕4号文件的通知](本级/规范性文件原文/n46f72d0b9bb3813.txt) · [官网](https://www.gzns.gov.cn/zwgk/zcwjjjd/zcwj/content/post_10510165.html) · 原页标注失效
 
 ## 本级官方目录与清理记录
 
