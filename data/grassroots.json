@@ -1,0 +1,51 @@
+[
+  {
+    "id": "lintang-care-2025-6",
+    "review": "待复核",
+    "area": ["江西省", "赣州市", "龙南市", "临塘乡"],
+    "issuer": "临塘乡人民政府",
+    "title": "临塘乡困难残疾人生活补贴和重度残疾人护理补贴发放动态管理制度",
+    "number": "临府字〔2025〕6号",
+    "kind": "行政规范性文件",
+    "date": "2025-05-30",
+    "article": "第一部分第（一）项第2目“重度残疾人护理补贴对象”",
+    "url": "https://www.jxln.gov.cn/lnxxxgk/gfxwjn/202604/7fa015a99ba64aeab7ba8c857b058ae3.shtml",
+    "status": "龙南市2025年行政规范性文件清理表现行有效目录第54项列明本件，见 https://www.jxln.gov.cn/lnxxxgk/gfxwjn/202604/368496dc59094ead861b9e2efa7cd780.shtml 。官网正文检索快照载乡政府落款和文号，页面标题为另一件民政局文件，直链复查时跳转首页，尚待核对稳定原文。",
+    "rule": "本乡户籍、持第二代残疾人证，等级为一级或二级，且因残疾产生的特殊消费品和照护服务支出持续满六个月，符合本目列明的正面条件。",
+    "limit": "持续月数按已核实的完整月数输入。不处理第3目排除情形、待遇衔接、复核及停发程序，不能据此判定发放资格。",
+    "module": "Grassroots",
+    "theorems": ["lintangCareTest_iff", "lintangCare_boundary", "lintangCare_duration_mono"]
+  },
+  {
+    "id": "beicai-fair-2024-1",
+    "area": ["上海市", "浦东新区", "北蔡镇"],
+    "issuer": "浦东新区北蔡镇人民政府",
+    "title": "关于印发修订后的《北蔡镇促进就业专项资金使用实施意见》的通知",
+    "number": "浦北府规〔2024〕1号",
+    "kind": "行政规范性文件",
+    "date": "2024-09-13",
+    "article": "所附实施意见第六部分第（二）项“促进就业工作专项活动费和会务费”",
+    "url": "https://service.shanghai.gov.cn/XingZhengWenDangKuJyh/XZGFDetails.aspx?docid=240924091734uloRRNWaxLSPYrPSnPP",
+    "status": "上海市行政规范性文件数据库收录。第九部分规定自2024年9月13日起施行并取代2023年版，有效期至2027年9月12日。",
+    "rule": "企业参加受理中心组织的就业招聘会，交通误餐费按每人每场200元计算，每家企业每场最多计3人。",
+    "limit": "以同一家符合条件的企业在同一场招聘会的参会人数为输入。仅计算该项标准，不涵盖审核、拨付或其他会务费。",
+    "module": "Grassroots",
+    "theorems": ["beicaiFair_cap", "beicaiFair_full_iff", "beicaiFair_boundary"]
+  },
+  {
+    "id": "laoximen-hiring-2024-1",
+    "area": ["上海市", "黄浦区", "老西门街道"],
+    "issuer": "上海市黄浦区人民政府老西门街道办事处",
+    "title": "老西门街道关于印发《老西门街道规范就业、创业专项资金使用管理办法》的通知",
+    "number": "黄老办规〔2024〕1号",
+    "kind": "行政规范性文件",
+    "date": "2024-01-26",
+    "article": "所附管理办法第四项“一次性带动就业补贴”",
+    "url": "https://service.shanghai.gov.cn/XingZhengWenDangKuJyh/XZGFDetails.aspx?docid=240701204713qT2AqOlA6Q9nmepT2ky",
+    "status": "上海市行政规范性文件数据库收录。第九项第3点规定自2024年2月25日起实施，有效期至2029年2月24日。",
+    "rule": "本市用人单位中排除机关事业单位及劳务派遣公司。当年累计新招符合条件的本街道人员满5人，一次性带动就业补贴为10000元。",
+    "limit": "只计已核实劳动合同一年以上、完成用工登记备案、缴纳社会保险费且稳定就业满三个月的人员。按一个单位一个年度计算一次，不推断其他补贴或实际拨款。",
+    "module": "Grassroots",
+    "theorems": ["laoximenHiring_iff", "laoximenHiring_once", "laoximenHiring_boundary"]
+  }
+]

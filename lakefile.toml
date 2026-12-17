@@ -1,0 +1,6 @@
+name = "local_rules"
+version = "0.1.0"
+defaultTargets = ["LocalRules"]
+
+[[lean_lib]]
+name = "LocalRules"

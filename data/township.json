@@ -1,0 +1,19 @@
+[
+  {
+    "id": "zhenghu-meals-2022-57",
+    "dateNote": "网页路径日期（非印发日）",
+    "area": ["福建省", "三明市", "沙县区", "郑湖乡"],
+    "issuer": "三明市沙县区郑湖乡人民政府",
+    "title": "三明市沙县区郑湖乡人民政府关于印发《郑湖乡慈善长者食堂实施方案》的通知",
+    "number": "沙郑政〔2022〕57号",
+    "kind": "行政规范性文件",
+    "date": "2023-08-30",
+    "article": "所附方案第四部分第（二）项第1、2点“用餐标准”“餐费分摊”",
+    "url": "https://www.fjsx.gov.cn/wzq/xzwz/zhxrmzf/zfxxgkzl/zc/xzgfxwj/202308/t20230830_1938163.htm",
+    "status": "沙县区政府行政规范性文件库收录。日期据该库网页路径标示的上线日，正文未列印发日。第八部分明确自2022年8月31日起实施，未注明截止日。",
+    "rule": "堂食两种餐标每人每餐分别为10元和8元。年满60周岁的长者对应自付5元和3元，均补贴5元。文件另列60岁以下的社会用餐需求人群，按原价自费。",
+    "limit": "人员类别分别作为外部条件。若“以下”含本数且两类身份均成立，恰好60岁时两个自费标准相差5元。若按未满60岁理解，则不重合。模型不判定身份能否重合、实际补贴资格或应采解释。",
+    "module": "Township",
+    "theorems": ["zhenghuMealBalance", "zhenghuInclusiveOverlap", "zhenghuExclusiveDisjoint", "zhenghuPriceDifference"]
+  }
+]
