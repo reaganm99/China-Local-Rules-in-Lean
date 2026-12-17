@@ -6,8 +6,10 @@ from urllib.parse import urlparse
 import csv, json, re, unicodedata, argparse, subprocess, tempfile
 if __package__:
     from .library import Library
+    from .counties import directories, add_sources, county_pages
 else:
     from library import Library
+    from counties import directories, add_sources, county_pages
 
 ROOT = Path(__file__).resolve().parents[1]
 FIELDS = set("id area issuer title number kind date article url status rule limit module theorems".split())
@@ -181,6 +183,8 @@ def render(nodes, names, children, docs, lines):
     put(Path('地区/README.md'),library.overview(totals, stats))
     put(Path('线索.md'),library.references())
     put(Path('规范性文件.md'),library.normative())
+    sources = directories(ROOT, nodes)
+    county_pages(nodes, library, sources, put)
     for code,node in nodes.items():
         if node['level']==4 and not local[code] and not library.leads[code] and not library.norms[code]:
             continue
@@ -190,6 +194,7 @@ def render(nodes, names, children, docs, lines):
         row = ["# " + " / ".join(nameset), "", f"[上级目录](../README.md) · [全国索引]({root}地区/README.md) · [Lean 模型]({root}CATALOG.md)", "",
                f"{LEVELS[node['level']]} · {node['kind']} · {code}",""]
         library.append_local(code, row)
+        add_sources(row, sources.get(code))
         if library.rules[code]:
             put(path/'本级/规章目录.md',library.listing(code, local[code]))
         if local[code]:
@@ -197,6 +202,8 @@ def render(nodes, names, children, docs, lines):
             for d in sorted(local[code],key=lambda d:d['id']):
                 row += [f"- [{label(d)}](本级/{d['id']}.md)　{d['title']}（{d['kind']}）"]
             row.append("")
+        elif sources.get(code) and not library.norms[code]:
+            row += ["本级正文待补。",""]
         elif not library.leads[code] and not library.rules[code] and not library.norms[code]:
             row += ["本级暂未登记文件。",""]
         if children[code]:

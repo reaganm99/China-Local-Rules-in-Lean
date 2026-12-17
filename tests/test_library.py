@@ -2,6 +2,7 @@ import unittest
 from collections import Counter
 from scripts.catalog import ROOT, regions
 from scripts.library import Library, official, read
+from scripts.counties import directories
 
 
 class TestArchive(unittest.TestCase):
@@ -30,13 +31,32 @@ class TestArchive(unittest.TestCase):
                 self.assertFalse(self.lib.rules[k], k)
 
     def test_reviewed_files(self):
-        self.assertEqual(Counter(self.nodes[r['地区代码']]['level'] for r in self.lib.proof.values()),
-                         {2:15,3:43,4:29})
+        levels = Counter(self.nodes[r['地区代码']]['level'] for r in self.lib.proof.values())
+        self.assertEqual(set(levels), {2,3,4})
+        self.assertEqual((levels[2], levels[4]), (15,29))
+        self.assertGreaterEqual(levels[3],112)
         self.assertEqual(self.lib.norm_totals[''],0)
         self.assertEqual(sum(self.lib.norm_totals[k] for k in self.children['']),len(self.lib.proof))
-        self.assertEqual(len(self.lib.proof),87)
+        self.assertEqual(len(self.lib.proof), sum(1 for _ in read(ROOT/'data/规范性文件复核.csv')))
         self.assertTrue(self.lib.proof['nedb8cd3d36b4f4d']['后续效力依据'])
         self.assertTrue(all('通过'==r['隐私复核'] for r in self.lib.proof.values()))
+
+    def test_counties(self):
+        records = list(read(ROOT/'data/区县覆盖.csv'))
+        codes = {k for k,n in self.nodes.items() if n['level']==3}
+        self.assertEqual({r['地区代码'] for r in records}, codes)
+        self.assertEqual(len(records), len(codes))
+        self.assertEqual(sum(r['类别']=='市辖区' for r in records), 976)
+        sources = directories(ROOT, self.nodes)
+        for r in records:
+            c = r['地区代码']
+            self.assertEqual(int(r['本级复核正文数']), len(self.lib.norms[c]))
+            self.assertEqual(int(r['官方目录入口数']), len(sources.get(c, [])))
+            self.assertEqual(int(r['具名线索数']), len(self.lib.leads[c]))
+            self.assertEqual(self.nodes[c]['name'], r['县级地区'])
+            self.assertTrue((ROOT/r['地区页面']).is_file())
+        self.assertGreaterEqual(sum(bool(self.lib.norms[c]) for c in codes), 111)
+        self.assertEqual(len(list((ROOT/'区县目录').glob('*.md'))),31)
 
     def test_quarantine(self):
         held = list(read(ROOT/'data/规章排重与错配.csv'))

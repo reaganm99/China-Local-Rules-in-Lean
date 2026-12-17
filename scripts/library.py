@@ -26,6 +26,12 @@ def location(node):
     return Path('地区', *node['path'])
 
 
+def status_note(r):
+    if r['后续效力依据']:
+        return ' · '+link('已废止', r['后续效力依据'])
+    return ' · 历史文件' if '历史文件' in r['复核依据'] else ''
+
+
 class Library:
     def __init__(self, root, nodes, children):
         self.nodes = nodes
@@ -166,7 +172,7 @@ class Library:
         if self.norms[code]:
             row.extend(['## 本级其他规范性文件正文','','按制发地区归属。核对依据、机关及限制见全国规范性文件清单。',''])
             for r in self.norms[code]:
-                status = ' · '+link('已废止',r['后续效力依据']) if r['后续效力依据'] else ''
+                status = status_note(r)
                 row.append('- '+link(r['题名'],'本级/规范性文件原文/'+r['编号']+'.txt')+' · '+link('官网',r['官方来源'])+status)
             row.append('')
         if self.leads[code]:
@@ -191,7 +197,7 @@ class Library:
                     p = location(n)
                     place = link(' / '.join(n['path']),str(p/'README.md'))
                     body = link(r['题名'],str(p/'本级/规范性文件原文'/(r['编号']+'.txt')))
-                    status = ' · '+link('已废止',r['后续效力依据']) if r['后续效力依据'] else ''
+                    status = status_note(r)
                     rows.append(f"| {place} | {r['类别']} | {body} | {r['适用事项']} | {link('官网',r['官方来源'])}{status} |")
             rows.append('')
         return rows

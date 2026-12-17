@@ -46,7 +46,8 @@ class TestRegistry(unittest.TestCase):
                 self.checked(dict(self.records[0], article='附件《苏州市供水条例》第一条'), path)
 
     def test_markdown_links(self):
-        files = list((c.ROOT/'地区').rglob("*.md")) + list(c.ROOT.glob("*.md"))
+        files = (list((c.ROOT/'地区').rglob("*.md")) + list(c.ROOT.glob("*.md"))
+                 + list((c.ROOT/'区县目录').glob("*.md")))
         for doc in files:
             for target in re.findall(r'\]\(([^)]+)\)', doc.read_text(encoding="utf-8")):
                 link = target.split("#",1)[0]
