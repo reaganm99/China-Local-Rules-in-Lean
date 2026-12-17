@@ -8,6 +8,7 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [锡林浩特市人民政府关于印发《锡林浩特市城郊及周边区域禁牧管理办法（试行）》的通知](本级/规范性文件原文/nb32cdfa698d4ae4.txt) · [官网](https://www.xilinhaote.gov.cn/xilinhaote/zwgk/zfxxgkzl/fdzdgknr/xzgfxwj/zhzw/2024051510010453256/index.html) · 原定期限届满
 - [锡林浩特市人民政府办公室关于印发《锡林浩特市农村牧区公路养护管理办法》的通知](本级/规范性文件原文/n09801750898a9f7.txt) · [官网](https://www.xilinhaote.gov.cn/xilinhaote/zwgk/zfxxgkzl/fdzdgknr/xzgfxwj/zhzw/2023082410370649433/index.html)
 
 | 地名 | 类别 | 代码 | 其他规范性文件（含下级） | 线索（含下级） | Lean 模型（含下级） |

@@ -4,7 +4,12 @@
 
 县级 · 县 · 330825
 
-本级暂未登记文件。
+## 本级官方目录与清理记录
+
+- [龙游县人民政府办公室关于公布县政府及县政府办公室行政规范性文件清理结果的通知](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web2147/site/attach/0/10e596fa6f2643a191c9eacd3e73d865.pdf#page=1)
+  - 龙政办发〔2023〕78号，限当轮清理。
+
+本级正文待补。
 
 | 地名 | 类别 | 代码 | 其他规范性文件（含下级） | 线索（含下级） | Lean 模型（含下级） |
 |---|---|---|---:|---:|---:|

@@ -59,6 +59,19 @@ class TestArchive(unittest.TestCase):
         self.assertGreaterEqual(sum(bool(self.lib.norms[c]) for c in codes), 111)
         self.assertEqual(len(list((ROOT/'区县目录').glob('*.md'))),31)
 
+    def test_county_coverage_rates(self):
+        records = list(read(ROOT/'data/区县覆盖.csv'))
+        index = (ROOT/'区县索引.md').read_text(encoding='utf-8')
+        for label in ['**全国**', *sorted({r['类别'] for r in records})]:
+            subset = [r for r in records if label == '**全国**' or r['类别'] == label]
+            count = sum(int(r['本级复核正文数']) > 0 for r in subset)
+            pct = f'{count/len(subset):.2%}'
+            self.assertIn(f'| {label} | {len(subset):,} | {count:,} | {pct} |', index)
+            if label == '**全国**':
+                self.assertIn(f'**地区覆盖率 {pct}**', index)
+            if label == '县级市':
+                self.assertIn(f'**县级市覆盖率 {pct}**', (ROOT/'县级市.md').read_text(encoding='utf-8'))
+
     def test_quarantine(self):
         held = list(read(ROOT/'data/规章排重与错配.csv'))
         self.assertEqual(len(held),6)

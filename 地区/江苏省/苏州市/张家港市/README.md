@@ -10,6 +10,7 @@
 
 - [张家港市人民政府关于印发张家港市节约用水管理办法的通知](本级/规范性文件原文/n3b941783f87bb07.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/d4c14c0f-dccc-43b6-84ce-bed3634ca8cc)
 - [张家港市人民政府关于废止部分规范性文件的决定](本级/规范性文件原文/nbf0be03f0eb1904.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/3367916b-057a-4b71-bb2d-e842dc5bb3af)
+- [张家港市人民政府关于禁止猎捕陆生野生动物的通告](本级/规范性文件原文/nc4a0ea414eecfb8.txt) · [官网](https://www.zjg.gov.cn/zjg/c100038/202504/d8fb9cbbd887494cbb46e16a977194a4.shtml)
 
 ## 本级官方目录与清理记录
 

@@ -4,7 +4,12 @@
 
 县级 · 县 · 331122
 
-本级暂未登记文件。
+## 本级官方目录与清理记录
+
+- [缙云县经济商务局行政规范性文件清理目录](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3658/site/attach/0/ad407d1c3658496590e0b454c4eb10c2.pdf#page=1)
+  - 缙经商〔2023〕51号，仅涉及县经济商务局，附继续有效文件3件。
+
+本级正文待补。
 
 | 地名 | 类别 | 代码 | 其他规范性文件（含下级） | 线索（含下级） | Lean 模型（含下级） |
 |---|---|---|---:|---:|---:|

@@ -4,7 +4,12 @@
 
 县级 · 县 · 330624
 
-本级暂未登记文件。
+## 本级官方目录与清理记录
+
+- [关于公布新昌县自然资源和规划局行政规范性文件清理结果的通知](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web2761/site/attach/0/ef3801f621094357aa1a084dfa8e4d89.pdf#page=1)
+  - 新自然资规〔2025〕115号，仅涉及县自然资源和规划局。
+
+本级正文待补。
 
 | 地名 | 类别 | 代码 | 其他规范性文件（含下级） | 线索（含下级） | Lean 模型（含下级） |
 |---|---|---|---:|---:|---:|

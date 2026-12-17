@@ -4,7 +4,12 @@
 
 县级 · 县 · 330727
 
-本级暂未登记文件。
+## 本级官方目录与清理记录
+
+- [磐安县人民政府关于公布行政规范性文件清理结果的通知](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3611/site/attach/0/af8f2ab45c6c4961bc12382c4e68d5b9.pdf#page=1)
+  - 磐政〔2019〕16号，限当轮县政府及办公室文件。
+
+本级正文待补。
 
 | 地名 | 类别 | 代码 | 其他规范性文件（含下级） | 线索（含下级） | Lean 模型（含下级） |
 |---|---|---|---:|---:|---:|

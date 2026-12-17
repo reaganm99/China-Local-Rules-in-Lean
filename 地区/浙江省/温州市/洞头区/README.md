@@ -4,7 +4,12 @@
 
 县级 · 市辖区 · 330305
 
-本级暂未登记文件。
+## 本级官方目录与清理记录
+
+- [温州市洞头区行政规范性文件目录](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web1832/site/attach/0/83c692c97fca4beda8cfcf7a85d563fb.pdf#page=3)
+  - 目录第53项列2021年区级文件清理结果通知，洞政办发〔2022〕15号，仅作文件线索。
+
+本级正文待补。
 
 | 地名 | 类别 | 代码 | 其他规范性文件（含下级） | 线索（含下级） | Lean 模型（含下级） |
 |---|---|---|---:|---:|---:|

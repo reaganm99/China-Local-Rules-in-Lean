@@ -4,7 +4,12 @@
 
 县级 · 县 · 330225
 
-本级暂未登记文件。
+## 本级官方目录与清理记录
+
+- [象山县住房和城乡建设局关于公布行政规范性文件清理结果的通知](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3507/site/attach/0/f002d87ffd244be5aa3c014433aeaae9.pdf#page=1)
+  - 象建法〔2025〕1号，限县住建局，继续有效4件、失效或废止5件。
+
+本级正文待补。
 
 | 地名 | 类别 | 代码 | 其他规范性文件（含下级） | 线索（含下级） | Lean 模型（含下级） |
 |---|---|---|---:|---:|---:|
