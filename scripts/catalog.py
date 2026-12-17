@@ -180,8 +180,9 @@ def render(nodes, names, children, docs, lines):
     stats = Counter((n['path'][0], n['level']) for n in nodes.values())
     put(Path('地区/README.md'),library.overview(totals, stats))
     put(Path('线索.md'),library.references())
+    put(Path('规范性文件.md'),library.normative())
     for code,node in nodes.items():
-        if node['level']==4 and not local[code] and not library.leads[code]:
+        if node['level']==4 and not local[code] and not library.leads[code] and not library.norms[code]:
             continue
         nameset = node['path']
         path = location(code)
@@ -196,20 +197,20 @@ def render(nodes, names, children, docs, lines):
             for d in sorted(local[code],key=lambda d:d['id']):
                 row += [f"- [{label(d)}](本级/{d['id']}.md)　{d['title']}（{d['kind']}）"]
             row.append("")
-        elif not library.leads[code] and not library.rules[code]:
+        elif not library.leads[code] and not library.rules[code] and not library.norms[code]:
             row += ["本级暂未登记文件。",""]
         if children[code]:
             prov = node['level']==1
-            row += ["| 地名 | 类别 | 代码 | "+("规章文本 | " if prov else "")+"线索（含下级） | Lean 模型（含下级） |",
-                    "|---|---|---|"+("---:|" if prov else "")+"---:|---:|"]
+            row += ["| 地名 | 类别 | 代码 | "+("规章文本 | " if prov else "")+"其他规范性文件（含下级） | 线索（含下级） | Lean 模型（含下级） |",
+                    "|---|---|---|"+("---:|" if prov else "")+"---:|---:|---:|"]
             for k in children[code]:
                 ch, name = nodes[k], nodes[k]['name']
-                link = f"[{name}]({name}/README.md)" if ch['level']<4 or local[k] or library.leads[k] else name
+                link = f"[{name}]({name}/README.md)" if ch['level']<4 or local[k] or library.leads[k] or library.norms[k] else name
                 if local[k] and not totals[k]:
                     link += "（待复核）"
                 count = f"[{library.totals[k]}]({name}/本级/规章目录.md)" if library.totals[k] else "—"
                 cell = (count+" | ") if prov else ""
-                row.append(f"| {link} | {ch['kind']} | {k} | {cell}{library.lead_totals[k]} | {totals[k]} |")
+                row.append(f"| {link} | {ch['kind']} | {k} | {cell}{library.norm_totals[k]} | {library.lead_totals[k]} | {totals[k]} |")
         put(path/'README.md',row)
     return files
 

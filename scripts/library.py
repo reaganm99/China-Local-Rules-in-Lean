@@ -37,25 +37,30 @@ class Library:
         self.totals = Counter()
         self.versions = {}
         self.states = Counter()
+        self.norms = defaultdict(list)
+        self.norm_totals = Counter()
+        self.proof = {}
         hashes, paths, leads = set(), set(), set()
-        for f in sorted((root/'data/规章清单').glob('*.csv')):
+        for f in sorted((root/'data/规章清单').rglob('*.csv')):
             for r in read(f):
                 code, key = r['地区代码'], r['编号']
                 node = nodes[code]
-                if (not re.fullmatch(r'g[0-9]+|a[0-9a-f]{15}', key) or key in self.versions or
+                if (not re.fullmatch(r'g[0-9]+|[al][0-9a-f]{15}', key) or key in self.versions or
                     code[:2] != f.stem or r['地区'] != node['name'] or
                     node['kind'] not in ('省','自治区','直辖市','地级市','自治州') or
                     not r['题名'].strip() or '|' in r['题名']):
                     raise ValueError(('规章索引错误', code, key))
-                if r['来源状态'] not in ('历史版本','上游标为有效','上游标为待施行','待复核'):
+                if r['来源状态'] not in ('历史版本','上游标为有效','上游标为待施行','待复核','已核公布信息'):
                     raise ValueError(('未知来源状态', key))
                 path = root/location(node)/'本级/规章原文'/(key+'.txt')
                 body = path.read_bytes()
                 digest = sha256(body).hexdigest()
                 if not body.strip() or digest != r['正文SHA256'] or digest in hashes:
                     raise ValueError(('正文摘要不符或重复', path))
-                if r['补充底本'] and not r['补充底本'].startswith('https://github.com/laubeing-droid/legal-cn-core-codices/blob/'):
+                if r['补充底本'] and not r['补充底本'].startswith(('https://github.com/laubeing-droid/legal-cn-core-codices/blob/', 'https://github.com/lexifina/china-law/tree/')):
                     raise ValueError(('补充地址未审核',key))
+                if key.startswith('l') and not (official(r['官方来源']) and r['上游令号'] and r['来源状态']=='已核公布信息'):
+                    raise ValueError(('缺少公布出处',key))
                 self.versions[key] = r
                 self.states[r['来源状态']] += 1
                 hashes.add(digest)
@@ -64,6 +69,32 @@ class Library:
                 self.totals[code] += 1
                 if node['parent']:
                     self.totals[node['parent']] += 1
+        seen = set()
+        for r in read(root/'data/规范性文件复核.csv'):
+            code,key = r['地区代码'],r['编号']
+            node = nodes[code]
+            if (not re.fullmatch(r'n[0-9a-f]{15}',key) or key in self.proof or
+                    key != 'n'+sha256(r['上游相对路径'].encode()).hexdigest()[:15] or
+                    (r['后续效力依据'] and not official(r['后续效力依据'])) or
+                    node['name'] != r['地区'] or not official(r['官方来源']) or
+                    r['类别'] not in ('行政规范性文件','人大及其常委会规范性文件') or
+                    not r['复核依据'] or not r['适用事项'] or r['隐私复核'] != '通过'):
+                raise ValueError(('复核信息不全',key))
+            p = root/location(node)/'本级/规范性文件原文'/(key+'.txt')
+            body = p.read_bytes()
+            digest = sha256(body).hexdigest()
+            identity = code,r['题名']
+            if (not body.strip() or digest != r['正文SHA256'] or digest in hashes or
+                    identity in seen or r['官方来源'] in seen):
+                raise ValueError(('重复或正文变化，须重新复核',key))
+            hashes.add(digest)
+            paths.add(p)
+            seen.update([identity,r['官方来源']])
+            self.norms[code].append(r)
+            self.proof[key] = r
+            while code:
+                self.norm_totals[code] += 1
+                code = nodes[code]['parent']
         if paths != set((root/'地区').rglob('*.txt')):
             raise ValueError('存在未登记的文本')
         for r in read(root/'data/地区检索入口.csv'):
@@ -95,12 +126,13 @@ class Library:
         rows = ['# 按地区查阅', '', '[首页](../README.md) · [市州与基层线索](../线索.md) · [Lean 模型](../CATALOG.md) · [资料来源](../SOURCES.md)', '',
                 '点地区名查看下辖单位和本级文件。点本级件数打开该省、自治区或直辖市政府的规章目录。', '',
                 '规章文本按版本计，包含历史版本和待复核文本。市州覆盖只计算已有本地文本的地级市和自治州。地级单位数还包括地区、盟。模型按已核验选定条款的文件数计，含下级，排除待复核模型。', '',
-                '| 省级地区 | 省本级规章 | 全省规章文本 | 有文本的市州 | 地级 | 县级 | 乡级目录 | Lean 模型 |',
-                '|---|---:|---:|---:|---:|---:|---:|---:|']
+                '[其他规范性文件正文](../规范性文件.md)单列，按发文机关所在地区汇总。市州覆盖列只统计规章。','',
+                '| 省级地区 | 省本级规章 | 全省规章文本 | 有规章的市州 | 其他规范性文件 | 地级 | 县级 | 乡级目录 | Lean 模型 |',
+                '|---|---:|---:|---:|---:|---:|---:|---:|---:|']
         for k in self.children['']:
             name = self.nodes[k]['name']
             root = name+'/'
-            rows.append(f"| [{name}]({root}README.md) | [{len(self.rules[k])}]({root}本级/规章目录.md) | {self.totals[k]} | {self.ratio(k)} | {stats[name,2]} | {stats[name,3]} | {stats[name,4]} | {totals[k]} |")
+            rows.append(f"| [{name}]({root}README.md) | [{len(self.rules[k])}]({root}本级/规章目录.md) | {self.totals[k]} | {self.ratio(k)} | {self.norm_totals[k]} | {stats[name,2]} | {stats[name,3]} | {stats[name,4]} | {totals[k]} |")
         return rows
 
     def listing(self, code, models):
@@ -111,6 +143,8 @@ class Library:
                 f"共 {len(self.rules[code])} 份。点击题名阅读本地文本。状态沿用上游记录，查阅现行规定请核对政府公报、修订及废止决定。", '',
                 '| 题名与本地文本 | 上游日期 | 来源状态 | 出处 | 复核提示及关联模型 |',
                 '|---|---|---|---|---|']
+        if any(r['编号'].startswith('l') for r in self.rules[code]):
+            rows[2] += f" · [增补来源]({home}data/规章清单/增补/{code[:2]}.csv)"
         for r in self.rules[code]:
             key, title = r['编号'], r['题名']
             urls = []
@@ -129,6 +163,12 @@ class Library:
             row.extend([f"**[本级规章文本 {len(self.rules[code])} 份](本级/规章目录.md)**　含历史版本及待复核项，状态见目录。",''])
         if self.portals[code]:
             row.extend(['检索入口　'+' · '.join(link(r['栏目'],r['链接']) for r in self.portals[code]),''])
+        if self.norms[code]:
+            row.extend(['## 本级其他规范性文件正文','','按制发地区归属。核对依据、机关及限制见全国规范性文件清单。',''])
+            for r in self.norms[code]:
+                status = ' · '+link('已废止',r['后续效力依据']) if r['后续效力依据'] else ''
+                row.append('- '+link(r['题名'],'本级/规范性文件原文/'+r['编号']+'.txt')+' · '+link('官网',r['官方来源'])+status)
+            row.append('')
         if self.leads[code]:
             row.extend(['## 官方来源线索', '', '下列链接供核对制定机关、文件类别、时效及正文使用。线索不计入文本或模型数量。',''])
             for r in self.leads[code]:
@@ -136,6 +176,25 @@ class Library:
                 extra = f" · [已关联文本](本级/规章原文/{ref}.txt)" if ref else ''
                 row.extend(['- '+link(r['题名'], r['来源'])+extra, '  - '+' · '.join(filter(None,[r['制定机关'], r['文号'],r['日期线索'],r['文种线索']])), '  - '+r['依据及限制']])
             row.append('')
+
+    def normative(self):
+        counts = Counter(self.nodes[k]['level'] for k,v in self.norms.items() for r in v)
+        rows = ['# 其他规范性文件正文', '', '[首页](README.md) · [地区索引](地区/README.md) · [复核记录](data/规范性文件复核.csv) · [资料来源](SOURCES.md)', '',
+                f"共 {len(self.proof)} 份，地级 {counts[2]} 份、县级 {counts[3]} 份、乡镇和街道 {counts[4]} 份。按制定机关地区归档。点击题名查看本地文本。", '',
+                '本批核对了正式文件的来源、类别与内容，并筛查个人信息。上游文本可能压缩换行或脱离公报版式。入库不代表当前有效，也不表示整份已完成形式化。', '']
+        for level,title in [(4,'乡镇与街道'),(3,'县级'),(2,'地级')]:
+            rows += ['## '+title,'','| 地区 | 类别 | 题名与正文 | 适用事项 | 出处 |','|---|---|---|---|---|']
+            for code in sorted(self.norms):
+                n = self.nodes[code]
+                if n['level'] != level:continue
+                for r in self.norms[code]:
+                    p = location(n)
+                    place = link(' / '.join(n['path']),str(p/'README.md'))
+                    body = link(r['题名'],str(p/'本级/规范性文件原文'/(r['编号']+'.txt')))
+                    status = ' · '+link('已废止',r['后续效力依据']) if r['后续效力依据'] else ''
+                    rows.append(f"| {place} | {r['类别']} | {body} | {r['适用事项']} | {link('官网',r['官方来源'])}{status} |")
+            rows.append('')
+        return rows
 
     def references(self):
         rows = ['# 官方来源线索', '', '[首页](README.md) · [地区索引](地区/README.md) · [结构化清单](data/官方线索.csv)', '',
