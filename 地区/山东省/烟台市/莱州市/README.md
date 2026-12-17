@@ -9,6 +9,7 @@
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
 - [莱州市人民政府办公室关于印发烟台莱州滨海生态省级旅游度假区管理办法的通知](本级/规范性文件原文/nfbac85c559ac1d9.txt) · [官网](https://www.laizhou.gov.cn/col/col100687/art/2026/art_dcebcd2398124ecbb85bca492d4acdff.html)
+- [莱州市人民政府办公室关于印发莱州市耕地开垦费收缴管理办法（试行）的通知](本级/规范性文件原文/n3308dbcd9347d44.txt) · [官网](https://www.laizhou.gov.cn/col/col100687/art/2026/art_1b5bb0541e724a6ead1ef5acf923b92c.html?type=4JnkXemNbirDhO2Om8bBC)
 
 ## 本级官方目录与清理记录
 

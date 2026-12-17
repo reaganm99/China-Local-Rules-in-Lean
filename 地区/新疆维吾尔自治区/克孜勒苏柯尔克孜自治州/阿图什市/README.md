@@ -11,8 +11,10 @@
 - [关于印发《阿图什市农村供水管理办法实施细则》的通知](本级/规范性文件原文/n3c15b2096141877.txt) · [官网](https://www.xjats.gov.cn/xjats/c109832/202405/91b76481a4514c5294f7828063d99640.shtml)
 - [关于印发《阿图什市小型农田水利工程运行管理保护办法（试行）》的通知](本级/规范性文件原文/n6d7b9341b828717.txt) · [官网](https://www.xjats.gov.cn/xjats/c103917/202407/55de260859744ca4b07c5ae2babc6626.shtml) · 原定期限届满
 - [关于调整阿图什工业园区重工业片区供水价格的通知](本级/规范性文件原文/n6baf54327f97e07.txt) · [官网](https://www.xjats.gov.cn/xjats/c109832/202508/666cb94f854e4f53873ca7ca9e1088be.shtml)
+- [关于调整阿图什市城市供水和污水处理费价格的通知](本级/规范性文件原文/n12f76b1511746aa.txt) · [官网](https://www.xjats.gov.cn/xjats/c109832/202504/1616a7a91e284825bbf0af4d95be164d.shtml)
 - [关于调整阿图什市巡游出租汽车运价标准的通知](本级/规范性文件原文/n02b19e050f54d78.txt) · [官网](https://www.xjats.gov.cn/xjats/c103905/202604/3f94106644c249b5bb46e38e069c96e6.shtml)
 - [关于调整阿图什市普通住宅小区物业服务收费和停车服务收费标准的通知](本级/规范性文件原文/n5cc9e4900d8271d.txt) · [官网](https://www.xjats.gov.cn/xjats/c103905/202606/cd8fa0221d0f4d6980015ae954a1dc09.shtml)
+- [阿图什市农业水价综合改革精准补贴和节水奖励办法](本级/规范性文件原文/n01121d3b0571951.txt) · [官网](https://www.xjats.gov.cn/xjats/c109833/202408/2e6d1ae64a044e6baa1a948ceda265c8.shtml)
 
 ## 本级官方目录与清理记录
 

@@ -9,6 +9,7 @@
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
 - [关于印发《阿克陶县农村供水管理办法》的通知](本级/规范性文件原文/ncc1a1287ca1dcb2.txt) · [官网](https://www.xjakt.gov.cn/xjakt/c104759/202507/c82fd87cae6a4b6896629aa9aed0c607.shtml)
+- [关于印发《阿克陶县教育发展基金管理办法》的通知](本级/规范性文件原文/n407e1de51dce7ea.txt) · [官网](https://www.xjakt.gov.cn/xjakt/c104821/202503/5a34559aac394117bda2f324967233bd.shtml)
 - [关于暂定阿克陶县木吉湿地泥火山群景区门票价格的通知](本级/规范性文件原文/nd86bafe3a374b82.txt) · [官网](https://www.xjakt.gov.cn/xjakt/c104810/202406/69663fe6511441f9a158be4396d260da.shtml) · 原定期限届满
 - [关于调整阿克陶县前期物业公共服务费的通知](本级/规范性文件原文/n313b597d06c715e.txt) · [官网](https://www.xjakt.gov.cn/xjakt/c104804/202505/3240ea3723994b9db6820cba70ea5805.shtml)
 - [关于调整阿克陶县巡游出租汽车运营价格的通知](本级/规范性文件原文/n2068376857e83f4.txt) · [官网](https://www.xjakt.gov.cn/xjakt/c104810/202403/99fbcad2bb004fdcacb554d56fb24155.shtml)

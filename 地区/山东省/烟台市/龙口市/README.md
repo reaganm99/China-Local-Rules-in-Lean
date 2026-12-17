@@ -9,6 +9,7 @@
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
 - [龙口市人民政府关于印发龙口市污水处理费征收使用管理办法的通知](本级/规范性文件原文/nc71fecb9d25ae9c.txt) · [官网](https://www.longkou.gov.cn/art/2024/1/15/art_100716_72596.html?type=4JnkXemNbirDhO2Om8bBC)
+- [龙口市司法局关于印发《龙口市行政执法社会监督员管理办法》的通知](本级/规范性文件原文/n4279c84445308c7.txt) · [官网](https://www.longkou.gov.cn/art/2025/3/22/art_100716_73948.html?type=4JnkXemNbirDhO2Om8bBC)
 
 ## 本级官方目录与清理记录
 

@@ -10,6 +10,7 @@
 
 - [县人民政府关于印发《通山县停车服务管理办法》的通知](本级/规范性文件原文/ndbbf2f979820930.txt) · [官网](https://www.tongshan.gov.cn/zc/zc/gfxwj/202504/t20250421_3972645.shtml)
 - [县人民政府关于印发通山县严重精神障碍患者救治和监护资金管理办法的通知](本级/规范性文件原文/ndc2357ee7faace7.txt) · [官网](http://www.tongshan.gov.cn/zc/zc/gfxwj/202306/t20230625_3134811.shtml)
+- [县人民政府关于印发通山县企业进规入限奖励办法的通知](本级/规范性文件原文/nef4d8d998d500a1.txt) · [官网](http://www.tongshan.gov.cn/zc/zc/gfxwj/202303/t20230327_3013425.shtml)
 
 ## 本级官方目录与清理记录
 

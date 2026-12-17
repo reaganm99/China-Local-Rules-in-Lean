@@ -8,7 +8,10 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [余府办发〔2019〕3号大余县人民政府办公室关于印发大余县现役军人立功受奖奖励办法的通知](本级/规范性文件原文/n48e3bee4c967e53.txt) · [官网](https://www.jxdy.gov.cn/dyxxxgk/c100161/202210/c44949601d564145ab7b95e6c59c2485.shtml) · [延长有效期](https://www.jxdy.gov.cn/dyxxxgk/wjxgfzqk/202512/dd5ad020003f40e8aa69001a0f39b443.shtml)
+- [余府办字〔2024〕45号关于印发大余县支持食品小作坊集中加工区创建工作若干措施的通知](本级/规范性文件原文/ne8f8d0ee25d84d9.txt) · [官网](https://www.jxdy.gov.cn/dyxxxgk/c100161/202412/d4b3432d27394e84ac7346cbc81339cc.shtml)
 - [大余县人民政府关于划定高排放非道路移动机械禁止使用区的通告](本级/规范性文件原文/n0d77075a7ab0969.txt) · [官网](https://www.jxdy.gov.cn/dyxxxgk/c100161/202205/9c2c5e19801542469b3ef3de811b94bb.shtml) · [已有修改](https://www.jxdy.gov.cn/dyxxxgk/c100161/202609/e674541f3c78447cb8a79fb80f416b72.shtml)
+- [大余县人民政府关于进一步加强沿街店铺消防安全工作的通告](本级/规范性文件原文/nbe47a8021193ab4.txt) · [官网](https://www.jxdy.gov.cn/dyxxxgk/c100161/202210/1c0a7964f6064e1bac2acff70c46bad5.shtml) · [延长有效期](https://www.jxdy.gov.cn/dyxxxgk/wjxgfzqk/202512/dd5ad020003f40e8aa69001a0f39b443.shtml)
 
 ## 本级官方目录与清理记录
 

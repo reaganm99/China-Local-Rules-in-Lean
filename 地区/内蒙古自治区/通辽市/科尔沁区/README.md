@@ -4,12 +4,18 @@
 
 县级 · 市辖区 · 150502
 
+## 本级其他规范性文件正文
+
+按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
+
+- [科尔沁区人民政府关于印发《通辽市科尔沁区校外托管机构管理暂行办法》（试行）的通知](本级/规范性文件原文/n6052009ec52d0ff.txt) · [官网](https://www.keerqin.gov.cn/zwgk/zfxxgk/fdzdgknr/xzgfxwj/zfzfb/wj_13940/202312/t20231228_634804.html) · [废止或失效](https://www.keerqin.gov.cn/zwgk/zfxxgk/fdzdgknr/xzgfxwj/zfzfb/wj_13940/202608/t20260824_1067745.html)
+
 ## 本级官方目录与清理记录
 
 - [科尔沁区政府（办公室）现行有效规范性文件目录](https://www.keerqin.gov.cn/zwgk/zfxxgk/fdzdgknr/xzgfxwj/zfzfb/ml_13939/202510/t20251010_991189.html)
   - 区政府网站2025年10月10日公布。范围限本次列出的区政府和办公室文件。
-
-本级正文待补。
+- [科尔沁区人民政府办公室关于公布文件清理目录的通知](https://www.keerqin.gov.cn/zwgk/zfxxgk/fdzdgknr/xzgfxwj/zfzfb/wj_13940/202608/t20260824_1067745.html)
+  - 2026-08-24公布区级继续有效4件和废止或失效5件的清理目录，范围依通知。
 
 | 地名 | 类别 | 代码 | 其他规范性文件（含下级） | 线索（含下级） | Lean 模型（含下级） |
 |---|---|---|---:|---:|---:|

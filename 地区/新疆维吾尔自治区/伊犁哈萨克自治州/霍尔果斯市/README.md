@@ -8,7 +8,10 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [关于印发《霍尔果斯市保障性租赁住房管理办法》的通知](本级/规范性文件原文/n29c2d8b3b5cd57a.txt) · [官网](https://www.xjhegs.gov.cn/xjhegs/c114470/202412/0ed94ec006cd487b918d2c9ba559b0ae/files/9a54a608a32c4d4299bd77b7b43ac4b7.pdf)
 - [关于印发《霍尔果斯市公共租赁住房管理办法》的通知](本级/规范性文件原文/n2403b31b60c6a0c.txt) · [官网](https://www.xjhegs.gov.cn/xjhegs/c114470/202412/5f64cacfd967406b9cebd4bddec52f78.shtml)
+- [关于印发《霍尔果斯市随迁子女教育管理办法(试行)》的通知](本级/规范性文件原文/n8b571fb8290c4b7.txt) · [官网](https://www.xjhegs.gov.cn/xjhegs/c114470/202406/9958ce8d47df4de1bfeebc61aa85e758/files/1eab440d11974be48d58046824886723.pdf)
+- [关于印发《霍尔果斯边民互市市场主体登记管理办法》的通知](本级/规范性文件原文/nb1b9aad32a9b22e.txt) · [官网](https://www.xjhegs.gov.cn/xjhegs/c114470/202505/630fc74b6a284a159816825798d4d64e.shtml)
 
 ## 本级官方目录与清理记录
 

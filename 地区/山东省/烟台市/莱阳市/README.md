@@ -9,6 +9,7 @@
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
 - [莱阳市人民政府关于调整烟花爆竹禁止燃放区的通告](本级/规范性文件原文/nd7d3c7ea1eda546.txt) · [官网](https://www.laiyang.gov.cn/col/col100913/art/2026/art_b21c2bae04f74d3297f7902f9f1d9b28.html?type=4JnkXemNbirDhO2Om8bBC)
+- [莱阳市人民政府办公室关于印发《莱阳市国有土地上房屋征收补偿标准的规定》的通知](本级/规范性文件原文/n07e8608d07e79ec.txt) · [官网](https://www.laiyang.gov.cn/col/col100913/art/2026/art_7a16c75abb134927a8f701110592a7a6.html?type=4JnkXemNbirDhO2Om8bBC)
 
 ## 本级官方目录与清理记录
 

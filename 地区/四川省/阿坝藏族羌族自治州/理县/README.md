@@ -9,6 +9,7 @@
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
 - [理县人民政府关于印发《理县野外违规用火行为举报奖励办法（试行）》的通知](本级/规范性文件原文/n989bf967ce768e2.txt) · [官网](https://www.ablixian.gov.cn/lxrmzf/abzjzcwj/202403/8085f06d905840a28dce03fe6fd8409e.shtml) · 原定期限届满
+- [理县人民政府关于禁止在部分区域放牧的通告](本级/规范性文件原文/neada4a5ad90c536.txt) · [官网](https://www.ablixian.gov.cn/lxrmzf/abzjzcwj/202403/1311188453574fd4931d721ac564b778.shtml)
 
 ## 本级官方目录与清理记录
 

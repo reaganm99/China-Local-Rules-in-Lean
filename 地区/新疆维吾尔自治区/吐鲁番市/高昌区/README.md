@@ -11,6 +11,7 @@
 - [关于调整吐鲁番郡王府旅游景区门票价格的通知](本级/规范性文件原文/n6140baf6be0df5d.txt) · [官网](https://gcq.tlf.gov.cn/gcq/c105951/202512/d379458613e545f6ae01934fe93d15b8.shtml)
 - [吐鲁番市高昌区农村集体经营性建设用地增值收益调节金征收管理使用暂行办法](本级/规范性文件原文/nb3db4f1c1ef4721.txt) · [官网](https://gcq.tlf.gov.cn/gcq/c105951/202602/500e32e0d743432eb369649d3537447f.shtml)
 - [吐鲁番市高昌区集体经营性建设用地入市暂行办法](本级/规范性文件原文/ndd9327a33397d0a.txt) · [官网](https://gcq.tlf.gov.cn/gcq/c105951/202602/5076cfc6fd2d42dcb18518ae23fb54f2.shtml)
+- [高昌区农村供水管理办法](本级/规范性文件原文/nddf89d1af68fadf.txt) · [官网](https://gcq.tlf.gov.cn/gcq/c105951/202506/20fcdb1349084ec085f4210e46f508fa.shtml)
 
 ## 官方来源线索
 

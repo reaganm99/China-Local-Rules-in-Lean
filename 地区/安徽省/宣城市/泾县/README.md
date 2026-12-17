@@ -8,6 +8,7 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [关于修改《泾县公共租赁住房管理办法》的通知](本级/规范性文件原文/n3f2526ad39af31d.txt) · [官网](https://www.ahjx.gov.cn/Xzgfxwjk/show/3759834.html)
 - [泾县人民政府关于加强陆生野生动物猎捕管理的通告](本级/规范性文件原文/ncb9b9dae90c966d.txt) · [官网](https://www.ahjx.gov.cn/OpennessContent/show/3762463.html)
 
 ## 本级官方目录与清理记录

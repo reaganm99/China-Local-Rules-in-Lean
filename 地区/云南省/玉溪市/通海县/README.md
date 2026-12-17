@@ -9,8 +9,11 @@
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
 - [通城管规〔2024〕1号通海县城市管理局关于印发《通海县城市建成区临街遮阳（雨）蓬管理办法》的通知](本级/规范性文件原文/ne87137a5d66d087.txt) · [官网](https://tonghai.gov.cn/th/xzgfxwj1208thxzf/20240223/1516618.html) · [已废止](https://www.tonghai.gov.cn/thxzfxxgk/yfzdgfxwjmlthxzfbgs/20261029/1313489.html)
+- [通政规〔2024〕2号通海县人民政府关于印发通海历史文化名城保护办法的通知](本级/规范性文件原文/n9c5f5f588648e92.txt) · [官网](https://www.tonghai.gov.cn/thxzfxxgk/xxgfxwjmlthxzfbgs/20240227/1516628.html) · [已有修改](https://www.tonghai.gov.cn/th/xzgfxwj1208thxzf/20240925/1557318.html)
 - [通政规〔2024〕7号通海县人民政府关于印发通海县杞麓湖湖滨生态廊道管理规定（试行）的通知](本级/规范性文件原文/n09e4562776db5ea.txt) · [官网](https://www.tonghai.gov.cn/thxzfxxgk/xxgfxwjmlthxzfbgs/20241015/1560864.html)
 - [通政规〔2025〕1号通海县人民政府关于印发通海县畜禽养殖管理办法（试行）的通知](本级/规范性文件原文/nbeaddd353f08728.txt) · [官网](https://www.tonghai.gov.cn/th/xzgfxwj1208thxzf/20250520/1600338.html)
+- [通政规〔2025〕2号通海县人民政府关于印发通海县杞麓湖入湖船只管理办法（试行）的通知](本级/规范性文件原文/n1b68388353081b8.txt) · [官网](https://www.tonghai.gov.cn/th/xzgfxwj1208thxzf/20250701/1604707.html)
+- [通海县城市管理局关于印发《通海县城市建成区临街遮阳（雨）蓬管理办法》的通知](本级/规范性文件原文/n78be653ccac6ee7.txt) · [官网](https://www.tonghai.gov.cn/u/cms/th/202402/27151402ckcm.pdf) · [已废止](https://tonghai.gov.cn/thxzfxxgk/zxxxgk5668/20260930/1686884.html)
 
 ## 本级官方目录与清理记录
 

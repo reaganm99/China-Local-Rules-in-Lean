@@ -8,6 +8,12 @@
 
 - [中牟县人民政府关于公布规范性文件清理结果的通知](https://public.zhongmu.gov.cn/attachment/%E4%B8%AD%E7%89%9F%E5%8E%BF%E4%BA%BA%E6%B0%91%E6%94%BF%E5%BA%9C%E5%85%B3%E4%BA%8E%E5%85%AC%E5%B8%83%E8%A7%84%E8%8C%83%E6%80%A7%E6%96%87%E4%BB%B6%E6%B8%85%E7%90%86%E7%BB%93%E6%9E%9C%E7%9A%84%E9%80%9A%E7%9F%A5.pdf?85gD23J50hrYbLiOyBHj8Di3wpSZT7RoY_4jpVuegEX8vBM9sXakOub7flRpbZHiVc8QOioqnuZXkRT3UvfDV0S7phMxRYI=)
   - 中牟县政府牟政文〔2019〕94号，县政府公开平台正式PDF。正文具名表可核，继续有效70件、修改8件、失效44件、废止7件，为历史清理目录。
+- [2024年第一季度郑州市行政规范性文件备案目录（中牟县）](https://zzsfj.zhengzhou.gov.cn/gfxwjgl/8618120.jhtml)
+  - 郑州市司法局备案表中牟县分栏第1、2、3、4项，首项文号为牟政〔2024〕1号。限当期列明的县级备案项目，排除标为非规的条目。
+- [2024年第三季度郑州市行政规范性文件备案目录（中牟县）](https://zzsfj.zhengzhou.gov.cn/gfxwjgl/8835038.jhtml)
+  - 郑州市司法局备案表中牟县分栏第1、2、3、4项，首项文号为牟政文〔2024〕45号。限当期列明的县级备案项目，排除标为非规的条目。
+- [2025年第一季度郑州市行政规范性文件备案目录（中牟县）](https://zzsfj.zhengzhou.gov.cn/gfxwjgl/9259043.jhtml)
+  - 郑州市司法局公布的区县政府备案表第24、25、26、27项，首项文号为牟政〔2025〕1号。限当季所列备案记录。
 
 本级正文待补。
 

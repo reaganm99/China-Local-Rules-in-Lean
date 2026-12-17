@@ -8,6 +8,7 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [汶川县人民政府2026—2027年度草原防火命令](本级/规范性文件原文/n59e32640ef94d7c.txt) · [官网](https://www.wenchuan.gov.cn/wcxrmzf/c100053/202609/2cebe3990cec4bacba5534f18c8f7928.shtml)
 - [汶川县县级储备粮和油管理办法](本级/规范性文件原文/n87b68261b7ddb03.txt) · [官网](https://www.wenchuan.gov.cn/wcxrmzf/c104659/202411/e0e6747b8b084ff3be40c1a0aa1d9096.shtml)
 
 ## 官方来源线索
