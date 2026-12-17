@@ -4,7 +4,12 @@
 
 县级 · 县级市 · 410181
 
-本级暂未登记文件。
+## 本级官方目录与清理记录
+
+- [巩义市人民政府继续有效的行政规范性文件目录](https://public.gongyishi.gov.cn/attachment/%E9%99%84%E4%BB%B6.pdf?vqayI8PEmbw4sZANOKBLAQ9CCroor4sOk9UQPD9NnctHlVOmhriqe_FoH9F6m8sAOzFsObt12BKBqQwauyy7zlBskEM5bnal=)
+  - 巩义市政府2024年行政规范性文件清理决定的官网附表，配套官方说明确认清理截至2024年4月30日市政府及办公室公布的文件。官方PDF可读，继续有效目录列118件，已抽查多页。
+
+本级正文待补。
 
 | 地名 | 类别 | 代码 | 其他规范性文件（含下级） | 线索（含下级） | Lean 模型（含下级） |
 |---|---|---|---:|---:|---:|

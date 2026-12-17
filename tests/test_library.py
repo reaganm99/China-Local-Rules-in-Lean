@@ -85,6 +85,13 @@ class TestArchive(unittest.TestCase):
             self.assertIn(f"[{label}]({row['后续效力依据']})", status_note(row))
         self.assertIn('原定期限届满',status_note(self.lib.proof['nef78409221fa742']))
 
+    def test_original_source_status(self):
+        for key in ('n5cdb6aeaa836ab2', 'nea97ae48d992c94'):
+            row = self.lib.proof[key]
+            self.assertEqual(status_note(row), ' · 原页标注失效')
+            self.assertTrue(official(row['官方来源']))
+            self.assertFalse(row['后续效力依据'])
+
     def test_source_validation(self):
         self.assertTrue(official('https://www.gov.cn/zhengce/'))
         for bad in ['http://www.gov.cn.example.org/', 'https://example.org@www.gov.cn',
