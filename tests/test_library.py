@@ -1,4 +1,5 @@
 import unittest
+import re
 from collections import Counter
 from scripts.catalog import ROOT, regions
 from scripts.library import Library, official, read
@@ -64,6 +65,17 @@ class TestArchive(unittest.TestCase):
         for r in held:
             self.assertNotIn(r['来源编号'],self.lib.versions)
             self.assertIn(r['正文实际对应记录'],self.lib.versions)
+
+    def test_county_cities(self):
+        cities = {c for c, n in self.nodes.items() if n['kind']=='县级市'}
+        self.assertEqual(len(cities),398)
+        page = (ROOT/'县级市.md').read_text(encoding='utf-8')
+        indexed = re.findall(r'\| (\d{6}) \|', page)
+        self.assertCountEqual(indexed, cities)
+        for city in ['昆山市','太仓市','张家港市','常熟市']:
+            c = self.paths[('江苏省','苏州市',city)]
+            self.assertIn(c, cities)
+            self.assertTrue(self.lib.norms[c])
 
     def test_source_validation(self):
         self.assertTrue(official('https://www.gov.cn/zhengce/'))

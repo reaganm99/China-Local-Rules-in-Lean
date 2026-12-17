@@ -54,7 +54,7 @@ def county_pages(nodes, lib, sources, put):
     headings = ['| 类别 | 单位总数 | 已有正文 | 正文待补 | 正文份数 | 已登记目录入口的单位 |',
                 '|---|---:|---:|---:|---:|---:|']
     index = ['# 全国区县规范性文件索引', '',
-             '[首页](README.md) · [逐地统计表](data/区县覆盖.csv) · [官方目录与适用范围](data/区县官方目录.csv) · [正文清单](规范性文件.md#县级)', '',
+             '[首页](README.md) · [全部县级市](县级市.md) · [逐地统计表](data/区县覆盖.csv) · [官方目录与适用范围](data/区县官方目录.csv) · [正文清单](规范性文件.md#县级)', '',
              '按制定机关所在层级统计。点省名查看每个区县的正文、官方目录入口及线索。点地区名可读本级文件并核对出处。', '',
              '仅计已通过文种和隐私复核的县级正文，含历史文件。省市文件、乡镇和街道文件均不计入。目录入口含清理决定、备案目录和上级政府指向的专栏，可能只覆盖特定年份、机关或事项。栏目、线索和正文可能重合，不能相加。', '',
              '“正文待补”表示库内尚无该地区的复核正文。已有正文也可能缺件。表中地区数以本库区划快照为准，不能推算全国文件总量或现行有效数量。', '',
@@ -79,3 +79,23 @@ def county_pages(nodes, lib, sources, put):
             rows.append(f"| {city} | {page} | {node['kind']} | {c} | {len(lib.norms[c])} | {urls} | {len(lib.leads[c])} |")
         put(file, rows)
     put(Path('区县索引.md'), index)
+    cities = [c for c in codes if nodes[c]['kind']=='县级市']
+    count = sum(bool(lib.norms[c]) for c in cities)
+    total = sum(len(lib.norms[c]) for c in cities)
+    rows = ['# 全国县级市规范性文件', '', '[全国区县](区县索引.md) · [逐地统计](data/区县覆盖.csv) · [复核依据](data/规范性文件复核.csv)', '',
+            f'本库区划快照共 {len(cities)} 个县级市，已有 {count} 个市的 {total} 份本级正文，含历史文件。尚有 {len(cities)-count} 个市待补正文。', '',
+            '按省列出全部县级市，点市名查看本级正文、出处和检索线索。省直辖的县级市在地级地区栏显示横线。只计县级市本级，目录入口数与正文份数分列。', '',
+            '苏州所辖县级市　'+' · '.join(link(nodes[c]['name'], str(location(nodes[c])/'README.md')) for c in cities if nodes[c]['parent']=='320500'), '']
+    for province, cc in groups.items():
+        subset = [c for c in cc if nodes[c]['kind']=='县级市']
+        if not subset:
+            continue
+        rows += [f'## {province}（{len(subset)} 个）', '', '| 地级地区 | 县级市 | 代码 | 本级正文份数 | 官方目录入口数 |',
+                 '|---|---|---|---:|---:|']
+        for c in subset:
+            node = nodes[c]
+            parent = node['path'][1] if len(node['path']) > 2 else '—'
+            page = link(node['name'], str(location(node)/'README.md'))
+            rows.append(f"| {parent} | {page} | {c} | {len(lib.norms[c])} | {len(sources.get(c, []))} |")
+        rows.append('')
+    put(Path('县级市.md'), rows)

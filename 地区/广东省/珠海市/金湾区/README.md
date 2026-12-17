@@ -6,6 +6,8 @@
 
 ## 本级官方目录与清理记录
 
+- [金湾区规范性文件](https://www.zhuhai.gov.cn/zw/fggw/gfxwj/jwq/)
+  - 珠海市政府门户的区专属动态栏目；有逐件正文链接，历史分页见2014年文件，完整时间覆盖未核
 - [金湾区规范性文件](https://www.zhuhai.gov.cn/zw/fggw/gfxwj/jwq/index_7.html)
   - 珠海市政府门户的区专属栏目已核历史分页；该页见2014年文件，完整时间覆盖未核
 
