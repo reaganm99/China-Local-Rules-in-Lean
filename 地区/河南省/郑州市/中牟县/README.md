@@ -4,7 +4,12 @@
 
 县级 · 县 · 410122
 
-本级暂未登记文件。
+## 本级官方目录与清理记录
+
+- [中牟县人民政府关于公布规范性文件清理结果的通知](https://public.zhongmu.gov.cn/attachment/%E4%B8%AD%E7%89%9F%E5%8E%BF%E4%BA%BA%E6%B0%91%E6%94%BF%E5%BA%9C%E5%85%B3%E4%BA%8E%E5%85%AC%E5%B8%83%E8%A7%84%E8%8C%83%E6%80%A7%E6%96%87%E4%BB%B6%E6%B8%85%E7%90%86%E7%BB%93%E6%9E%9C%E7%9A%84%E9%80%9A%E7%9F%A5.pdf?85gD23J50hrYbLiOyBHj8Di3wpSZT7RoY_4jpVuegEX8vBM9sXakOub7flRpbZHiVc8QOioqnuZXkRT3UvfDV0S7phMxRYI=)
+  - 中牟县政府牟政文〔2019〕94号，县政府公开平台正式PDF。正文具名表可核，继续有效70件、修改8件、失效44件、废止7件，为历史清理目录。
+
+本级正文待补。
 
 | 地名 | 类别 | 代码 | 其他规范性文件（含下级） | 线索（含下级） | Lean 模型（含下级） |
 |---|---|---|---:|---:|---:|

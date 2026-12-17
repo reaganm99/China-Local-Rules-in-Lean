@@ -10,6 +10,8 @@
 
 - [昆山市地方政府储备粮管理办法](本级/规范性文件原文/n732c8af92061b1d.txt) · [官网](https://www.ks.gov.cn/kss/zdjcygk/202301/98955f173f7b49e59934afd9c5ffc341.shtml)
 - [昆山市城乡居民基本养老保险实施细则](本级/规范性文件原文/n76c6d3a6b21af7f.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/79a74b33-645e-47a0-b1c4-1b17e9781024)
+- [昆山市新建成品住房建设管理办法](本级/规范性文件原文/n7cedd6c6e0c3015.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/5a27f248-16ab-45f7-9caf-aac5199b7e72)
+- [昆山市旅游民宿规范发展实施办法](本级/规范性文件原文/na8f0a790e72b8c4.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/042e6d6f-a7b2-41dd-b11f-c3c557fe5caa)
 
 ## 本级官方目录与清理记录
 

@@ -4,7 +4,12 @@
 
 县级 · 县级市 · 330783
 
-本级暂未登记文件。
+## 本级官方目录与清理记录
+
+- [东阳市人民政府办公室关于公布行政规范性文件清理结果的通知](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3557/site/attach/0/8b6c6e46abc0486ca91fa2a864cca79b.pdf#page=1)
+  - 东阳市政府办公室文件GDYD01-2017-0029，附全文保留282件及全文废止68件等目录。
+
+本级正文待补。
 
 | 地名 | 类别 | 代码 | 其他规范性文件（含下级） | 线索（含下级） | Lean 模型（含下级） |
 |---|---|---|---:|---:|---:|

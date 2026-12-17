@@ -9,6 +9,7 @@
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
 - [江阴市人民政府关于印发《关于确定江阴市禁止燃放烟花爆竹区域的公告》的通知](本级/规范性文件原文/nedb8cd3d36b4f4d.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/dffdc9c1-69fe-4236-85ad-8cb5ca41fccb) · [已废止](https://www.jiangyin.gov.cn/doc/2024/02/23/1210212.shtml)
+- [江阴市人民政府关于印发《江阴市国有土地上住宅房屋征收补偿最低标准制度》的通知](本级/规范性文件原文/n0dbb1fd659150e4.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/eb5c4df8-adc3-4294-b34e-2e47bb7cc720)
 
 ## 本级官方目录与清理记录
 
