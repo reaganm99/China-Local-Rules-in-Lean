@@ -8,7 +8,12 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
-- [涞水县烟草制品零售点合理布局规定](本级/规范性文件原文/n55470ac1363bdf5.txt) · [官网](https://www.laishui.gov.cn/index.php?m=content&c=index&a=show&catid=271&id=16895)
+- [涞水县烟草制品零售点合理布局规定](本级/规范性文件原文/n55470ac1363bdf5.txt) · [官网](https://www.laishui.gov.cn/index.php?m=content&c=index&a=show&catid=271&id=16895) · [已废止](https://www.laishui.gov.cn/index.php?a=show&c=index&catid=265&id=18949&m=content)
+
+## 本级官方目录与清理记录
+
+- [涞水县人民政府关于公布县政府宣布失效、予以修改的行政规范性文件的通知](https://www.laishui.gov.cn/index.php?a=show&c=index&catid=271&id=16750&m=content)
+  - 涞水县政府和办公室文件的清理结果，仅列宣布失效和修改项目。
 
 | 地名 | 类别 | 代码 | 其他规范性文件（含下级） | 线索（含下级） | Lean 模型（含下级） |
 |---|---|---|---:|---:|---:|
