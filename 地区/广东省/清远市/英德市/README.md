@@ -10,6 +10,7 @@
 
 - [英德市人民政府关于印发英德市公安机关警务辅助人员管理办法的通知](本级/规范性文件原文/necde764c477d3ec.txt) · [官网](https://www.yingde.gov.cn/zwgk/fggw/gfxwj/content/post_1649241.html)
 - [英德市人民政府关于印发英德市拥军优属实施办法的通知](本级/规范性文件原文/n9c273942470294d.txt) · [官网](https://www.yingde.gov.cn/zwgk/fggw/gfxwj/content/post_1817982.html)
+- [英德市人民政府关于印发英德市英德红茶地理标志管理办法的通知](本级/规范性文件原文/ne5f1333c3d06cbf.txt) · [官网](http://www.yingde.gov.cn/gkmlpt/content/1/1833/post_1833296.html)
 - [英德市人民政府关于废止《印发英德市灯光夜景与管理规定的通知》的通知](本级/规范性文件原文/n935e34144c0373f.txt) · [官网](http://www.yingde.gov.cn/gkmlpt/content/1/1844/post_1844736.html)
 - [英德市人民政府关于行政规范性文件清理结果的通告](本级/规范性文件原文/n8e811a12b2def57.txt) · [官网](https://www.yingde.gov.cn/zwgk/fggw/gfxwj/content/post_1675671.html)
 - [英德市人民政府办公室关于印发英德市“双百工程”社工薪酬方案的通知](本级/规范性文件原文/n39124dac46cbeca.txt) · [官网](http://www.yingde.gov.cn/gkmlpt/content/1/1894/post_1894770.html)

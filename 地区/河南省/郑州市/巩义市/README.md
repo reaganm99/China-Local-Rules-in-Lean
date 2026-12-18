@@ -6,6 +6,8 @@
 
 ## 本级官方目录与清理记录
 
+- [巩义市科学技术局关于公布部分行政规范性文件清理结果的通知](https://public.gongyishi.gov.cn/D0302X/8900460.jhtml)
+  - 只含县级市科技局所清理的部门文件。后续变动另核。
 - [巩义市人民政府继续有效的行政规范性文件目录](https://public.gongyishi.gov.cn/attachment/%E9%99%84%E4%BB%B6.pdf?vqayI8PEmbw4sZANOKBLAQ9CCroor4sOk9UQPD9NnctHlVOmhriqe_FoH9F6m8sAOzFsObt12BKBqQwauyy7zlBskEM5bnal=)
   - 巩义市政府2024年行政规范性文件清理决定的官网附表，配套官方说明确认清理截至2024年4月30日市政府及办公室公布的文件。官方PDF可读，继续有效目录列118件，已抽查多页。
 - [2023年第二季度郑州市行政规范性文件备案目录（巩义市）](https://zzsfj.zhengzhou.gov.cn/gfxwjgl/7821991.jhtml)

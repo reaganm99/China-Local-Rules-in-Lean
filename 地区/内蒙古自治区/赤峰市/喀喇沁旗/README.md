@@ -9,6 +9,7 @@
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
 - [喀喇沁旗人民政府关于印发《喀喇沁旗人民调解经费使用管理办法》的通知](本级/规范性文件原文/nc6dded6fb4e355a.txt) · [官网](https://www.klq.gov.cn/zwgk/zfxxgk/klqq_zc/klqq_xzgfxwj/klqq_xxyxgfxwjk/klqq_zfjqbm/klqq_rmzf/202512/t20251215_2697756.html)
+- [喀喇沁旗最低生活保障综合认定办法](本级/规范性文件原文/nb691d14c0f3f76a.txt) · [官网](https://www.klq.gov.cn/zwgk/zfxxgk/klqq_zc/klqq_xzgfxwj/klqq_xxyxgfxwjk/klqq_zfjqbm/klqq_rmzfbgs/202512/t20251215_2697726.html)
 
 ## 本级官方目录与清理记录
 

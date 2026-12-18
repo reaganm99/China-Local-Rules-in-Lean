@@ -8,6 +8,7 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [关于印发《“苏尼特羊肉”地理标志产品保护管理办法》《苏尼特左旗地理标志专用标志使用管理办法》《苏尼特左旗地理标志申报奖励办法》的通知](本级/规范性文件原文/n73d8e76578f7fbe.txt) · [官网](https://www.sntzq.gov.cn/sntzq/zfxxgk/zfxxgkzl/fdzdgknr/xzgfxwj65/sjgk/2025101414582627670/index.html)
 - [苏尼特左旗人民政府关于印发《以联营（入股）方式办理集体建设用地审批规定（暂行）》的通知](本级/规范性文件原文/n45a98aaf1f75302.txt) · [官网](https://www.sntzq.gov.cn/sntzq/zfxxgk/zfxxgkzl/fdzdgknr/xzgfxwj65/sjgk/2026081109213775069/index.html)
 - [苏尼特左旗人民政府关于印发《苏尼特左旗城镇供水和节约用水管理办法》的通知](本级/规范性文件原文/nfb12757457e9b1f.txt) · [官网](https://www.sntzq.gov.cn/sntzq/zfxxgk/zfxxgkzl/fdzdgknr/xzgfxwj65/sjgk/2025061715493876391/index.html)
 - [苏尼特左旗人民政府办公室关于印发《苏尼特左旗嘎查集体经济管理办法（试行）》的通知](本级/规范性文件原文/nee2e5928a080b6d.txt) · [官网](https://www.sntzq.gov.cn/sntzq/zfxxgk/zfxxgkzl/fdzdgknr/xzgfxwj65/sjgk/2025072409543649396/index.html) · 原定期限届满

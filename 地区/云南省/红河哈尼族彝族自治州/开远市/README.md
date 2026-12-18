@@ -8,6 +8,7 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [开远市人民政府关于依法清理整治城市规划区住宅小区违法建筑的通告](本级/规范性文件原文/n1a453a227627f1c.txt) · [官网](https://www.hhky.gov.cn/info/5401/384992.htm) · [已有修改](https://www.hhky.gov.cn/info/5431/389082.htm)
 - [开远市人民政府关于修改废止开远市养犬管理办法等行政规范性文件的决定](本级/规范性文件原文/n15a7b91cb666b34.txt) · [官网](https://www.hh.gov.cn/hhzrmzfgb/2023ngb/honghezhourenminzhengfugongbao2023niandisanqi.pdf#page=53)
 - [开远市人民政府关于划定森林防火区及确定森林防火期的通告](本级/规范性文件原文/ndd94211768838c3.txt) · [官网](https://hhky.gov.cn/info/5401/385182.htm) · 原定期限届满
 - [开远市人民政府关于印发开远市养犬管理办法的通知](本级/规范性文件原文/n590ad059f7cc98e.txt) · [官网](https://www.hhky.gov.cn/info/5401/385062.htm) · [已有修改](https://www.hh.gov.cn/hhzrmzfgb/2023ngb/honghezhourenminzhengfugongbao2023niandisanqi.pdf#page=53)

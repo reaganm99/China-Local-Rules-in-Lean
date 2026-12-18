@@ -9,6 +9,7 @@
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
 - [区人民政府关于公布行政规范性文件清理结果的通知](本级/规范性文件原文/n7fb7fde023f2725.txt) · [官网](https://www.caidian.gov.cn/zwgk/zc/gfxwj/202508/t20250825_2638000.shtml)
+- [区人民政府关于印发蔡甸区区级国有资本经营预算管理暂行办法的通知](本级/规范性文件原文/n6487f2eb2f55a31.txt) · [官网](https://www.wuhan.gov.cn/gwfbpt/xzq/cdq_79902/qzf/202406/t20240626_2421054.shtml) · 原定期限届满
 - [区人民政府关于印发蔡甸区建筑垃圾管理办法的通知](本级/规范性文件原文/n6a633500f3aab42.txt) · [官网](https://www.caidian.gov.cn/zwgk/zc/gfxwj/202406/t20240618_2417171.shtml)
 - [区人民政府关于印发蔡甸区政府投资项目预算评审实施细则的通知](本级/规范性文件原文/ne1b44f0d70bc33d.txt) · [官网](https://www.caidian.gov.cn/zwgk/zc/gfxwj/202407/t20240705_2425135.shtml) · 原定期限届满
 - [区人民政府关于规范和提升还迁安置小区物业管理工作的实施意见](本级/规范性文件原文/nea6f5290415edb9.txt) · [官网](https://www.caidian.gov.cn/zwgk/zc/gfxwj/202410/t20241008_2464219.shtml)

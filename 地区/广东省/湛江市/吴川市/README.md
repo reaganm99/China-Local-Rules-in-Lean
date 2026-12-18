@@ -8,6 +8,7 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [吴川市人民政府关于公布规范性文件清理结果的通知](本级/规范性文件原文/ne40344f4fbab51e.txt) · [官网](https://www.gdwc.gov.cn/zfxxgk/wcsrmzfwz/content/mpost_1022734.html)
 - [吴川市人民政府关于印发吴川产业转移工业园管理办法的通知](本级/规范性文件原文/nc41e5dc19e5fb9f.txt) · [官网](https://www.gdwc.gov.cn/bmzz/wcsrmzfw/zwgk/zfgb/zfwj/content/post_1437149.html) · 原定期限届满
 - [吴川市人民政府关于印发吴川市公共资源有偿使用管理办法的通知](本级/规范性文件原文/n66b4a5a593abf6c.txt) · [官网](https://www.gdwc.gov.cn/gkmlpt/content/1/1977/post_1977501.html)
 - [吴川市人民政府关于印发吴川市外商投资企业投诉处理服务办法的通知](本级/规范性文件原文/n0b310222162b802.txt) · [官网](https://www.gdwc.gov.cn/bmzz/wcsrmzfw/zwgk/zfgb/zfwj/content/post_1540218.html) · 原定期限届满

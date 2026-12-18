@@ -9,6 +9,7 @@
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
 - [定南县人民政府办公室关于印发定南县城区既有住宅加装电梯实施办法的通知](本级/规范性文件原文/n2dc125ec45baf1a.txt) · [官网](https://www.dingnan.gov.cn/dnxxxgk/xbjgfxwj/202605/e07ac086b6994b928a5922567a508aab.shtml)
+- [定南县人民政府办公室关于印发定南县林业经营收益权登记管理办法（试行）的通知](本级/规范性文件原文/n7e02fe5fb21d976.txt) · [官网](https://www.dingnan.gov.cn/dnxxxgk/dn73/202502/c834da41cd5343c1a48a94d6ec96bf02.shtml)
 
 ## 本级官方目录与清理记录
 

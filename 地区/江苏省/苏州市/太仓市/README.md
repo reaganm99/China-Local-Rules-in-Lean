@@ -23,6 +23,7 @@
 - [市政府关于印发《太仓市城市绿线管理实施细则（修订）》的通知](本级/规范性文件原文/n0e07d3d2734ea17.txt) · [官网](https://www.taicang.gov.cn/taicang/zfwj/202605/ab97801d614d40488860306c74d7b866.shtml)
 - [市政府关于印发《太仓市市长质量奖评定管理办法》的通知](本级/规范性文件原文/n1d5192b2dbcf035.txt) · [官网](https://www.taicang.gov.cn/taicang/zfwj/202206/3ed4da4007814342867484eb54bd3b00.shtml)
 - [市政府关于印发《太仓市景观照明管理办法》的通知](本级/规范性文件原文/nb2867d00fb9657e.txt) · [官网](https://www.taicang.gov.cn/taicang/zfwj/202302/2ab84fc667a54127a9b9fc74d71485eb.shtml)
+- [市政府关于印发《太仓市机动车停放服务收费管理实施细则》的通知](本级/规范性文件原文/n76c1f38995cfe3b.txt) · [官网](https://www.taicang.gov.cn/taicang/zfwj/202105/71cf2584280447dabd3dfb6ce850badd.shtml)
 - [市政府关于印发《太仓市河道管理实施办法（修订）》的通知](本级/规范性文件原文/ne37f98c6036c947.txt) · [官网](https://www.taicang.gov.cn/taicang/zfwj/202201/514c786520314a9eb73d1bc67d97b558.shtml)
 - [市政府关于印发《太仓市长江防洪工程管理实施细则》的通知](本级/规范性文件原文/n81e7a6fc00c47c8.txt) · [官网](https://www.taicang.gov.cn/taicang/zfwj/202412/163a699718404f0b9edd6fee129705ef.shtml)
 - [市政府关于印发《浏河渔港港章》的通知](本级/规范性文件原文/nf6223494a892fb2.txt) · [官网](https://www.taicang.gov.cn/taicang/zfwj/202510/ad9cc7ee468a470dbd3bd0e1a1a916af.shtml)

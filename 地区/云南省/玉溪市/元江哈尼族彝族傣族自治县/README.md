@@ -9,6 +9,8 @@
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
 - [元江哈尼族彝族傣族自治县人民政府实施《云南省元江哈尼族彝族傣族自治县自治条例》办法](本级/规范性文件原文/nb8bcb71a1087f96.txt) · [官网](https://www.yjx.gov.cn/u/cms/yjxzfxxgk/202204/1109120956qi.pdf)
+- [元江哈尼族彝族傣族自治县城市公共交通管理办法（试行）](本级/规范性文件原文/n71e8a702fd1f024.txt) · [官网](https://www.yjx.gov.cn/yjxzfxxgk/xxgfxwjjml1/20121113/1313906.html)
+- [元江哈尼族彝族傣族自治县城市绿化办法（试行）](本级/规范性文件原文/n6c73b20bd5b7a74.txt) · [官网](https://www.yjx.gov.cn/yjxzfxxgk/xxgfxwjjml1/20121113/1313857.html)
 
 ## 本级官方目录与清理记录
 

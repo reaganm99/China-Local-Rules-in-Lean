@@ -11,6 +11,7 @@
 - [墨玉县人民政府办公室关于印发《墨玉县调整城镇生活垃圾处理价格标准的实施方案》的通知](本级/规范性文件原文/n47c6abde7a5e71c.txt) · [官网](https://www.myx.gov.cn/myxrmzf/c123720/202309/c854d51c11e04e3aa5bd200bfb715f88.shtml)
 - [墨玉县人民政府办公室关于印发《墨玉县调整客运出租汽车服务收费标准的实施方案》的通知](本级/规范性文件原文/n1d3ae14334d3ef3.txt) · [官网](https://www.myx.gov.cn/myxrmzf/c123720/202309/91c4110720064ac980c440188cc0434a.shtml)
 - [墨玉县人民政府办公室关于印发《墨玉县调整普通住宅物业服务收费标准的实施方案》的通知](本级/规范性文件原文/na0e8b73a4b499ab.txt) · [官网](https://www.myx.gov.cn/myxrmzf/c123720/202309/89ba5a6f4b8a4373a8c8cdce4d0c7ecc.shtml)
+- [墨玉县人民政府办公室关于印发《墨玉县静安公墓殡葬服务收费管理实施方案》的通知](本级/规范性文件原文/n4360c2f0729e88a.txt) · [官网](https://www.myx.gov.cn/myxrmzf/c123720/202306/3cf62cd3b739467eb486bc8a976b43a2.shtml) · [已废止](https://www.myx.gov.cn/myxrmzf/c123720/202612/a402c96bbaae4f8382297ef076a50189.shtml)
 
 ## 本级官方目录与清理记录
 

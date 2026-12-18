@@ -10,6 +10,8 @@
 
 - [上海市奉贤区人民政府关于印发《关于进一步加强本区重大工程项目建设和管理的实施意见》的通知](本级/规范性文件原文/n31b0fe7bfc7b15b.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=2501061355426uEqeoYXz1JbgOUqZE1&type=xzgfxwj)
 - [上海市奉贤区人民政府关于印发《奉贤区关于加强农村房屋建设管理的实施意见》的通知](本级/规范性文件原文/n3dbe368e8539566.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=250929201628K71aF3rpVhz2OKaVo3L&type=xzgfxwj)
+- [上海市奉贤区区级财政农业保险保费补贴管理办法](本级/规范性文件原文/n6cbd7c9a5b7bdf7.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=250411083036IxOBHj2QOpthNUtnUM9&type=xzgfxwj)
+- [上海市奉贤区应急管理局上海市奉贤区财政局关于印发上海市奉贤区应急管理局安全生产举报奖励办法的通知](本级/规范性文件原文/n0449a0731efcff2.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=250807091433WroZ01HwqqrhxVAi4u1&type=xzgfxwj)
 - [关于印发《关于推进本区老年助餐服务高质量发展的实施意见》的通知](本级/规范性文件原文/n2f3aa0fe061f120.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=25021009275805KXVpQoeBk2hW0dPmo&type=xzgfxwj)
 - [关于印发《奉贤区政府性投资项目财务监理管理办法》的通知](本级/规范性文件原文/nf4000ad5b3fe053.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=251223090811UuCKCvQTZ3JzEdktQ8u&type=xzgfxwj)
 - [关于印发《奉贤黄桃地理标志保护管理办法》的通知](本级/规范性文件原文/n51413353d430607.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=260716135417otPmllDRoG0PXYu2kep&type=xzgfxwj)

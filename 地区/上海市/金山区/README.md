@@ -13,10 +13,13 @@
 - [关于印发新修订《金山区群众体育赛事活动管理办法》的通知](本级/规范性文件原文/ncb8467d37101fe8.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=260511102016FCrO5BZgLxOpGZZiD2K&type=xzgfxwj)
 - [关于延长《关于本区农业户籍上海市城乡居民基本医疗保险参保人员继续保留相关过渡政策的通知》有效期的通知](本级/规范性文件原文/nf62b98d5ee85095.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=251223101059EwbhzP1QjvMqGweWDK0&type=xzgfxwj)
 - [关于延长《金山区社区市民综合帮扶办法的通知》有效期的通知](本级/规范性文件原文/n76f51f483df277f.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=250206151836aths4kQAq4YQ6C39s1O&type=xzgfxwj)
+- [关于推进金山区征地养老人员区级统筹管理工作的通知（2025年修订）](本级/规范性文件原文/nef6c67c68b8b3eb.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=251230150351GIV1VwsDZ7Iq4AnEqQB&type=xzgfxwj)
 - [关于本区农业户籍上海市城乡居民基本医疗保险参保人员继续保留相关过渡政策的通知](本级/规范性文件原文/n177696682fa918f.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=250122141437I3HUTCJzodVuzXaN9pp&type=xzgfxwj) · [延长有效期](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=251223101059EwbhzP1QjvMqGweWDK0&type=xzgfxwj)
 - [金山区人民政府延长《关于金山区改善农民生活居住条件和乡村风貌推进农民相对集中居住的实施意见》有效期的通知](本级/规范性文件原文/ncc87833e0fb855b.txt) · [官网](https://service.shanghai.gov.cn/XingZhengWenDangKuJyh/XZGFDetails.aspx?docid=250102132213QwfxslwBWpgo0qjaNBP)
+- [金山区优抚对象医疗保障实施办法](本级/规范性文件原文/na68c513d71dbc22.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=260113133609SWbSmub3Gc9rd2CyI6u&type=xzgfxwj)
 - [金山区审计局关于延长《金山区区级政府投资项目审计监督办法》有效期的通知](本级/规范性文件原文/n94086e3ad3093c0.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=260114093545PzUvOBUIibNn1sM3cid&type=xzgfxwj)
 - [金山区建筑垃圾处理管理办法](本级/规范性文件原文/n372617f510322c6.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=2502111336480CmKlXfOnOns2tJkFkE&type=xzgfxwj)
+- [金山区通信基础设施建设管理办法](本级/规范性文件原文/n28df292ce56c1d9.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=231222180151p33LLycZHc4Q4d6KgOg&type=xzgfxwj) · 原定期限届满
 - [金山区非物质文化遗产代表性项目和传承人认定保护管理办法](本级/规范性文件原文/n0ca9f171e990d0b.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=250117133648nztuY4Aj5IkmpQyz7Al&type=xzgfxwj)
 
 ## 本级官方目录与清理记录

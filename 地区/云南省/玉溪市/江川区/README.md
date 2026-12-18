@@ -8,6 +8,7 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [江川县公共租赁住房管理实施办法（试行）](本级/规范性文件原文/n4a69b998e9716a8.txt) · [官网](https://www.ynjc.gov.cn/jc/xzgfxwj/20211213/1312918.html)
 - [江川县养犬管理办法（试行）](本级/规范性文件原文/na8b11090bb2092b.txt) · [官网](https://www.ynjc.gov.cn/u/cms/jcqzfxxgk/202112/16151813jch4.pdf)
 - [江川县殡葬管理办法（试行）](本级/规范性文件原文/nefe3ac85257c76f.txt) · [官网](https://www.ynjc.gov.cn/u/cms/jcqzfxxgk/202112/16151954sd1a.pdf)
 - [玉江政规〔2025〕2号玉溪市江川区人民政府关于印发《星云湖垂钓管理规定（试行）》《星云湖入湖船只管理办法（试行）》《星云湖生态保护核心区搭棚摆摊设点经营管理办法（试行）》的通知](本级/规范性文件原文/n63cd0fb5982c2ce.txt) · [官网](https://www.ynjc.gov.cn/jcqzfxxgk/ahxzcwjhzcjd/20260128/1646523.html)

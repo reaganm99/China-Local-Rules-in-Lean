@@ -8,6 +8,8 @@
 
 - [济南市2024年第三季度行政规范性文件备案目录（章丘区）](https://jnssfj.jinan.gov.cn/col48948/art/2024/art_48948_4782065.html)
   - 仅含当季报备文件。第8项列章丘区政府继续执行铁路联络线安全保护区划定公告的通知，重新登记号ZQDR-2024-0010001。
+- [济南市章丘区人民政府关于公布全区规范性文件评估清理结果的通知](https://www.jinan.gov.cn/api-gateway/jpaas-jpolicy-web-server/front/info/detail?iid=525628832df648d9813050c6fdf0bfb1)
+  - 章政发〔2025〕3号，区政府及部门规范性文件合计10件。后续变动另核。
 
 本级正文待补。
 

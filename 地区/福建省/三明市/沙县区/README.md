@@ -10,6 +10,7 @@
 
 - [沙县人民政府关于印发调动农民种粮积极性促进粮食生产八条措施的通知](本级/规范性文件原文/n538a34d0463e4ac.txt) · [官网](https://www.fjsx.gov.cn/zfxxgkzl/zc/xzgfxwjql/202007/t20200730_1555191.htm) · 原定期限届满
 - [沙县人民政府关于开征城市生活垃圾处理费的通告](本级/规范性文件原文/n0231288460db68a.txt) · [官网](https://www.fjsx.gov.cn/zfxxgkzl/zc/xzgfxwj/200712/t20071226_461900.htm) · 历史文件
+- [沙县人民政府办公室关于印发沙县临时救助暂行办法的通知](本级/规范性文件原文/n8b7f117bd900e24.txt) · [官网](https://www.fjsx.gov.cn/zfxxgkzl/zc/xzgfxwjql/201808/t20180808_1186826.htm)
 - [沙县人民政府办公室关于印发沙县城区餐厨垃圾无害化收运处置管理办法的通知](本级/规范性文件原文/n9f82ac6c53dadf0.txt) · [官网](https://www.fjsx.gov.cn/zfxxgkzl/zc/xzgfxwj/201301/t20130109_464606.htm) · [已废止](https://www.fjsx.gov.cn/zfxxgkzl/zc/xzgfxwj/202308/t20230824_1935559.htm)
 
 ## 本级官方目录与清理记录

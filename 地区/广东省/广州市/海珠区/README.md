@@ -8,6 +8,7 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [关于印发海珠区加强科技企业孵化器发展实施意见的通知](本级/规范性文件原文/n85972edeebd0d6f.txt) · [官网](https://www.haizhu.gov.cn/hzdt/hzyw/hzzc/content/post_10167261.html) · 原页标注失效
 - [广州琶洲人工智能与数字经济试验区管理委员会广州市海珠区科技工业商务和信息化局关于印发广州市海珠区建设“琶洲算谷”若干促进措施的通知](本级/规范性文件原文/nf9f3ac4a638fe79.txt) · [官网](https://www.haizhu.gov.cn/gkmlpt/content/8/8380/post_8380512.html) · [已废止](https://www.haizhu.gov.cn/gkmlpt/content/9/9910/post_9910595.html)
 - [广州琶洲人工智能与数字经济试验区管理委员会广州市海珠区科技工业商务和信息化局关于印发广州市海珠区推进游戏产业在琶洲人工智能与数字经济试验区健康发展的促进措施的通知](本级/规范性文件原文/n79e3a505766fd2d.txt) · [官网](https://www.haizhu.gov.cn/gkmlpt/content/8/8380/post_8380352.html) · [已废止](https://www.haizhu.gov.cn/gkmlpt/content/9/9936/post_9936593.html?jump=true)
 - [海珠区人民政府关于废止部分政府规范性文件的通知](本级/规范性文件原文/nb7434dcca42909d.txt) · [官网](https://www.haizhu.gov.cn/gkmlpt/content/5/5491/post_5491299.html)

@@ -13,7 +13,9 @@
 - [北京市怀柔区人民政府关于印发怀柔区义务兵及农村户口烈属优待金发放管理办法的通知](本级/规范性文件原文/n90d3586c983435a.txt) · [官网](https://www.bjhr.gov.cn/zwgk/zcwj/wjql/fzwj/202405/t20240513_3678788.html) · [废止或失效](https://www.bjhr.gov.cn/zwgk/zcwj/wjql/fzwj/202405/t20240513_3678788.html)
 - [北京市怀柔区人民政府关于印发怀柔区污水处理费征收管理办法的通知](本级/规范性文件原文/n2e57f30cda4acc3.txt) · [官网](https://www.bjhr.gov.cn/zwgk/zcwj/wjql/fzwj/202405/t20240514_3680882.html) · 原页标注失效
 - [北京市怀柔区人民政府关于印发怀柔区自来水厂地下水源保护管理办法的通知](本级/规范性文件原文/n60a0bc6280ea289.txt) · [官网](https://www.bjhr.gov.cn/zwgk/zcwj/wjql/fzwj/202405/t20240513_3679095.html) · [废止或失效](https://www.bjhr.gov.cn/zwgk/zcwj/wjql/fzwj/202405/t20240513_3679095.html)
+- [北京市怀柔区人民政府关于印发怀柔区退役士兵接收安置暂行办法的通知](本级/规范性文件原文/n17d0045d921e389.txt) · [官网](https://www.bjhr.gov.cn/zwgk/zcwj/wjql/fzwj/202405/t20240514_3680790.html) · 原页标注失效
 - [北京市怀柔区人民政府关于废止和修改部分行政规范性文件的通知](本级/规范性文件原文/n25723b750a28ef9.txt) · [官网](https://www.bjhr.gov.cn/zwgk/zcwj/202609/t20260923_4877683.html)
+- [北京市怀柔区人民政府办公室关于印发怀柔区出租房屋管理办法的通知](本级/规范性文件原文/n16de6fe5e2efd4e.txt) · [官网](https://www.bjhr.gov.cn/zwgk/zcwj/wjql/fzwj/202406/t20240604_3704508.html) · 原页标注失效
 - [北京市怀柔区人民政府办公室关于印发怀柔区区级储备粮管理办法的通知](本级/规范性文件原文/n777d99ed1d4b837.txt) · [官网](https://www.bjhr.gov.cn/zwgk/zcwj/wjql/fzwj/202405/t20240514_3680786.html) · [废止或失效](https://www.bjhr.gov.cn/zwgk/zcwj/wjql/fzwj/202405/t20240514_3680786.html)
 - [北京市怀柔区人民政府办公室关于印发怀柔区城市公共服务设施设置管理暂行办法的通知](本级/规范性文件原文/nc9c2aeea29f354d.txt) · [官网](https://www.bjhr.gov.cn/zwgk/zcwj/wjql/fzwj/202405/t20240514_3680914.html) · 原页标注失效
 - [北京市怀柔区人民政府办公室关于印发怀柔区平原地区造林工程林木资源养护管理办法的通知](本级/规范性文件原文/n942e112f7c04e2b.txt) · [官网](https://www.bjhr.gov.cn/zwgk/zcwj/wjql/fzwj/202406/t20240604_3704322.html) · 原页标注失效

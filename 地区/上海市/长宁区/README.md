@@ -9,6 +9,8 @@
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
 - [上海市长宁区人民政府关于印发《长宁区房屋协议置换实施办法》的通知](本级/规范性文件原文/ndbc72652d5d3151.txt) · [官网](https://zwgk.shcn.gov.cn/xxgk/qzfgfxwj-gfxwj/2025/332/79835.html)
+- [关于印发《上海市长宁区关于依法处置市场监管领域牟利性职业索赔行为实施意见》的通知](本级/规范性文件原文/nff37c573aa75928.txt) · [官网](https://www.shanghai.gov.cn/nw12344/20250110/84f01de1c2aa492fbe6886cf35225ed1.html?siteId=1)
+- [关于印发《长宁区公共数据管理办法》的通知](本级/规范性文件原文/n8c35c8a8cc1b0a9.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=251125152518SD1xOqVFAu32YPoh7IS&type=xzgfxwj)
 - [关于印发《长宁区土地储备成本认定管理办法》的通知](本级/规范性文件原文/n0b4a2ba6bfa5daa.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=250804094618eUXSLckjYjlV7si3REP&type=xzgfxwj)
 - [关于印发《长宁区未实施建设项目土地管理办法》的通知](本级/规范性文件原文/nb6f5e408c4f4edf.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=250804155445yXovoiOb7CgtZqC1VU2&type=xzgfxwj)
 - [关于印发《长宁区民办公益性养老机构补贴办法》的通知](本级/规范性文件原文/ne0f8eb6b601b906.txt) · [官网](https://zwgk.shcn.gov.cn/xxgk/wbjjdzgfxwj-gfxwj/2025/303/79544.html)

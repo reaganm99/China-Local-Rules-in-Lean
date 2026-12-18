@@ -11,12 +11,17 @@
 - [关于印发增城市建筑立面管理办法的通知](本级/规范性文件原文/ne886e40bb5cb7b3.txt) · [官网](https://www.zc.gov.cn/gkmlpt/content/4/4084/post_4084045.html) · 历史文件
 - [关于印发增城市违法建设查处规定的通知](本级/规范性文件原文/n0d3e91364210fa6.txt) · [官网](https://www.zc.gov.cn/gkmlpt/content/4/4084/post_4084048.html) · 历史文件
 - [关于增城市限制高排放（高污染）汽车通行的通告](本级/规范性文件原文/n24b40be0c31870c.txt) · [官网](https://www.zc.gov.cn/gkmlpt/content/4/4084/post_4084059.html) · 原页标注失效
+- [关于实施天然气置换工作的通告](本级/规范性文件原文/nba420e186062f5a.txt) · [官网](http://www.zc.gov.cn/gkmlpt/content/4/4084/post_4084237.html) · 原定期限届满
 - [关于市区全面实行上门收运垃圾的通告](本级/规范性文件原文/n495a717195c4de9.txt) · [官网](https://www.zc.gov.cn/gkmlpt/content/4/4084/post_4084717.html) · 历史文件
 - [关于整治不法广告和乱张贴乱涂写行为的通告](本级/规范性文件原文/nb6f914d9a8567af.txt) · [官网](https://www.zc.gov.cn/gkmlpt/content/4/4084/post_4084236.html) · 历史文件
+- [关于整治增城市中心城区主干道临街建筑物防盗网的通告](本级/规范性文件原文/nb167b95003589bb.txt) · [官网](http://www.zc.gov.cn/gkmlpt/content/4/4085/post_4085162.html) · 历史文件
 - [关于禁止使用实心粘土砖的通告](本级/规范性文件原文/n5bb3a2f377985a7.txt) · [官网](https://www.zc.gov.cn/gkmlpt/content/4/4083/post_4083952.html) · 历史文件
+- [关于规范整治生猪养殖场（户）的通告](本级/规范性文件原文/ncf617b2d646dd5b.txt) · [官网](http://www.zc.gov.cn/gkmlpt/content/4/4085/post_4085380.html) · 历史文件
 - [印发《增城市公共体育设施建设和管理办法》的通知](本级/规范性文件原文/n602b2afa1e934b9.txt) · [官网](https://www.zc.gov.cn/gkmlpt/content/5/5492/post_5492160.html) · 原页标注失效
 - [印发《增城市建（构）筑物防雷管理办法》的通知](本级/规范性文件原文/n85df71931492731.txt) · [官网](https://www.zc.gov.cn/gkmlpt/content/4/4085/post_4085031.html) · 历史文件
 - [印发《增城市机动车清洗业管理办法》的通知](本级/规范性文件原文/nab9d1338fffa0d8.txt) · [官网](https://www.zc.gov.cn/gkmlpt/content/4/4084/post_4084295.html) · 原页标注失效
+- [印发《增城市鼓励扶持汽车产业发展的实施办法》的通知](本级/规范性文件原文/n8c5821af28630c8.txt) · [官网](http://www.zc.gov.cn/gkmlpt/content/4/4084/post_4084490.html) · 原定期限届满
+- [印发增城市征收农村集体所有土地各项补偿费分配使用管理暂行办法的通知](本级/规范性文件原文/nf09d240b5360b29.txt) · [官网](http://www.zc.gov.cn/gkmlpt/content/4/4083/post_4083776.html) · 原页标注失效
 - [增城经济技术开发区投资促进局关于印发增城区推动经济高质量发展引导基金管理办法(2026年修订版)的通知](本级/规范性文件原文/n5fc0529aab4eaaf.txt) · [官网](https://www.zc.gov.cn/gkmlpt/content/10/10890/post_10890040.html)
 
 ## 本级官方目录与清理记录

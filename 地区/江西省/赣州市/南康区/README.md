@@ -8,9 +8,14 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [关于印发《关于进一步规范及加快区本级政府投资项目预、结算审查工作办法》的通知](本级/规范性文件原文/nbc240834480b008.txt) · [官网](https://www.nkjx.gov.cn/nkqxxgk/c116266/202412/2f67c48ebfe54863af043d2509175d22.shtml)
+- [关于印发《南康区关于进一步促进和扩大消费的若干政策措施》的通知](本级/规范性文件原文/n160ef89e5864508.txt) · [官网](https://www.nkjx.gov.cn/nkqxxgk/c116266/202310/2f3c20377b184f0281c43c355d94811a.shtml) · [宣布失效](https://www.nkjx.gov.cn/nkqxxgk/gfxwjqlfz/202409/0c4618a7a3d04f4782cceb09703b2b06.shtml)
 - [关于印发《南康区城区道路命名规则（试行）》的通知](本级/规范性文件原文/n24e0f7a826e91e1.txt) · [官网](https://www.nkjx.gov.cn/nkqxxgk/c116266/202301/7b8ac32c61134e27a2a6a684d2462406.shtml)
+- [关于印发《赣州市南康区房屋征收补偿房票安置实施方案》的通知](本级/规范性文件原文/n5e29f7935c51f1e.txt) · [官网](https://www.nkjx.gov.cn/nkqxxgk/c116266/202503/1648a839cb6543088476e34936b34500.shtml)
 - [关于印发《赣州市南康区授予荣誉市民称号规定》的通知](本级/规范性文件原文/n98b7046679fefbc.txt) · [官网](https://www.nkjx.gov.cn/nkqxxgk/c116266/202406/2a8889af42e7430c8a52be178efa661a.shtml)
 - [关于印发《赣州市南康区既有住宅加装电梯暂行办法》的通知](本级/规范性文件原文/ncd36a7165f93a3b.txt) · [官网](https://www.nkjx.gov.cn/nkqxxgk/c116266/202110/b53ec642812c4465ab5adc5a357b2340.shtml) · 原定期限届满
+- [关于印发《赣州市南康区林业经营收益权登记管理办法（试行）》的通知](本级/规范性文件原文/n02758505ad56a33.txt) · [官网](https://www.nkjx.gov.cn/nkqxxgk/c116266/202503/3c4bb45ac30647a8af90dfb616cc5513.shtml)
+- [关于印发《进一步促进房地产市场平稳健康发展二十六条措施（试行）》的通知](本级/规范性文件原文/nc47c68df27bf3c2.txt) · [官网](https://www.nkjx.gov.cn/nkqxxgk/c116266/202401/d14e722ce69745bf9e679ded520d8bcb.shtml)
 
 ## 本级官方目录与清理记录
 

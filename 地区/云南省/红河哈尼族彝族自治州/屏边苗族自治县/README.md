@@ -10,7 +10,10 @@
 
 - [屏边县人民政府关于印发《云南省屏边苗族自治县城市管理条例实施办法》的通知](本级/规范性文件原文/n9eb60b660a970b1.txt) · [官网](https://www.hhpb.gov.cn/info/5341/205141.htm) · 原定期限届满
 - [屏边县人民政府关于印发《屏边县乡镇生活垃圾处理收费办法》的通知](本级/规范性文件原文/n487d23073268a2f.txt) · [官网](https://www.hh.gov.cn/hhzrmzfgb/2023ngb/honghezhourenminzhengfugongbao2023niandiqiqi.pdf#page=33)
+- [屏边县人民政府关于印发《屏边县公共场所有关管理规定》的通知](本级/规范性文件原文/n9b3deca11a6ff54.txt) · [官网](https://www.hhpb.gov.cn/info/5441/229401.htm)
+- [屏边县人民政府关于印发《屏边县公共租赁住房管理暂行办法》的通知](本级/规范性文件原文/nb33cbee2e8d25c6.txt) · [官网](https://www.hhpb.gov.cn/info/5441/230531.htm) · 原定期限届满
 - [屏边县人民政府关于印发《屏边县农村公益性公墓建设管理办法（试行）》的通知](本级/规范性文件原文/ne010cb8ceaa71fb.txt) · [官网](https://www.hhpb.gov.cn/info/5291/203561.htm)
+- [屏边县人民政府关于印发《屏边县政府投资项目管理办法》的通知](本级/规范性文件原文/nacee103b843cc3f.txt) · [官网](https://www.hhpb.gov.cn/info/5441/230501.htm) · 原定期限届满
 - [屏边县人民政府关于印发《屏边县政府投资项目评审专家库管理办法》的通知](本级/规范性文件原文/nad4ffbe9a05e09d.txt) · [官网](https://www.hhpb.gov.cn/info/5291/203501.htm)
 - [屏边县人民政府关于印发《屏边县殡葬管理办法（试行）》的通知](本级/规范性文件原文/n896c75f05693019.txt) · [官网](https://www.hhpb.gov.cn/info/5291/203551.htm)
 - [屏边县人民政府办公室关于印发《屏边县农村饮水安全工程运行管理办法（试行）》的通知](本级/规范性文件原文/n1ebe42bfc18583f.txt) · [官网](https://www.hhpb.gov.cn/info/5441/231021.htm) · 原定期限届满

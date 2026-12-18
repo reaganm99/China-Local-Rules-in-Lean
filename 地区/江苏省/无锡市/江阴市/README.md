@@ -8,6 +8,7 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [无锡市江阴市关于进一步加强我市物业管理工作的意见](本级/规范性文件原文/n3ba5ddfdc73343b.txt) · [官网](https://www.jiangyin.gov.cn/doc/2020/07/14/867080.shtml)
 - [无锡市江阴市农田水利工程运行管护市级专项资金管理办法](本级/规范性文件原文/na31d87e5d151a53.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/4d1a8de4-778e-4ef5-a0a1-4aa1367c7e27) · [已废止](https://wjk.jsrd.gov.cn:8004/details/4d1a8de4-778e-4ef5-a0a1-4aa1367c7e27)
 - [无锡市江阴市城乡居民基本养老保险办法](本级/规范性文件原文/n4efb49d57e47219.txt) · [官网](https://www.jiangyin.gov.cn/doc/2020/12/17/911364.shtml)
 - [无锡市江阴市家庭经济困难学生认定实施细则](本级/规范性文件原文/ndbd5aaae3e8e696.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/4197c56a-c601-4bfc-988c-49120debbd74)
@@ -19,6 +20,8 @@
 - [江阴市人民政府关于印发《关于确定江阴市禁止燃放烟花爆竹区域的公告》的通知](本级/规范性文件原文/nedb8cd3d36b4f4d.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/dffdc9c1-69fe-4236-85ad-8cb5ca41fccb) · [已废止](https://www.jiangyin.gov.cn/doc/2024/02/23/1210212.shtml)
 - [江阴市人民政府关于印发《江阴市国有土地上住宅房屋征收补偿最低标准制度》的通知](本级/规范性文件原文/n0dbb1fd659150e4.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/eb5c4df8-adc3-4294-b34e-2e47bb7cc720)
 - [江阴市人民政府关于废止《关于进一步促进上市公司高质量发展的实施意见》的决定](本级/规范性文件原文/na86778dc20a9f62.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/f3916674-6af9-4db2-a84b-189cabe8d412)
+- [江阴市人民政府关于深入推进落后产能退出工作的实施意见](本级/规范性文件原文/n29dd261ac3b30e8.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/c93fecaa-200e-4894-964b-2db0fe806979)
+- [江阴市既有多层住宅加装电梯实施办法（试行）](本级/规范性文件原文/n9b24483135ba2ad.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/4ad89c9f-bb4e-440a-8d06-fafd5ef61f62)
 - [江阴市永久性绿地保护管理办法](本级/规范性文件原文/n80053f780d7c312.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/db2320a3-e27e-45ff-b061-41d885a932b0)
 - [江阴市重大行政决策程序规定](本级/规范性文件原文/n1e59531b1f15aab.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/05b0a89f-41e2-4635-b667-95bbb800a5d5)
 

@@ -8,12 +8,15 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [上海市浦东新区烟草制品零售点合理布局规定](本级/规范性文件原文/n1273d7a78580380.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=250207145609ndGMbtTwSilnbzRMJDX&type=xzgfxwj)
 - [关于印发《关于促进浦东新区社会组织高质量发展扶持实施细则》的通知](本级/规范性文件原文/n3a38861ff586a2d.txt) · [官网](https://www.pudong.gov.cn/zwgk/14559.gkml_ywl_shzzgl/2026/6/349391.html)
 - [关于印发《浦东新区商务高质量发展专项资金使用管理办法》的通知](本级/规范性文件原文/n6c0f337498fbbf3.txt) · [官网](https://service.shanghai.gov.cn/xingzhengwendangkujyh/XZGFDetails.aspx?docid=250715145538DXr5HQu9HGyfD7C0kMu)
+- [关于印发《浦东新区节能低碳专项资金管理办法》的通知](本级/规范性文件原文/nbcfa60e7ed3c680.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=250207142419uVYOsmeIaCJDpxJrvZN&type=xzgfxwj)
 - [关于延长《浦东新区促进无人驾驶装备创新应用若干规定实施细则》有效期的通知](本级/规范性文件原文/n2e4191ed3afa0ef.txt) · [官网](https://www.pudong.gov.cn/zwgk/014020/2026/43/351065.html)
 - [浦东新区企业研发机构认定管理办法](本级/规范性文件原文/n36f8567af5f77cd.txt) · [官网](https://www.pudong.gov.cn/zwgk/gfxwj-kjwzcwj/2025/232/344525.html)
 - [浦东新区加强滴水湖水域保护和滨水公共空间建设管理若干规定](本级/规范性文件原文/n49c7e317779e0ec.txt) · [官网](https://fgk.shrd.gov.cn/fgk/qrdShow?id=D42613D4C4A848B979A743E76A454C84&type=qrdgfxwj)
 - [浦东新区小微企业法律帮扶若干规定实施细则](本级/规范性文件原文/nd91a41b02174a6c.txt) · [官网](https://www.pudong.gov.cn/zwgk/014020/2026/43/351081/b88a69490d2d4489b647276abc6d58b9.pdf)
+- [浦东新区科普基础设施管理办法](本级/规范性文件原文/n8b0c24c2145ef5c.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=2501021111198Uy7Yq4eTLFRFBC0flq&type=xzgfxwj)
 
 ## 本级官方目录与清理记录
 

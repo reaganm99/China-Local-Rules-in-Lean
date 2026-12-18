@@ -6,6 +6,8 @@
 
 ## 本级官方目录与清理记录
 
+- [宁海县人民政府废止行政规范性文件清单](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3575/site/attach/0/67aa1a1cfefa4ae0990c4841f68a5154.pdf#page=1)
+  - 本次废止8件，含宁政办发〔2022〕18号，限本次目录。后续变动另核。
 - [宁海县农业农村局关于公布行政规范性文件清理结果的通知](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3575/site/attach/0/a2589b483f7a4409a56139ca20ade723.pdf#page=1)
   - 宁农〔2023〕223号，限农业农村局对2023年9月底前10份文件的清理。
 

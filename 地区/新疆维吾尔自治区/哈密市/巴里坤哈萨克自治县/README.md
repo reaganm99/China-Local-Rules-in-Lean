@@ -13,6 +13,7 @@
 - [关于印发巴里坤哈萨克自治县县级储备粮轮换管理办法的通知](本级/规范性文件原文/n7c6c5e3b21c471d.txt) · [官网](https://www.xjblk.gov.cn/xjblk/c119749/202412/45797a614aa94d52b789c4835f3a99f3.shtml)
 - [关于印发巴里坤哈萨克自治县县级成品粮油储备管理办法](本级/规范性文件原文/n3efb0eceb23a28e.txt) · [官网](https://www.xjblk.gov.cn/xjblk/c119749/202412/acc9bcb3768a43529b5f29d968f60c2b.shtml)
 - [关于印发巴里坤哈萨克自治县地方储备粮管理问责规定（试行）的通知](本级/规范性文件原文/n137681732d0401b.txt) · [官网](https://www.xjblk.gov.cn/xjblk/c119749/202412/954519e2403044649ca2db2fe4e07de9.shtml)
+- [哈密市巴里坤县农村供水实施细则](本级/规范性文件原文/nfbdc26217c938e9.txt) · [官网](https://www.xjblk.gov.cn/xjblk/c119749/202508/dab3b3816b584dbe9383a166c2e19187.shtml)
 - [巴里坤县农村生活污水处理设施运行维护管理办法](本级/规范性文件原文/na6accefd4f2b3ca.txt) · [官网](https://www.xjblk.gov.cn/xjblk/c119749/202610/4877407f320f4ec2b07626a152bdce0e.shtml)
 - [巴里坤哈萨克自治县安全生产领域聘请第三方服务机构管理办法](本级/规范性文件原文/n91c65f9ead2c2b9.txt) · [官网](https://www.xjblk.gov.cn/xjblk/c119749/202608/60817d5c52784a12b1afe2573f250f53.shtml) · [已废止](https://www.xjblk.gov.cn/xjblk/c119749/202608/60817d5c52784a12b1afe2573f250f53.shtml)
 

@@ -9,6 +9,7 @@
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
 - [宜兴市地方政府储备粮管理实施办法](本级/规范性文件原文/n032c39f8030b1d8.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/59fa6ca0-5f69-4ba2-91b6-6f4e50b7e07c)
+- [宜兴市就业困难人员认定管理办法](本级/规范性文件原文/ne7dacef673dcb63.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/ac09f2ab-727e-47f5-ae57-0521adb486e8)
 - [宜兴市规范性文件清理规定](本级/规范性文件原文/n53faf0c8ed73a88.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/199193ed-59ef-47ac-8727-c091cceb0481)
 - [宜兴市集体经营性建设用地入市管理暂行办法](本级/规范性文件原文/nc0f42cbd691a1c7.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/54bb119e-6d07-46f7-ad04-76e5fe6f80b5)
 - [宜兴市餐厨废弃物管理办法](本级/规范性文件原文/n4fac7a851000605.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/a8ddcf56-ce1f-44dd-88ec-e0c29254d2c9)

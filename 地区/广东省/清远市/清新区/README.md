@@ -9,6 +9,8 @@
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
 - [关于印发《清远市清新区公办高中及城区公办中学住宿费收费标准方案》的通知](本级/规范性文件原文/n42a1920060cae1f.txt) · [官网](https://www.qingxin.gov.cn/zwgk/zfwj/gfxwj/content/post_1414397.html) · 原定期限届满
+- [关于印发《清远市清新区农村集体经济组织成员资格认定指导意见》的通知](本级/规范性文件原文/nb15cde2fdcaabde.txt) · [官网](https://www.qingxin.gov.cn/zwgk/zfwj/gfxwj/content/post_1202999.html) · 原定期限届满
+- [关于印发《清远市清新区县级烈士纪念设施保护管理办法》的通知](本级/规范性文件原文/n28d2fe4b7c8b0ed.txt) · [官网](https://www.qingxin.gov.cn/gkmlpt/content/1/1963/post_1963567.html)
 
 ## 本级官方目录与清理记录
 

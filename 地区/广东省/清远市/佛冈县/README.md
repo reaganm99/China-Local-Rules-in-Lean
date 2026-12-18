@@ -11,6 +11,7 @@
 - [佛冈县人民政府关于印发《佛冈县爱国卫生管理规定》的通知](本级/规范性文件原文/n2f5efe09cd4d9af.txt) · [官网](https://www.fogang.gov.cn/gkmlpt/content/1/1745/post_1745980.html)
 - [佛冈县人民政府办公室关于印发《佛冈县人民政府法律顾问管理办法》的通知](本级/规范性文件原文/na90336cd7a0b3e9.txt) · [官网](https://www.fogang.gov.cn/fgxzwgk/zfxxgkml/content/post_1418388.html) · [已废止](https://www.fogang.gov.cn/zwgk/xzfwj/content/post_2182232.html)
 - [佛冈县人民政府办公室关于印发《佛冈县人民调解案件“以案定补”实施办法》的通知](本级/规范性文件原文/n95806f3f90a4b92.txt) · [官网](https://www.fogang.gov.cn/zwgk/gfxwj/content/post_2174862.html)
+- [佛冈县人民政府办公室关于印发《佛冈县农村科技特派员管理办法》的通知](本级/规范性文件原文/n1db7e68baabcb2c.txt) · [官网](http://www.fogang.gov.cn/gkmlpt/content/1/1808/post_1808662.html) · 原定期限届满
 - [佛冈县人民政府办公室关于印发《佛冈县农村集体资产管理办法》的通知](本级/规范性文件原文/nd496640cdbd7943.txt) · [官网](https://www.fogang.gov.cn/gkmlpt/content/1/1564/post_1564822.html?jump=true) · [已废止](https://www.fogang.gov.cn/zwgk/gfxwj/content/post_2197362.html)
 - [佛冈县人民政府办公室关于印发《佛冈县农村集体资源管理办法》的通知](本级/规范性文件原文/n4fdbe7ebc163ae6.txt) · [官网](https://www.fogang.gov.cn/gkmlpt/content/1/1564/post_1564831.html?jump=true) · [已废止](https://www.fogang.gov.cn/zwgk/gfxwj/content/post_2197362.html)
 - [佛冈县人民政府办公室关于印发《佛冈县城镇规划区建设用地容积率管理暂行办法》的通知](本级/规范性文件原文/n0840adb67af87b7.txt) · [官网](https://www.fogang.gov.cn/fgxzwgk/zfxxgkml/content/post_1470627.html) · 原定期限届满

@@ -9,6 +9,8 @@
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
 - [关于印发《关于对本区重残无业人员继续实施生活补贴的通知》的通知](本级/规范性文件原文/n545982f95ac8a2f.txt) · [官网](https://service.shanghai.gov.cn/XingZhengWenDangKuJyh/XZGFDetails.aspx?docid=250902103336rmifWIamo42xcsi3Spz)
+- [关于印发《关于进一步使用地方教育附加专项资金开展闵行区职工职业培训工作的实施意见》的通知](本级/规范性文件原文/n97c2797ef556260.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=260817091911Qpu0eRsRZcg8SagSpL0&type=xzgfxwj)
+- [关于印发《关于进一步规范我区建设工程招投标相关工作的实施意见》的通知](本级/规范性文件原文/n5af22d277e244fd.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=250625135501Mb5eGcngUySwXfYG65K&type=xzgfxwj)
 - [关于印发《闵行区关于加快推进游戏产业发展的专项政策》的通知](本级/规范性文件原文/nd32cd0f42ceb1a2.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=260601094102YwnmazJPlEqAClSJI8B&type=xzgfxwj)
 - [关于印发《闵行区关于金融产业高质量发展的实施意见》的通知](本级/规范性文件原文/ncbc2e41163286d6.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=2603310955215clFuxW2Y88Xzm0HcoP&type=xzgfxwj)
 - [关于印发《闵行区农业保险保费补贴管理办法》的通知](本级/规范性文件原文/nbdb3e0a8fc98dc4.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=260107143045UOfhfvL5m2VeIPgUsfy&type=xzgfxwj)
@@ -16,9 +18,16 @@
 - [关于印发《闵行区征地养老人员参加城乡居民基本医疗保险办法》的通知](本级/规范性文件原文/n99d73cffe33db18.txt) · [官网](https://www.shanghai.gov.cn/jcsfbylfw/20250814/e331be304fdc488bb4493eadf9fa0c76.html)
 - [关于印发《闵行区征地养老人员门诊大病、住院医疗费实施减负办法》的通知](本级/规范性文件原文/n1d16d3263a770a0.txt) · [官网](https://www.shanghai.gov.cn/jcsfbylfw/20250814/7edc5c688554456ab0a6b317176b5d3f.html)
 - [关于印发《闵行区普惠性民办幼儿园认定和管理办法》的通知](本级/规范性文件原文/nbf0eb05bea92c3c.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=250530141030DUpFCQmr8WjiVQ7sLFu&type=xzgfxwj)
+- [关于印发《闵行区民政局闵行区财政局关于促进社会组织发展的相关工作规定》的通知](本级/规范性文件原文/n9f2ac37b774248b.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=250509094801NCUKyOvpzBWwRNyNL0g&type=xzgfxwj)
 - [关于印发修订后的《关于进一步加强本区就业援助工作的实施意见》的通知](本级/规范性文件原文/n43792a1946da3de.txt) · [官网](https://www.shanghai.gov.cn/tsqygs-wgjyqj10/20250911/e0153e317e7a4f419a12516144c153c2.html)
 - [关于印发修订后的《关于进一步加强本区青年就业见习和大学生社会实践工作的实施意见》的通知](本级/规范性文件原文/n90d18dce1e06361.txt) · [官网](https://www.shanghai.gov.cn/rkqnjy3/20250814/c5a6129ccf8d43e682d87e7816c6703a.html)
+- [闵行区关于促进养老科技产业创新发展的若干意见](本级/规范性文件原文/n664df4ce45c8f3b.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=250327143704XBWjJ62Q2gM8cWhRFiN&type=xzgfxwj)
+- [闵行区关于加快推进先进能源装备及绿色低碳产业发展的若干意见](本级/规范性文件原文/n53547258aeb9690.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=260214100308kq8WKYdsn3nBS9Kv98c&type=xzgfxwj)
+- [闵行区关于打造脑机接口未来产业生态的若干意见](本级/规范性文件原文/ne49b6fa65014d6d.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=251125152546PaOG7f9GkOWpcBngNwR&type=xzgfxwj)
+- [闵行区关于持续推进农民相对集中居住的实施意见](本级/规范性文件原文/nf9b9b90b25b2bdc.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=260112162401kei2hPoNukAcCwwu4JL&type=xzgfxwj)
 - [闵行区农村人居环境长效管护资金奖励实施细则](本级/规范性文件原文/n41746322372044b.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=260206091127vSVjwQnV4aTZcoQBing&type=xzgfxwj)
+- [闵行区推动软件和信息服务业发展的实施意见](本级/规范性文件原文/nd3c82db87016eef.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=260214094935JksPfyG13fQFw2F7btW&type=xzgfxwj)
+- [闵行区推进具身智能产业创新发展的若干政策措施](本级/规范性文件原文/ndd5aaa085b69e32.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=2602141302400uGU6qYVOUl0uaznTU8&type=xzgfxwj)
 - [闵行区支持企业科技创新的政策意见](本级/规范性文件原文/n4f87cfe81d2d638.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=250813141418tk9dRv2sEgqJG1xHbuE&type=xzgfxwj)
 - [闵行区支持打造虹桥国际中央法务区的政策意见](本级/规范性文件原文/ne4c1f54a7475872.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=251118142118ZSWdjHrOx1LnyAQT78t&type=xzgfxwj)
 
