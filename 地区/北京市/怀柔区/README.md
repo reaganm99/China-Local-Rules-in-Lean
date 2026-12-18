@@ -11,6 +11,8 @@
 - [北京市怀柔区人民政府关于划定本行政区域禁止露天烧烤范围的通告](本级/规范性文件原文/n7a6b8c75782bd9b.txt) · [官网](https://www.bjhr.gov.cn/zwgk/zcwj/wjql/fzwj/202405/t20240527_3695366.html) · [废止或失效](https://www.bjhr.gov.cn/zwgk/zcwj/wjql/fzwj/202405/t20240527_3695366.html)
 - [北京市怀柔区人民政府关于印发怀柔区临时救助实施办法的通知](本级/规范性文件原文/n5e163de12090e89.txt) · [官网](https://www.bjhr.gov.cn/zwgk/zcwj/wjql/fzwj/202405/t20240514_3680983.html) · 原页标注失效
 - [北京市怀柔区人民政府关于印发怀柔区义务兵及农村户口烈属优待金发放管理办法的通知](本级/规范性文件原文/n90d3586c983435a.txt) · [官网](https://www.bjhr.gov.cn/zwgk/zcwj/wjql/fzwj/202405/t20240513_3678788.html) · [废止或失效](https://www.bjhr.gov.cn/zwgk/zcwj/wjql/fzwj/202405/t20240513_3678788.html)
+- [北京市怀柔区人民政府关于印发怀柔区促进区域经济发展财政政策的通知](本级/规范性文件原文/nc48135332306acd.txt) · [官网](https://www.bjhr.gov.cn/zwgk/zcwj/wjql/fzwj/202405/t20240530_3698986.html) · 原页标注失效
+- [北京市怀柔区人民政府关于印发怀柔区政府投资项目管理暂行规定的通知](本级/规范性文件原文/nc1a7834c0dbe949.txt) · [官网](https://www.bjhr.gov.cn/zwgk/zcwj/wjql/fzwj/202405/t20240514_3680804.html)
 - [北京市怀柔区人民政府关于印发怀柔区污水处理费征收管理办法的通知](本级/规范性文件原文/n2e57f30cda4acc3.txt) · [官网](https://www.bjhr.gov.cn/zwgk/zcwj/wjql/fzwj/202405/t20240514_3680882.html) · 原页标注失效
 - [北京市怀柔区人民政府关于印发怀柔区自来水厂地下水源保护管理办法的通知](本级/规范性文件原文/n60a0bc6280ea289.txt) · [官网](https://www.bjhr.gov.cn/zwgk/zcwj/wjql/fzwj/202405/t20240513_3679095.html) · [废止或失效](https://www.bjhr.gov.cn/zwgk/zcwj/wjql/fzwj/202405/t20240513_3679095.html)
 - [北京市怀柔区人民政府关于印发怀柔区退役士兵接收安置暂行办法的通知](本级/规范性文件原文/n17d0045d921e389.txt) · [官网](https://www.bjhr.gov.cn/zwgk/zcwj/wjql/fzwj/202405/t20240514_3680790.html) · 原页标注失效
@@ -20,6 +22,7 @@
 - [北京市怀柔区人民政府办公室关于印发怀柔区城市公共服务设施设置管理暂行办法的通知](本级/规范性文件原文/nc9c2aeea29f354d.txt) · [官网](https://www.bjhr.gov.cn/zwgk/zcwj/wjql/fzwj/202405/t20240514_3680914.html) · 原页标注失效
 - [北京市怀柔区人民政府办公室关于印发怀柔区平原地区造林工程林木资源养护管理办法的通知](本级/规范性文件原文/n942e112f7c04e2b.txt) · [官网](https://www.bjhr.gov.cn/zwgk/zcwj/wjql/fzwj/202406/t20240604_3704322.html) · 原页标注失效
 - [北京市怀柔区人民政府办公室关于印发怀柔区新建改建道路工程竣工移交管理办法的通知](本级/规范性文件原文/na4cf67e19595ffa.txt) · [官网](https://www.bjhr.gov.cn/zwgk/zcwj/wjql/fzwj/202405/t20240514_3680728.html) · [废止或失效](https://www.bjhr.gov.cn/zwgk/zcwj/wjql/fzwj/202405/t20240514_3680728.html)
+- [北京市怀柔区人民政府办公室关于印发怀柔区行政事业单位国有资产对外有偿使用管理办法的通知](本级/规范性文件原文/n8200a967e2ca770.txt) · [官网](https://www.bjhr.gov.cn/zwgk/zcwj/wjql/fzwj/202405/t20240514_3680842.html) · 原页标注失效
 - [北京市怀柔区发展和改革委员会关于印发《怀柔区进一步加大中小微企帮扶力度加快困难企业恢复发展的措施》的通知](本级/规范性文件原文/n5c606d390f3a262.txt) · [官网](https://www.bjhr.gov.cn/zwgk/zcwj/wjql/fzwj/202405/t20240529_3697728.html) · 原页标注失效
 - [北京市怀柔区司法局北京市怀柔区人民武装部北京市怀柔区退役军人事务局关于废止怀柔区军人军属法律援助工作实施办法的通知](本级/规范性文件原文/nf08d0c31155be92.txt) · [官网](https://www.bjhr.gov.cn/zwgk/zcwj/202412/t20241225_3973483.html)
 - [北京市怀柔区应急管理局北京市公安局怀柔分局北京市怀柔区消防救援局北京市怀柔区文化和旅游局北京市怀柔区园林绿化局北京市怀柔区交通局北京市怀柔区生态环境局北京市怀柔区体育局北京市怀柔区红十字会关于印发《怀柔区户外登山涉险救援及追偿管理办法》的通知](本级/规范性文件原文/ne1f37c1cd7818cb.txt) · [官网](https://www.bjhr.gov.cn/zwgk/zcwj/202611/t20261120_4954102.html)

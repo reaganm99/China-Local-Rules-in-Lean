@@ -8,12 +8,28 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [关于促进吴中区商务经济高质量发展政策措施意见](本级/规范性文件原文/nbe40061a110185c.txt) · [官网](http://www.szwz.gov.cn/szwz/gfxwj/202111/71b214c6499f45ffaaa1de365b5f1ad9.shtml) · 原定期限届满
+- [关于促进吴中区商务转型升级的若干意见](本级/规范性文件原文/n114d0c65bb12d4b.txt) · [官网](http://www.szwz.gov.cn/szwz/gfxwj/202111/75af38f10632444ba255c5055f2eaf56.shtml) · 原定期限届满
+- [关于促进吴中区服务业新一轮跨越发展的若干政策意见](本级/规范性文件原文/n116f3805e941c65.txt) · [官网](http://www.szwz.gov.cn/szwz/gfxwj/202111/34add2f9548a437c961b1cf550375135.shtml) · 原定期限届满
+- [关于促进吴中区科技创新高质量发展政策措施意见](本级/规范性文件原文/nedac17ba0927353.txt) · [官网](http://www.szwz.gov.cn/szwz/gfxwj/202111/8aab2178f6c04e7780cfe21b03eed5e0.shtml) · 原定期限届满
+- [关于促进吴中区金融业高质量发展若干政策的意见](本级/规范性文件原文/n9fcd7e782880f73.txt) · [官网](http://www.szwz.gov.cn/szwz/gfxwj/202111/dd53832acb404240add3abef42968234.shtml) · 原定期限届满
 - [关于印发《苏州市吴中区住宅小区人防工程维护资金管理实施细则（试行）》的通知](本级/规范性文件原文/nae7e189f4d2019a.txt) · [官网](http://www.szwz.gov.cn/szwz/gfxwj/202310/434c1169c1f7488ca3961692601b592f.shtml) · 原定期限届满
 - [加快吴中区工业企业转型升级的若干意见](本级/规范性文件原文/neb9a268824477c5.txt) · [官网](http://www.szwz.gov.cn/szwz/gfxwj/202111/47dc4318f5f24f31b06c7ab76a9972e7.shtml) · 原定期限届满
 - [区政府关于废止部分规范性文件的决定](本级/规范性文件原文/na62459fab024696.txt) · [官网](http://www.szwz.gov.cn/szwz/gfxwj/202207/f24723ac505c44859b0566e767b521e4.shtml)
+- [吴中区2011年赴西藏服役士兵优待安置奖惩规定](本级/规范性文件原文/n612face5ba7af1f.txt) · [官网](http://www.szwz.gov.cn/szwz/gfxwj/202111/d9e54a66f5fa4b378a8d2fb42e45c7d5.shtml)
+- [吴中区保障随军家属就业暂行办法](本级/规范性文件原文/n9e99e484ab3afeb.txt) · [官网](http://www.szwz.gov.cn/szwz/gfxwj/202111/f36edb4706f14bbeb22952a8b29e2937.shtml)
+- [吴中区加快文化产业发展的若干政策意见](本级/规范性文件原文/n8f16b2666f61f52.txt) · [官网](http://www.szwz.gov.cn/szwz/gfxwj/202111/845a387b8e014ca1b25140cde83b5496.shtml) · 原定期限届满
+- [吴中区区级人口和计划生育公益金管理办法](本级/规范性文件原文/n2136f3cd4522dc3.txt) · [官网](http://www.szwz.gov.cn/szwz/gfxwj/202111/0607d53df30d4f6da1f03d814bf56944.shtml)
+- [吴中区千企升级创新转型有关扶持政策的补充意见](本级/规范性文件原文/n8ad96e42cc129de.txt) · [官网](http://www.szwz.gov.cn/szwz/gfxwj/202111/674e61332d734c2e881209a025a846fa.shtml) · 原定期限届满
 - [吴中区地方公路建设管理办法](本级/规范性文件原文/n756bfa042aa49e8.txt) · [官网](http://www.szwz.gov.cn/szwz/gfxwj/202111/a77071f88aad44b895d3c21ca57b5bd9.shtml)
+- [吴中区城镇最低收入家庭廉租住房实施办法](本级/规范性文件原文/ne0eb0ea662b9497.txt) · [官网](http://www.szwz.gov.cn/szwz/gfxwj/202111/41b99f459af648218588243587052fc8.shtml)
+- [吴中区实施品牌战略奖励办法](本级/规范性文件原文/nbed80409b1f7a75.txt) · [官网](http://www.szwz.gov.cn/szwz/gfxwj/202111/9011d5fc474a460395ff3af77a928070.shtml) · 原定期限届满
+- [吴中区果品产业调整发展扶持资金管理办法](本级/规范性文件原文/n040a83c769a0cc5.txt) · [官网](http://www.szwz.gov.cn/szwz/gfxwj/202111/ca6f6660cd614f138bad717182f894f7.shtml)
+- [吴中区生活垃圾处理费征管办法](本级/规范性文件原文/n1da70acb068cc47.txt) · [官网](http://www.szwz.gov.cn/szwz/gfxwj/202111/94a5572492d04fb192fbb46f92f99c27.shtml)
+- [吴中区直管公房住户配租解危安置房实施办法](本级/规范性文件原文/n9127b44234f688a.txt) · [官网](http://www.szwz.gov.cn/szwz/gfxwj/202111/bd250c30bb6647bbbedb23d56274b451.shtml)
 - [吴中区科技型中小企业发展专项资金管理暂行办法](本级/规范性文件原文/naaa0d3f765cabc5.txt) · [官网](http://www.szwz.gov.cn/szwz/gfxwj/202111/6973639ac92541199d337054d4f13a87.shtml)
 - [吴中区财政局关于印发《吴中区服务业发展引导资金管理办法》的通知](本级/规范性文件原文/n5c9328edc217067.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/e68d0d0c-a9d2-43a4-990b-4559d932a615)
+- [吴中区道路交通安全设施建设及养护管理办法（试行）](本级/规范性文件原文/n0ffde0f2d9c565e.txt) · [官网](http://www.szwz.gov.cn/szwz/gfxwj/202111/1720329e9fea4d05878ebf435639090c.shtml) · 原定期限届满
 - [苏州市吴中区东吴卫生人才计划实施细则（2022-2025年）](本级/规范性文件原文/nb4090f626d7036f.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/393da8d1-86ab-4605-93c4-b599ae9f067f) · 原定期限届满
 - [苏州市吴中区人民政府印发关于促进吴中区文体旅高质量发展的若干政策措施的通知](本级/规范性文件原文/n7edfd6ddd30b7d5.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/0ec83549-4580-4e4e-8ab1-fb1f051972b0)
 

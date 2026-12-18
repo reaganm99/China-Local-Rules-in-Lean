@@ -10,6 +10,7 @@
 
 - [锡林浩特市人民政府关于印发《锡林浩特市城郊及周边区域禁牧管理办法（试行）》的通知](本级/规范性文件原文/nb32cdfa698d4ae4.txt) · [官网](https://www.xilinhaote.gov.cn/xilinhaote/zwgk/zfxxgkzl/fdzdgknr/xzgfxwj/zhzw/2024051510010453256/index.html) · 原定期限届满
 - [锡林浩特市人民政府关于印发《锡林浩特市市长质量奖管理办法（2020年修订版）》的通知](本级/规范性文件原文/ne5fd15b2a56c9c2.txt) · [官网](https://www.xilinhaote.gov.cn/xilinhaote/zwgk/zfxxgkzl/fdzdgknr/xzgfxwj/zhzw/2024011511210710173/index.html)
+- [锡林浩特市人民政府关于印发《锡林浩特市第三轮草原生态保护补助奖励政策实施方案（2021-2025年）》的通知](本级/规范性文件原文/n17179992a02aa33.txt) · [官网](https://www.xilinhaote.gov.cn/xilinhaote/zwgk/zfxxgkzl/fdzdgknr/xzgfxwj/zhzw/2023101311104354918/index.html)
 - [锡林浩特市人民政府关于印发《锡林浩特市行政事业单位国有资产处置及收入实施细则》的通知](本级/规范性文件原文/ne28140416128a6e.txt) · [官网](https://www.xilinhaote.gov.cn/eportal/ui?articleKey=053c17316a44404aabe55d4a25eb3e0f&columnId=ffd6e22ae29c4711b87530e05c487530&pageId=2b1bec2726ce48af917a5c922d51ec81)
 - [锡林浩特市人民政府办公室关于印发《锡林浩特市农村牧区公路养护管理办法》的通知](本级/规范性文件原文/n09801750898a9f7.txt) · [官网](https://www.xilinhaote.gov.cn/xilinhaote/zwgk/zfxxgkzl/fdzdgknr/xzgfxwj/zhzw/2023082410370649433/index.html)
 

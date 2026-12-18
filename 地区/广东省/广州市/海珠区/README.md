@@ -13,6 +13,7 @@
 - [广州琶洲人工智能与数字经济试验区管理委员会广州市海珠区科技工业商务和信息化局关于印发广州市海珠区推进游戏产业在琶洲人工智能与数字经济试验区健康发展的促进措施的通知](本级/规范性文件原文/n79e3a505766fd2d.txt) · [官网](https://www.haizhu.gov.cn/gkmlpt/content/8/8380/post_8380352.html) · [已废止](https://www.haizhu.gov.cn/gkmlpt/content/9/9936/post_9936593.html?jump=true)
 - [海珠区人民政府关于废止部分政府规范性文件的通知](本级/规范性文件原文/nb7434dcca42909d.txt) · [官网](https://www.haizhu.gov.cn/gkmlpt/content/5/5491/post_5491299.html)
 - [海珠区人民政府办公室关于印发广州市海珠区社区专职工作人员管理实施细则的通知](本级/规范性文件原文/n6191e12c60b29ef.txt) · [官网](https://www.gz.gov.cn/attachment/7/7532/7532243/5675869.pdf)
+- [海珠区城市更新局关于印发海珠区旧住宅楼宇加装电梯财政补助经费申领规定的通知](本级/规范性文件原文/n86df39d0b4582a7.txt) · [官网](https://www.haizhu.gov.cn/gkmlpt/content/5/5491/post_5491326.html) · 原定期限届满
 
 ## 本级官方目录与清理记录
 

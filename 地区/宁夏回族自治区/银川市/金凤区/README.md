@@ -8,8 +8,14 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [关于印发《金凤区2025年支持“三农”工作促进农民（移民）增收奖励扶持政策》的通知](本级/规范性文件原文/n1a40f6b44c27e29.txt) · [官网](https://www.ycjinfeng.gov.cn/xxgk/xxgkbm/jfqzfbgs/xxgkmn/xzgfxwj_72551/qzfb_72553/202503/t20250328_4868857.html)
 - [关于印发《金凤区2026年推进“三农”工作促进乡村全面振兴惠农惠民奖励扶持政策》的通知](本级/规范性文件原文/n4aeda3b99df0480.txt) · [官网](https://www.ycjinfeng.gov.cn/xxgk/xxgkbm/jfqzfbgs/xxgkmn/xzgfxwj_72551/qzf_72552/202604/t20260416_5218867.html)
 - [关于印发《金凤区逐步推行免费学前教育实施细则》的通知](本级/规范性文件原文/n7ace0e2abf389f4.txt) · [官网](https://www.ycjinfeng.gov.cn/xxgk/xxgkbm/jfqzfbgs/xxgkmn/xzgfxwj_72551/qzf_72552/202604/t20260417_5220454.html)
+
+## 本级官方目录与清理记录
+
+- [金凤区人民政府行政规范性文件](https://www.ycjinfeng.gov.cn/xxgk/zc/xzgfxwj/)
+  - 区政府规范性文件动态检索专栏，分区政府及区政府办公室，逐件列标题、文号、成文日期及责任部门；含废止决定，效力逐件核。
 
 | 地名 | 类别 | 代码 | 其他规范性文件（含下级） | 线索（含下级） | Lean 模型（含下级） |
 |---|---|---|---:|---:|---:|

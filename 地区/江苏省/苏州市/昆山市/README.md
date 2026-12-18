@@ -14,10 +14,12 @@
 - [关于印发昆山市社会组织等级评估奖励办法的通知](本级/规范性文件原文/n838f3028ef13562.txt) · [官网](https://data.ks.gov.cn/kss/zcwj/201808/f685542a90604fb99a5367522491b735.shtml)
 - [关于印发昆山市船岸一体化管理办法的通知](本级/规范性文件原文/n91f1885d0a7dad2.txt) · [官网](https://www.ks.gov.cn/kss/zcwj/202503/443ab32c2bd9490e85ad0af9a2b4444c.shtml)
 - [市政府关于印发大力推进大众创业万众创新的若干政策意见（试行）的通知](本级/规范性文件原文/nfc578b8778c219a.txt) · [官网](https://www.ks.gov.cn/kss/zcwj/201509/67f27c246c144e8789d96ad25d4eac69.shtml) · 原定期限届满
+- [市政府关于印发昆山市保障性住房政府货币化补贴与管理暂行办法的通知](本级/规范性文件原文/n05a3bc01f008692.txt) · [官网](https://www.ks.gov.cn/kss/zcwj/201412/8d9d6bae06bc4d9b84799ec6aafdbee3.shtml)
 - [市政府关于印发昆山市医疗纠纷预防与处理实施办法的通知](本级/规范性文件原文/n90897925bb13f4b.txt) · [官网](https://www.ks.gov.cn/kss/zcwj/201310/89c6ee97238744bcbd1fcd9e8d7bf8c0.shtml)
 - [市政府关于印发昆山市困难人群住院自费医疗费用补助实施办法（试行）的通知](本级/规范性文件原文/n3398c4c2fe99faf.txt) · [官网](https://www.ks.gov.cn/kss/zcwj/201212/5d427278778e478095d4abcbbc491bc2.shtml)
 - [市政府关于印发昆山市安全生产领域举报奖励实施办法的通知](本级/规范性文件原文/nc847a3cbc651c0e.txt) · [官网](https://www.ks.gov.cn/kss/zcwj/202601/54857bf334ec496497c7465e85b5999d.shtml)
 - [市政府关于印发昆山市扶持民办养老服务机构暂行办法的通知](本级/规范性文件原文/nb9767174b49dcf0.txt) · [官网](https://data.ks.gov.cn/kss/zcwj/201203/48173619f19541f6910446d5600792a0.shtml)
+- [市政府关于印发昆山市文明行为促进办法的通知](本级/规范性文件原文/n2027da743ee82aa.txt) · [官网](https://www.ks.gov.cn/kss/zcwj/201301/dcf45d2893e74548bc0167e9dd4381e0.shtml)
 - [市政府关于印发昆山市新市民子女公办学校积分入学办法（试行）的通知](本级/规范性文件原文/nbb0468ba87f1d5a.txt) · [官网](https://data.ks.gov.cn/kss/zcwj/201511/f23c7cc4f83b41e0b51c3486692ac74d.shtml) · [已废止](https://www.ks.gov.cn/kss/c112598/201701/1740f301e3674cb3b67917a763899178.shtml)
 - [市政府关于印发昆山市燃气管道设施保护办法的通知](本级/规范性文件原文/n3dea9283f72f495.txt) · [官网](https://data.ks.gov.cn/kss/zcwj/201111/27d05f3bc55844cc91c4d59d5462fb0d.shtml)
 - [市政府关于印发昆山市老城区房屋征收实行货币补偿奖励意见的通知](本级/规范性文件原文/n8b9b6d872a8f220.txt) · [官网](https://www.ks.gov.cn/kss/zcwj/201510/393d6a8de1404359a6502e1de6f534f8.shtml)

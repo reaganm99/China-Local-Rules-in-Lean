@@ -11,6 +11,7 @@
 - [上海市杨浦区市场监督管理局关于印发《上海市杨浦区企业集中登记地认定管理办法》的通知](本级/规范性文件原文/naeb6cdb8f90c73c.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=250117133958e5sfauFc01lAFgzK0Lf&type=xzgfxwj)
 - [上海市杨浦区市场监督管理局关于印发《杨浦区促进质量提升支持办法》的通知](本级/规范性文件原文/neada1cdbf3ffa38.txt) · [官网](https://service.shanghai.gov.cn/xingzhengwendangkujyh/XZGFDetails.aspx?docid=2505281543343I3r4xzF9K51jFPaA11)
 - [杨浦区加快科技服务业高质量发展若干措施](本级/规范性文件原文/n89fa80418987425.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=260421144328Jrb5Zr1nforuI8TNg8D&type=xzgfxwj)
+- [杨浦区应急管理局安全生产举报奖励办法（试行）](本级/规范性文件原文/n73ef2b8aca413d1.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=260519142309x0snWs4mZv677dpVrbC&type=xzgfxwj)
 - [杨浦区高新技术企业资助办法](本级/规范性文件原文/n0af58ea94d91b12.txt) · [官网](https://www.shanghai.gov.cn/tsqygs-zjfcqj8/20260519/9968b04de21a43978c9fc0e953c6c50b.html)
 
 ## 本级官方目录与清理记录

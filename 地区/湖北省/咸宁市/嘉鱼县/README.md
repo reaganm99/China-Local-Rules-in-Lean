@@ -15,7 +15,9 @@
 - [县人民政府办公室关于印发嘉鱼县农村集体经营性建设用地入市土地增值收益调节金征收使用管理办法的通知](本级/规范性文件原文/n68df9eeae0ae3e0.txt) · [官网](http://www.jiayu.gov.cn/xxgk/zc/zfwj_12198/202611/t20261103_9081645.shtml)
 - [县人民政府办公室关于印发嘉鱼县农村饮水安全工程维修养护基金管理暂行办法的通知](本级/规范性文件原文/ne7db370ad08012d.txt) · [官网](http://www.jiayu.gov.cn/xxgk/zc/zfwj_12198/202504/t20250425_3975194.shtml)
 - [县人民政府办公室关于印发嘉鱼县助农贷担保金管理暂行办法的通知](本级/规范性文件原文/n92380889cb95063.txt) · [官网](http://www.jiayu.gov.cn/xxgk/zc/zfwj_12198/201410/t20141008_1307860.shtml) · [宣布失效](http://www.jiayu.gov.cn/xxgk/zc/zfwj_12198/202112/t20211201_2448968.shtml)
+- [县人民政府办公室关于印发嘉鱼县城乡贫困群众重特大疾病医疗救助实施细则的通知](本级/规范性文件原文/naffff4e81df813d.txt) · [官网](http://www.jiayu.gov.cn/xxgk/zc/zfwj_12198/201509/t20150930_1307885.shtml) · [已废止](http://www.jiayu.gov.cn/xxgk/zc/zfwj_12198/202401/t20240111_3436139.shtml)
 - [县人民政府办公室关于印发嘉鱼县工程建设项目竣工联合验收管理办法（试行）的通知](本级/规范性文件原文/n63da5bb18cd56dd.txt) · [官网](http://www.jiayu.gov.cn/xxgk/zc/zfwj_12198/201907/t20190710_1784102.shtml) · [已废止](http://www.jiayu.gov.cn/xxgk/zc/zfwj_12198/202401/t20240111_3436139.shtml)
+- [县人民政府办公室关于印发嘉鱼县应对疫情影响进一步促进商业消费若干措施的通知](本级/规范性文件原文/n92f791b5eb97da0.txt) · [官网](http://www.jiayu.gov.cn/xxgk/zc/zfwj_12198/202009/t20200930_2192363.shtml) · [已废止](http://www.jiayu.gov.cn/xxgk/zc/zfwj_12198/202401/t20240111_3436139.shtml)
 - [县人民政府办公室关于印发嘉鱼县成品油加油站（点、码头）规划与建设管理办法的通知](本级/规范性文件原文/n6ddb1ec1b969d58.txt) · [官网](http://www.jiayu.gov.cn/xxgk/zc/zfwj_12198/201508/t20150831_1307856.shtml) · [已废止](http://www.jiayu.gov.cn/xxgk/zc/zfwj_12198/202401/t20240111_3436139.shtml)
 - [县人民政府办公室关于印发嘉鱼县招商引资有功人员奖励办法(试行)的通知](本级/规范性文件原文/n54ed5a145384235.txt) · [官网](http://www.jiayu.gov.cn/xxgk/zc/zfwj_12198/202101/t20210113_2253310.shtml) · [已废止](http://www.jiayu.gov.cn/xxgk/zc/zfwj_12198/202401/t20240111_3436139.shtml)
 - [县人民政府办公室关于印发嘉鱼县推动绿色食品产业集中高质量发展若干措施（试行）的通知](本级/规范性文件原文/n4b9208634988b12.txt) · [官网](http://www.jiayu.gov.cn/xxgk/zc/zfwj_12198/202410/t20241021_3774192.shtml) · 原定期限届满

@@ -9,6 +9,7 @@
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
 - [关于餐饮等行业安装可燃气体报警装置的公告](本级/规范性文件原文/n7a5176b39bae94b.txt) · [官网](https://www.gdyc.gov.cn/zwgk/ztlm/gfxwj/content/post_509193.html)
+- [源城区人民政府关于印发《源城区行政规范性文件管理规定》的通知](本级/规范性文件原文/n2d797a7265561b1.txt) · [官网](http://www.gdyc.gov.cn/gkmlpt/content/0/478/post_478788.html)
 - [源城区人民政府关于发布森林防火禁火令的通告](本级/规范性文件原文/n797bd31be3063cc.txt) · [官网](https://www.gdyc.gov.cn/zwgk/ztlm/gfxwj/content/post_718523.html)
 - [源城区人民政府办公室关于印发《源城区砂石土资源处置收入收缴和使用管理实施细则（试行）》的通知](本级/规范性文件原文/n20a708267aba5a7.txt) · [官网](https://www.gdyc.gov.cn/gkmlpt/content/0/692/post_692442.html)
 - [源城区人民政府办公室关于印发源城区促进制造业高质量发展若干措施的通知](本级/规范性文件原文/n933dcf553d5ced6.txt) · [官网](https://www.gdyc.gov.cn/zwgk/ztlm/gfxwj/content/post_575193.html) · [已废止](https://www.gdyc.gov.cn/zwgk/ztlm/gfxwj/content/post_575193.html)

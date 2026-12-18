@@ -21,6 +21,7 @@
 - [紫金县人民政府办公室关于印发紫金（龙华）全民健身广场管理办法的通知](本级/规范性文件原文/nf73c0a10a61957e.txt) · [官网](https://www.heyuan.gov.cn/zwgk/zfgb/2026/08/xqzfbgswj/content/post_718344.html)
 - [紫金县人民政府办公室印发关于鼓励限额以上商贸企业和规模以上服务业企业加快发展若干政策措施的通知](本级/规范性文件原文/n421b1a291244f37.txt) · [官网](https://www.zijin.gov.cn/gkmlpt/content/0/522/post_522802.html) · 原定期限届满
 - [紫金县发展和改革局紫金县教育局紫金县财政局关于调整紫金县公办幼儿园保教费标准的通知](本级/规范性文件原文/ne065c6227ad9ad6.txt) · [官网](https://www.zijin.gov.cn/gkmlpt/content/0/562/post_562859.html)
+- [紫金县市场监督管理局行政处罚自由裁量权适用规则（2023修订）](本级/规范性文件原文/n9e39d096531d624.txt) · [官网](https://www.zijin.gov.cn/gkmlpt/content/0/545/post_545657.html) · [已废止](https://www.zijin.gov.cn/zw/tzgg/content/post_656313.html)
 
 ## 本级官方目录与清理记录
 

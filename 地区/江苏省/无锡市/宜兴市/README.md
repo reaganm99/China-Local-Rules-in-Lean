@@ -10,9 +10,12 @@
 
 - [宜兴市地方政府储备粮管理实施办法](本级/规范性文件原文/n032c39f8030b1d8.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/59fa6ca0-5f69-4ba2-91b6-6f4e50b7e07c)
 - [宜兴市就业困难人员认定管理办法](本级/规范性文件原文/ne7dacef673dcb63.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/ac09f2ab-727e-47f5-ae57-0521adb486e8)
+- [宜兴市政府重大决策程序规定](本级/规范性文件原文/n6aad9fbfa764637.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/0f39f0fd-e171-4ce7-aeb6-a05aa2cfe67b)
+- [宜兴市职工基本医疗保险规定（修订稿）](本级/规范性文件原文/nde32317c075bffb.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/6afd685f-6b43-4020-b528-c3e69f5e6c9f)
 - [宜兴市规范性文件清理规定](本级/规范性文件原文/n53faf0c8ed73a88.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/199193ed-59ef-47ac-8727-c091cceb0481)
 - [宜兴市集体经营性建设用地入市管理暂行办法](本级/规范性文件原文/nc0f42cbd691a1c7.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/54bb119e-6d07-46f7-ad04-76e5fe6f80b5)
 - [宜兴市餐厨废弃物管理办法](本级/规范性文件原文/n4fac7a851000605.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/a8ddcf56-ce1f-44dd-88ec-e0c29254d2c9)
+- [市政府关于印发《宜兴市政府合同管理办法》的通知](本级/规范性文件原文/nc4a15299cf8c99b.txt) · [官网](https://www.yixing.gov.cn/doc/2024/03/26/1217312.shtml)
 - [无锡市宜兴市建筑垃圾管理办法](本级/规范性文件原文/n7638022149d4e78.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/295efd79-cf0d-4c73-80f4-d9e35efb9682)
 
 ## 本级官方目录与清理记录

@@ -11,6 +11,7 @@
 - [关于印发《绩溪县产业引导基金管理办法（试行）》的通知](本级/规范性文件原文/ndb29d35d6b3631d.txt) · [官网](https://www.cnjx.gov.cn/OpennessContent/show/3005725.html) · 原页标注失效
 - [关于印发《绩溪县林权抵押贷款收储担保业务管理办法（试行）》《绩溪县生态公益林收益权质押贷款管理暂行办法》的通知](本级/规范性文件原文/n0f4587a223e7f31.txt) · [官网](https://www.cnjx.gov.cn/OpennessContent/show/2578494.html) · 原页标注失效
 - [关于延续《绩溪县促进房地产市场平稳健康发展的若干措施》补贴政策有效期的通知](本级/规范性文件原文/n88e2b7b9fc3ded6.txt) · [官网](https://www.cnjx.gov.cn/OpennessContent/show/3675577.html)
+- [绩溪县人民政府关于加强野生动植物保护管理的通告](本级/规范性文件原文/n9cc16053e075d59.txt) · [官网](https://www.cnjx.gov.cn/OpennessContent/show/3808444.html)
 - [绩溪县人民政府办公室关于印发《绩溪县中心城区国有土地居民住房建设管理办法》的通知](本级/规范性文件原文/nb7c217d9dd9e389.txt) · [官网](https://www.cnjx.gov.cn/OpennessContent/show/3823490.html)
 - [绩溪县人民政府办公室关于印发《绩溪县城市规划区违法建设处理办法》的通知](本级/规范性文件原文/nd0605ea3242fcb9.txt) · [官网](https://www.cnjx.gov.cn/OpennessContent/show/3767186.html)
 

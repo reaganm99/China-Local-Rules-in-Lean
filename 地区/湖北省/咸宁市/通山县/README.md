@@ -8,6 +8,7 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [关于印发通山县高危行业领域强制推行安全生产责任保险实施方案的通知](本级/规范性文件原文/n5b6940dceed7285.txt) · [官网](http://www.tongshan.gov.cn/zc/zc/gfxwj/202010/t20201024_2204070.shtml) · [宣布失效](http://www.tongshan.gov.cn/zc/zc/gfxwj/202211/t20221130_2882888.shtml)
 - [县人民政府关于公布行政规范性文件全面清理结果的决定](本级/规范性文件原文/nc158fe89d263b93.txt) · [官网](http://www.tongshan.gov.cn/zc/zc/gfxwj/202512/t20251212_4157437.shtml)
 - [县人民政府关于印发《通山县停车服务管理办法》的通知](本级/规范性文件原文/ndbbf2f979820930.txt) · [官网](https://www.tongshan.gov.cn/zc/zc/gfxwj/202504/t20250421_3972645.shtml)
 - [县人民政府关于印发通山县严重精神障碍患者救治和监护资金管理办法的通知](本级/规范性文件原文/ndc2357ee7faace7.txt) · [官网](http://www.tongshan.gov.cn/zc/zc/gfxwj/202306/t20230625_3134811.shtml)

@@ -8,11 +8,16 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [上海市崇明区人民代表大会常务委员会关于加强检察公益诉讼工作服务保障崇明世界级生态岛建设的决定](本级/规范性文件原文/n0d2633e19ffdc45.txt) · [官网](https://fgk.shrd.gov.cn/fgk/qrdShow?id=51902F5DBD824E851909B1EA8CB059AB&type=qrdgfxwj)
+- [上海市崇明区人民代表大会常务委员会关于本区做好长江流域禁捕工作若干问题的决定](本级/规范性文件原文/n2eb37786f98a9ef.txt) · [官网](https://fgk.shrd.gov.cn/fgk/qrdShow?id=65412174DF8841A2B0716C261C47FABF&type=qrdgfxwj)
+- [上海市崇明区人民政府关于印发本区区级城市维护项目管理办法的通知](本级/规范性文件原文/n7971ff7876b4d04.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=251027092325mWcHPDhCZQJqnX2lIhp&type=xzgfxwj)
 - [上海市崇明区人民政府关于印发本区征收集体土地房屋补偿安置面积认定办法（试行）的通知](本级/规范性文件原文/n74a6125793f0081.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=2511251058380hpzpBkouMKm1NY3b10&type=xzgfxwj)
+- [上海市崇明区人民政府关于印发本区政府投资项目管理办法的通知](本级/规范性文件原文/n88127db6ce38aa8.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=260427133527C7DhehkNrZfaJwGwlim&type=xzgfxwj)
 - [上海市崇明区烟草专卖局关于印发上海市崇明区烟草制品零售点合理布局规定的通知](本级/规范性文件原文/n97d3156aebc6aea.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=260522141442GflZ2CNfTiqIp80nvr6&type=xzgfxwj)
 - [关于修订《上海市崇明区征收安置住房建设管理实施细则》的通知](本级/规范性文件原文/nfc8cc280b84a48d.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=2512191419232s6FSaJHCfHXXyoTkty&type=xzgfxwj)
 - [关于印发《上海市崇明区公共数据管理办法（试行）》的通知](本级/规范性文件原文/n901fd703331fd67.txt) · [官网](https://www.shcm.gov.cn/govxxgk/qzwfwb/2025-11-13/c62f16a4-d2d5-402b-9e37-c1c870387c2e.html)
 - [关于印发《上海市崇明区政府投资小型建设工程项目管理办法》的通知](本级/规范性文件原文/n7a88577a714c97f.txt) · [官网](https://service.shanghai.gov.cn/XingZhengWenDangKuJyh/XZGFDetails.aspx?docid=2607230937347wPeTRRefJYlg4fFIXi)
+- [关于印发《上海市崇明区政府投资项目审计监督办法》的通知](本级/规范性文件原文/n1d87171e4226d56.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=260509171459LRiBFrG96IjgvLk5ZaB&type=xzgfxwj)
 
 ## 本级官方目录与清理记录
 

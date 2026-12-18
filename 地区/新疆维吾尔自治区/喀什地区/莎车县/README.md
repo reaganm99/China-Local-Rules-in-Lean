@@ -10,6 +10,7 @@
 
 - [关于印发《莎车县森林草原违法违规野外用火举报奖励办法》的通知](本级/规范性文件原文/nd56b7f15ed6b591.txt) · [官网](https://www.shache.gov.cn/scx/c108011/202608/d8e1f0f70c8740f492b7ab55de9bdcdc.shtml)
 - [关于调整莎车县城市生活垃圾处理收费标准的通知](本级/规范性文件原文/nda9944f6d8fbdcc.txt) · [官网](https://www.shache.gov.cn/scx/c108011/202603/edf10b436c6141dbb6d17eb80f2b8dfc.shtml)
+- [关于进一步加强莎车县农村集体资金资产资源管理的意见](本级/规范性文件原文/n2e580730ca5cd3a.txt) · [官网](https://www.shache.gov.cn/scx/c108011/202211/e4a36d69ec9a42ef808d7b778ba49f62.shtml)
 - [莎车县临时救助工作实施细则](本级/规范性文件原文/n528aab6c0fc2e1d.txt) · [官网](https://www.shache.gov.cn/scx/c108011/202311/f72fd829b7e0485fbb1d39122ab3829a.shtml)
 - [莎车县农业水价综合改革精准补贴及节水奖励办法](本级/规范性文件原文/nd09cb126fff9d98.txt) · [官网](https://www.shache.gov.cn/scx/c108011/202112/cbf861eb420f4b0baea92fb64d46edbd.shtml) · 原定期限届满
 - [莎车县农业水费征收使用管理办法](本级/规范性文件原文/nc3c11348f959285.txt) · [官网](https://www.shache.gov.cn/scx/c108011/202411/b790b854d0564db4bfa6e655ebdacd0b.shtml)

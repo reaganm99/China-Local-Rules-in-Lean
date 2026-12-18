@@ -17,6 +17,7 @@
 - [关于废止部分规范性文件的决定](本级/规范性文件原文/n32bd2e0c3b1558a.txt) · [官网](https://www.zjg.gov.cn/zjgszwz/fgw01kpcpuegmqtmtd/202309/174a69201c834d1095e5e1a489dc26b2.shtml)
 - [关于规范本市社会组织财务管理的意见](本级/规范性文件原文/nc862f611334d99a.txt) · [官网](https://www.zjg.gov.cn/zjgszwz/fgw01kpcpuegmqtmtdktkg/202404/c22ec9799195443093841a347bd8b4cc.shtml)
 - [关于调整张家港市灵活就业人员参加城镇社会保险有关政策的意见](本级/规范性文件原文/n4cbd393945536a8.txt) · [官网](https://www.zjg.gov.cn/zjgszwz/fgw01kpcpuegmqtmtdktkgmdh/202411/a214d8a9319d4f9c8d79a67ce72635f4.shtml)
+- [关于进一步培育发展和规范管理本市社会组织的若干意见](本级/规范性文件原文/n88fa8115edcd751.txt) · [官网](https://www.zjg.gov.cn/zjgszwz/fgw01kpcpuegmqtmtdktkg/201309/29ab355646054515b840d40ff6b7bddd.shtml)
 - [市人力资源和社会保障局关于公布部门规范性文件清理结果的通知](本级/规范性文件原文/nd8bb1b818f0e717.txt) · [官网](https://www.zjg.gov.cn/zjgszwz/fgw01kpcpuegmqtmtdktkgmdh/202012/90498b5d73d84a25bac3fcf40a13550c.shtml)
 - [市人力资源和社会保障局关于废止两个部门行政规范性文件的决定](本级/规范性文件原文/ndfc1b8a971fca49.txt) · [官网](https://www.zjg.gov.cn/zjgszwz/fgw01kpcpuegmqtmtdktkgmdh/202506/0bfa6013b4764ca99a91bb33c24c41c9.shtml)
 - [市人力资源和社会保障局市财政局国家税务总局张家港市税务局关于印发张家港市城乡居民基本养老保险实施细则的通知](本级/规范性文件原文/nf83607fb6300c86.txt) · [官网](https://www.zjg.gov.cn/zjgszwz/fgw01kpcpuegmqtmtdktkgmdh/202301/960bcae7d255467d8c0a0fe780d6a0b2.shtml)
@@ -43,10 +44,12 @@
 - [市政府关于废止部分规范性文件的决定](本级/规范性文件原文/nc8b3c7b92ca7e79.txt) · [官网](https://www.zjg.gov.cn/zjg/c100038/202607/d795d28b0dbc4cc79dd19be54046259c.shtml)
   - [同版文本](本级/规范性文件原文/nbf0be03f0eb1904.txt) · [另一出处](https://wjk.jsrd.gov.cn:8004/details/3367916b-057a-4b71-bb2d-e842dc5bb3af) · 一版另列文号，一版另列公开标记。
 - [市政府关于调整市区禁止使用高排放非道路移动机械有关规定的通告](本级/规范性文件原文/n679572d34ec52d9.txt) · [官网](https://www.zjg.gov.cn/zjg/c100038/202211/183a57f0f1054844bb5e5375da396852.shtml)
+- [市政府印发关于张家港市保障性住房购房补贴发放规定的通知](本级/规范性文件原文/nb821647f4ad5bd4.txt) · [官网](http://www.zjg.gov.cn/zjg/c100038/201902/5eca1d4cc1384d5aa676d86438aa3167.shtml)
 - [市政府印发关于推动经济运行率先整体好转的若干政策措施的通知](本级/规范性文件原文/n07030a118062ec2.txt) · [官网](http://www.zjg.gov.cn/zjg/c100038/202304/610c7932150d46e097c1e919a2d825b8.shtml) · 原定期限届满
 - [市政府印发关于贯彻落实《苏州市户籍准入登记管理办法》的实施意见的通知](本级/规范性文件原文/na8ca18991abc1bf.txt) · [官网](http://www.zjg.gov.cn/zjg/c100038/202304/a41cf83ee0ef4f668e3012d06458622c.shtml) · 原定期限届满
 - [张家港市人民政府关于禁止猎捕陆生野生动物的通告](本级/规范性文件原文/nc4a0ea414eecfb8.txt) · [官网](https://www.zjg.gov.cn/zjg/c100038/202504/d8fb9cbbd887494cbb46e16a977194a4.shtml)
 - [张家港市关于在安全生产领域推行首次违法行为不予行政处罚的实施意见](本级/规范性文件原文/n25dd0d3cb4d069e.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/f212841e-51f4-4b63-ac07-99bee1c6c2fc)
+- [张家港市参保事业单位退休人员实施绩效工资后退休待遇发放事项的有关规定](本级/规范性文件原文/n2e209bd695cfff3.txt) · [官网](https://www.zjg.gov.cn/zjgszwz/fgw01kpcpuegmqtmtdktkgmdh/202411/2cf9f96fc99a48b0bd7b537bf07f954e.shtml)
 - [张政发规[2023]4号市政府印发《关于进一步加强全市物业管理工作的意见》的通知](本级/规范性文件原文/n9ff248394671157.txt) · [官网](http://www.zjg.gov.cn/zjg/c100038/202304/f489c6fd922b4a4d9a3fd971ba2db13d.shtml)
 - [张政发规〔2022〕2号市政府关于废止和宣布失效部分规范性文件的决定](本级/规范性文件原文/n56097f7fbc2d8bc.txt) · [官网](http://www.zjg.gov.cn/zjg/c100038/202204/7d84cd65787d41b69e7559db23dfb280.shtml)
 - [张资规发〔2024〕75号关于废止部分文件的通知](本级/规范性文件原文/na2c3e9d2abd9cb4.txt) · [官网](https://www.zjg.gov.cn/zjgszwz/fgw01kpcpuegmqtmtdktkgmdhg/202406/757c1c1999144513b3df95be36f741bc.shtml)

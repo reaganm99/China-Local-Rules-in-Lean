@@ -10,6 +10,8 @@
 
 - [上海市金山区超标排放加价污水处理费征收实施细则](本级/规范性文件原文/n3a072bee955de03.txt) · [官网](https://service.shanghai.gov.cn/xingzhengwendangkujyh/XZGFDetails.aspx?docid=250214134631l5n7qVwtIEVbY9dfoZC)
 - [关于印发《关于延续本区农户承包地委托流转补贴的工作意见》的通知](本级/规范性文件原文/nfdef2abc7104915.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=250103093458FOXNBjkwkW3brFsTJBO&type=xzgfxwj)
+- [关于印发《金山区“十五五”时期开展“技能照亮前程”职业技能提升培训行动的实施方案》的通知](本级/规范性文件原文/ncc5438c9edbf55b.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=260703132448Qoh7RsyTE0w3lq9gmUj&type=xzgfxwj)
+- [关于印发《金山区主要传染病政府减免治疗费用实施办法（2023版）》的通知](本级/规范性文件原文/n9d9a77f3f7578de.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=231018163103F3uyyf2U63p0lGUuFSI&type=xzgfxwj)
 - [关于印发新修订《金山区群众体育赛事活动管理办法》的通知](本级/规范性文件原文/ncb8467d37101fe8.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=260511102016FCrO5BZgLxOpGZZiD2K&type=xzgfxwj)
 - [关于延长《关于本区农业户籍上海市城乡居民基本医疗保险参保人员继续保留相关过渡政策的通知》有效期的通知](本级/规范性文件原文/nf62b98d5ee85095.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=251223101059EwbhzP1QjvMqGweWDK0&type=xzgfxwj)
 - [关于延长《金山区社区市民综合帮扶办法的通知》有效期的通知](本级/规范性文件原文/n76f51f483df277f.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=250206151836aths4kQAq4YQ6C39s1O&type=xzgfxwj)

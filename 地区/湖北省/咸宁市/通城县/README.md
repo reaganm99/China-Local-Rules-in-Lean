@@ -19,6 +19,7 @@
 - [通城县人民政府关于印发通城县城市规划区内现存个人建房历史遗留土地问题处置实施办法的通知](本级/规范性文件原文/n3219dd213cb39d9.txt) · [官网](http://www.zgtc.gov.cn/xxgk/zc/zfwj/202603/t20260318_4320269.shtml)
 - [通城县人民政府关于印发通城县砂石资源管理利用暂行办法的通知](本级/规范性文件原文/n0f6b4b97e8efece.txt) · [官网](http://www.zgtc.gov.cn/xxgk/zc/zfwj/202502/t20250227_3920724.shtml)
 - [通城县人民政府办公室关于公布通城县行政规范性文件清理结果的通知](本级/规范性文件原文/nc05d845b6c840a4.txt) · [官网](http://www.zgtc.gov.cn/xxgk/zc/zfwj/202609/t20260911_5426424.shtml)
+- [通城县人民政府办公室关于印发通城县公共数据资源授权运营实施方案的通知](本级/规范性文件原文/nbe65281e0cd8f5b.txt) · [官网](http://www.zgtc.gov.cn/xxgk/zc/zfwj/202601/t20260116_4209820.shtml)
 - [通城县城市管理执法局企业分级分类监督管理实施办法](本级/规范性文件原文/nebb273c07af0be7.txt) · [官网](http://www.zgtc.gov.cn/xxgk/dfbmptlj/bmxxgkpt/xcgj/zc_22242/zfwj_22243/202512/t20251224_4177524.shtml)
 
 ## 本级官方目录与清理记录

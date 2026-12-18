@@ -21,6 +21,7 @@
 - [印发《增城市建（构）筑物防雷管理办法》的通知](本级/规范性文件原文/n85df71931492731.txt) · [官网](https://www.zc.gov.cn/gkmlpt/content/4/4085/post_4085031.html) · 历史文件
 - [印发《增城市机动车清洗业管理办法》的通知](本级/规范性文件原文/nab9d1338fffa0d8.txt) · [官网](https://www.zc.gov.cn/gkmlpt/content/4/4084/post_4084295.html) · 原页标注失效
 - [印发《增城市鼓励扶持汽车产业发展的实施办法》的通知](本级/规范性文件原文/n8c5821af28630c8.txt) · [官网](http://www.zc.gov.cn/gkmlpt/content/4/4084/post_4084490.html) · 原定期限届满
+- [印发增城市城镇居民基本医疗保险试行办法的通知](本级/规范性文件原文/n0d0c410b0f03ef0.txt) · [官网](http://www.zc.gov.cn/gkmlpt/content/4/4084/post_4084435.html)
 - [印发增城市征收农村集体所有土地各项补偿费分配使用管理暂行办法的通知](本级/规范性文件原文/nf09d240b5360b29.txt) · [官网](http://www.zc.gov.cn/gkmlpt/content/4/4083/post_4083776.html) · 原页标注失效
 - [增城经济技术开发区投资促进局关于印发增城区推动经济高质量发展引导基金管理办法(2026年修订版)的通知](本级/规范性文件原文/n5fc0529aab4eaaf.txt) · [官网](https://www.zc.gov.cn/gkmlpt/content/10/10890/post_10890040.html)
 

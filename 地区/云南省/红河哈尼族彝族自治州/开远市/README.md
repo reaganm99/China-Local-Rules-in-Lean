@@ -12,7 +12,9 @@
 - [开远市人民政府关于修改废止开远市养犬管理办法等行政规范性文件的决定](本级/规范性文件原文/n15a7b91cb666b34.txt) · [官网](https://www.hh.gov.cn/hhzrmzfgb/2023ngb/honghezhourenminzhengfugongbao2023niandisanqi.pdf#page=53)
 - [开远市人民政府关于划定森林防火区及确定森林防火期的通告](本级/规范性文件原文/ndd94211768838c3.txt) · [官网](https://hhky.gov.cn/info/5401/385182.htm) · 原定期限届满
 - [开远市人民政府关于印发开远市养犬管理办法的通知](本级/规范性文件原文/n590ad059f7cc98e.txt) · [官网](https://www.hhky.gov.cn/info/5401/385062.htm) · [已有修改](https://www.hh.gov.cn/hhzrmzfgb/2023ngb/honghezhourenminzhengfugongbao2023niandisanqi.pdf#page=53)
+- [开远市人民政府关于印发开远市农村饮水安全工程运行管理办法（试行）的通知](本级/规范性文件原文/nb216e12269c7981.txt) · [官网](https://www.hhky.gov.cn/info/5401/385302.htm) · [已有修改](https://www.hhky.gov.cn/info/5431/389082.htm)
 - [开远市人民政府关于印发开远市噪声污染防治管理办法（试行）的通知](本级/规范性文件原文/nfc77ca9c9079d57.txt) · [官网](https://www.hhky.gov.cn/info/5401/385172.htm)
+- [开远市人民政府关于印发开远市城市餐饮服务行业油烟污染防治管理办法（试行）的通知](本级/规范性文件原文/n97a72c8f98ed4b5.txt) · [官网](https://www.hhky.gov.cn/info/5401/385092.htm) · [已有修改](https://www.hh.gov.cn/info/203652/1233962.htm)
 - [开远市人民政府关于继续实施开远市城市餐饮服务行业油烟污染防治管理办法（试行）的决定](本级/规范性文件原文/n5de458e127da83b.txt) · [官网](https://www.hh.gov.cn/info/203652/1233962.htm)
 - [开远市烟花爆竹安全管理规定](本级/规范性文件原文/ndc9b5b313375114.txt) · [官网](https://www.hhky.gov.cn/info/5401/385252.htm) · 原定期限届满
 - [开远市病媒生物防制管理办法](本级/规范性文件原文/nd435faa51159500.txt) · [官网](https://www.hhky.gov.cn/info/5401/598422.htm)

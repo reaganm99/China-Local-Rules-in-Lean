@@ -21,6 +21,7 @@
 - [关于印发《佛冈县农村集体资源管理办法》的通知](本级/规范性文件原文/n957a28db55b9346.txt) · [官网](http://www.fogang.gov.cn/gkmlpt/content/0/964/post_964383.html) · [已废止](https://www.fogang.gov.cn/zwgk/xzfwj/content/post_2181750.html)
 - [关于印发《佛冈县县级烈士纪念设施保护管理办法》的通知](本级/规范性文件原文/nf5fea394ac64ddb.txt) · [官网](https://www.fogang.gov.cn/zwgk/gfxwj/content/post_2103762.html)
 - [关于印发《佛冈县高岗镇、迳头镇、水头镇、龙山镇污水处理费收费方案》的通知](本级/规范性文件原文/n12b2c123f4ba39d.txt) · [官网](https://www.fogang.gov.cn/zwgk/gfxwj/content/post_2102881.html)
+- [印发佛冈县行政调解规定的通知](本级/规范性文件原文/n143520a8d1b3262.txt) · [官网](http://www.fogang.gov.cn/gkmlpt/content/1/1183/post_1183910.html) · 原定期限届满
 
 ## 本级官方目录与清理记录
 

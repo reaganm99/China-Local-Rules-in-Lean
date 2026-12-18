@@ -14,6 +14,7 @@
 - [上海市松江区计划生育特殊家庭一次性补助实施意见](本级/规范性文件原文/n6abaa1d5f761ec9.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=260116160712KAFttOwa8dFib2zJG4k&type=xzgfxwj)
 - [仓桥水晶梨地理标志产品保护管理办法](本级/规范性文件原文/n5af80296b18a422.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=2508040920448vplCipF12MBso12ymT&type=xzgfxwj)
 - [关于印发《‌松江区科普基地管理办法》的通知](本级/规范性文件原文/n23ad7b7b4a68aa5.txt) · [官网](https://www.songjiang.gov.cn/govxxgk/SHSJ6/2025-07-09/fb525a39-ba0f-4a66-86a0-e8842675552c.html)
+- [关于印发《松江区区级城市维护项目管理办法》的通知](本级/规范性文件原文/n1958bfb842e992a.txt) · [官网](https://www.songjiang.gov.cn/govxxgk/SHSJ4/2025-11-07/cf0e5d57-8658-4de5-a847-8e3fe755a155.html)
 - [关于财政支持金融服务模式创新赋能科技型中小企业高质量发展的实施办法](本级/规范性文件原文/nbf42ece6b08f27c.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=2508211335559tPzrG61z2Ke3o8GuKJ&type=xzgfxwj)
 - [松江区人民政府关于本区国有土地上房屋征收与补偿相关标准的决定](本级/规范性文件原文/n353290c58a39790.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=250804104213Matx1eS1nHTRsUqjblJ&type=xzgfxwj)
 - [松江大米地理标志产品保护管理办法](本级/规范性文件原文/ned13a5ae669049d.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=250804100453ajWNcat9w1feREWdpai&type=xzgfxwj)

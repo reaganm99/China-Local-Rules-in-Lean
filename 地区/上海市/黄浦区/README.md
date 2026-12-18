@@ -9,6 +9,8 @@
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
 - [上海市黄浦区临时设摊实施意见](本级/规范性文件原文/nea155d23f4a5f78.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=2602261605523OyuhR73Ft7mKl6Nr11&type=xzgfxwj)
+- [上海市黄浦区人民代表大会常务委员会关于规范性文件备案审查的实施办法](本级/规范性文件原文/n252dd83a7d2e4fe.txt) · [官网](https://fgk.shrd.gov.cn/fgk/qrdShow?id=4718DE9386DB4C7D241FDE0BACB9E7AD&type=qrdgfxwj)
+- [上海市黄浦区政府投资项目管理办法](本级/规范性文件原文/n510732546355d7f.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=2512081104009ZFSY9JrX9oM7YZyG1d&type=xzgfxwj)
 - [关于印发《黄浦区中小微企业贷款贴息支持办法》的通知](本级/规范性文件原文/n5f0b776d78cf80a.txt) · [官网](https://service.shanghai.gov.cn/xingzhengwendangkujyh/XZGFDetails.aspx?docid=26060915002407VLF1SSUGNWnevAumr)
 - [关于推进本区老年助餐服务高质量发展的实施意见](本级/规范性文件原文/nab2c2ebdacefabb.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=250108085848QgMRNxa9W76qq7TWWEW&type=xzgfxwj)
 - [关于黄浦区商办楼宇在一定时期内功能兼容转换项目审批流程的实施办法](本级/规范性文件原文/n6b7422e60c09f5f.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=260521161541PusXePsBysWuJsZdCro&type=xzgfxwj)
