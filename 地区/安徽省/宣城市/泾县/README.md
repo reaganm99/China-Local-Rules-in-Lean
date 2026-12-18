@@ -10,6 +10,7 @@
 
 - [关于修改《泾县公共租赁住房管理办法》的通知](本级/规范性文件原文/n3f2526ad39af31d.txt) · [官网](https://www.ahjx.gov.cn/Xzgfxwjk/show/3759834.html)
 - [关于印发《“宣纸”地理标志证明商标使用管理办法（试行）》的通知](本级/规范性文件原文/n0c3a0c01f929273.txt) · [官网](https://www.ahjx.gov.cn/OpennessContent/show/3616976.html)
+- [关于印发《泾县公共投资建设项目变更签证监督管理办法（试行）》的通知](本级/规范性文件原文/n8808d51bf473195.txt) · [官网](https://www.ahjx.gov.cn/OpennessContent/show/3802031.html)
 - [关于印发《泾县机动车停放服务收费管理实施办法》的通知](本级/规范性文件原文/neb2b8ccd20a4319.txt) · [官网](https://www.ahjx.gov.cn/OpennessContent/show/3666021.html)
 - [关于印发《泾县物业专项维修资金使用暂行办法》的通知](本级/规范性文件原文/n603758cffd7ee9b.txt) · [官网](https://www.ahjx.gov.cn/OpennessContent/show/3831740.html)
 - [泾县人民政府关于加强陆生野生动物猎捕管理的通告](本级/规范性文件原文/ncb9b9dae90c966d.txt) · [官网](https://www.ahjx.gov.cn/OpennessContent/show/3762463.html)

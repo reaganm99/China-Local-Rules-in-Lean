@@ -12,6 +12,8 @@
 - [关于印发《龙南市农村公益性公墓管理办法（试行）》的通知](本级/规范性文件原文/n5c666ae81f664eb.txt) · [官网](https://www.jxln.gov.cn/lnxxxgk/gfxwjn/202604/290c9938d317413889d5dc9d168b031e.shtml)
 - [关于印发《龙南市城乡居民基本养老保险丧葬补助金实施办法》的通知](本级/规范性文件原文/n1dcca6da1b667c5.txt) · [官网](https://www.jxln.gov.cn/lnxxxgk/gfxwjn/202410/296b62897f4a4afcb76b81249b04044a.shtml)
 - [关于印发《龙南市林业经营收益权登记管理办法（试行）》的通知(龙府办字〔2025〕2号)](本级/规范性文件原文/n5e17584c9e7fa32.txt) · [官网](https://www.jxln.gov.cn/lnxxxgk/gfxwjn/202604/881e897326eb497d9c8ec61ffe3a212e.shtml)
+- [龙南市人民政府关于印发《龙南市农村住房建设管理办法》的通知](本级/规范性文件原文/nba119288a9181a7.txt) · [官网](https://www.jxln.gov.cn/lnxxxgk/gfxwjn/202406/c62a8c67a66145ffaf8beb0a5dea9ead.shtml)
+- [龙南市人民政府关于印发《龙南市县级储备粮油管理办法》的通知](本级/规范性文件原文/ne371f2ebe0ccfbd.txt) · [官网](https://www.jxln.gov.cn/lnxxxgk/gzxzgfxwj/202409/b3dfa54f5a6d4620a554399ce959450c.shtml)
 - [龙南市市长质量奖评审管理办法](本级/规范性文件原文/n6cde220ff069f9d.txt) · [官网](https://www.jxln.gov.cn/lnxxxgk/gfxwjn/202308/eb22fb8cbffa47d5b90ec04e478086af.shtml)
 
 ## 本级官方目录与清理记录
@@ -20,6 +22,10 @@
   - 可查第20项（龙府办字〔2025〕41号）。限本期报备，另核正文及后续效力。
 - [赣州市2026年一季度报送备案的行政规范性文件目录（龙南市）](https://sfj.ganzhou.gov.cn/gzssfj/xzgfxwj/202604/38de34d0c44147219c303d9ea39e8083.shtml)
   - 可查第12项（龙府办发〔2026〕8号）、第25项（龙府字〔2026〕9号）。限本期报备，另核正文及后续效力。
+- [赣州市2022年二季度登记备案的行政规范性文件目录（龙南市）](https://www.ganzhou.gov.cn/zfxxgk/c143815/202207/4758767faa3248899da747468d4152a3.shtml)
+  - 市司法局公布的县级报备记录，仅取第15项，共1件。只反映当季报备，不代表现行有效目录。
+- [赣州市2023年二季度登记备案的行政规范性文件目录（龙南市）](https://www.ganzhou.gov.cn/zfxxgk/c143815/202307/68727740470145d2942a04344163e72e.shtml)
+  - 市司法局公布的县级报备记录，仅取第6项，共1件。只反映当季报备，不代表现行有效目录。
 - [赣州市2023年三季度登记备案的行政规范性文件目录（龙南市）](https://www.ganzhou.gov.cn/zfxxgk/c143815/202310/7fad50a1e7e9415f8f8eb255bd31c063.shtml)
   - 可查第12项（龙府办字〔2023〕36号）。限本期报备，另核正文及后续效力。
 - [赣州市2025年第二季度报备的行政规范性文件目录（龙南市）](https://www.ganzhou.gov.cn/zfxxgk/c143815/202507/e4cdd93e175045bf8fe5b7ae30da64a1.shtml)

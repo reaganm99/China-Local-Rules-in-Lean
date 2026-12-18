@@ -11,9 +11,12 @@
 - [准格尔旗人民政府关于印发《准格尔旗学生校外托管机构管理办法》的通知](本级/规范性文件原文/n6601978f9b2d1c9.txt) · [官网](https://zge.gov.cn/zwgk/zfxxgk/zc/xzgfxwj/xxyxgfxwjk/202411/t20241108_1911271.html)
 - [准格尔旗人民政府关于印发《准格尔旗工矿商贸企业及景区办公生活用房建设管理办法》的通知](本级/规范性文件原文/nff034637131888d.txt) · [官网](https://www.zge.gov.cn/zwgk/zfxxgk/fdzdgknr1/xzgfxwj2026/202406/t20240624_1911265.html)
 - [准格尔旗人民政府关于印发《准格尔旗电动汽车充换电基础设施建设运营管理办法》的通知](本级/规范性文件原文/n8368617a406b483.txt) · [官网](https://www.zge.gov.cn/zwgk/zfxxgk/zc/xzgfxwj/xxyxgfxwjk/202507/t20250701_1911276.html)
+- [准格尔旗人民政府关于印发深化改革加强食品安全工作若干措施的通知](本级/规范性文件原文/n591c3d7950f3a3c.txt) · [官网](https://www.zge.gov.cn/zwgk/zfxxgk/zc/xzgfxwj/xxyxgfxwjk/202306/t20230630_1911226.html)
 
 ## 本级官方目录与清理记录
 
+- [鄂尔多斯市现行有效行政规范性文件库（准格尔旗）](https://ordosdwgk.gov.cn/zwgk/zc/xzgfxwj/xxyxgfxwj/qqzf/zgeq/)
+  - 鄂尔多斯市人民政府文件库准格尔旗直达列表，含旗政府食品安全准政发〔2023〕14号及其发文日期等。后续效力须查动态。
 - [准格尔旗现行有效规范性文件库](https://zge.gov.cn/zwgk/zfxxgk/zc/xzgfxwj/xxyxgfxwjk/)
   - 旗政府政务公开专栏各标题链接已见，更多直链指向该库，列表实时未开；现有入口具体到旗政府及政府办。
 

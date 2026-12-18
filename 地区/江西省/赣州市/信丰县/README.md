@@ -12,25 +12,34 @@
 - [信丰县人民政府关于印发《信丰县园林绿化养护管理办法（试行）》的通知](本级/规范性文件原文/n96ad678e28dcd99.txt) · [官网](https://www.jxxf.gov.cn/xfxxxgk/gfxwj/202312/00e284dc76954419b973963031c23c88.shtml)
 - [信丰县人民政府关于印发《信丰县城市古树名木迁移审查监督实施办法（试行）》的通知](本级/规范性文件原文/na45a4956a71d51b.txt) · [官网](https://www.jxxf.gov.cn/xfxxxgk/gfxwj/202205/66285641cf97453f9377a05e3a7b41a7.shtml)
 - [信丰县人民政府关于印发《信丰县大树移植管理办法（试行）》的通知](本级/规范性文件原文/n373823f383a49d4.txt) · [官网](https://www.jxxf.gov.cn/xfxxxgk/gfxwj/202205/f6a36361334e46688cca3a323d32cdb8.shtml)
+- [信丰县人民政府关于印发《信丰县新（改）建工程项目配套绿地监督管理办法（试行）》的通知](本级/规范性文件原文/nfbf8ba739d957c5.txt) · [官网](https://www.jxxf.gov.cn/xfxxxgk/gfxwj/202312/4a0fc10e2d9049569489db76543e5419.shtml)
 - [信丰县人民政府关于印发《信丰县砍伐城市树木监管实施办法（试行）》的通知](本级/规范性文件原文/n8214102bb936d12.txt) · [官网](https://www.jxxf.gov.cn/xfxxxgk/gfxwj/202312/82750f70c12b40edb9d4a107355ceb51.shtml)
 - [信丰县人民政府关于宣布失效《信丰县统筹整合资金推进高标准农田建设“绿色通道”实施方案》的决定](本级/规范性文件原文/n0071b73f3d3f02a.txt) · [官网](https://www.jxxf.gov.cn/xfxxxgk/gfxwj/202610/856fc59423404b6cb57bc70a31faca65.shtml)
 - [信丰县人民政府办公室关于印发《信丰县中小微企业转贷资金使用管理办法》的通知](本级/规范性文件原文/n5d8e7e0426fc7cd.txt) · [官网](https://www.jxxf.gov.cn/xfxxxgk/gfxwj/202611/f0d7f067e238411da2dd39a6ff0574f5.shtml)
 - [信丰县人民政府办公室关于印发《信丰县全日制普通高等院校退役大学生士兵优待安置办法》的通知](本级/规范性文件原文/nebfc52b6bfa6fbf.txt) · [官网](https://www.jxxf.gov.cn/xfxxxgk/gfxwj/202312/62d22167b45a425e94fff08d0ddfc35c.shtml)
+- [信丰县人民政府办公室关于印发《信丰县城区既有住宅加装电梯暂行办法》的通知](本级/规范性文件原文/n53e7ee265748640.txt) · [官网](https://www.jxxf.gov.cn/xfxxxgk/gfxwj/202111/9aa41924beea45e6b994396a51716b88.shtml) · 原定期限届满
 - [信丰县人民政府办公室关于印发《信丰县城市生活垃圾处理费征收管理办法》的通知](本级/规范性文件原文/n81ec747088b6598.txt) · [官网](https://www.jxxf.gov.cn/xfxxxgk/gfxwj/202209/3bd603f8b20f42318f4a4c32fe48adf4.shtml)
 - [信丰县人民政府办公室关于印发《信丰县村级光伏扶贫电站收益分配监督管理办法》的通知](本级/规范性文件原文/n7332b9325be0ef8.txt) · [官网](https://www.jxxf.gov.cn/xfxxxgk/gfxwj/202312/c2a14c0a1f104c1baba9c698e08f0170.shtml)
 - [信丰县人民政府办公室关于印发《信丰县残疾人就业保障金征收使用管理实施办法》的通知](本级/规范性文件原文/n6ebd8efe66f04a0.txt) · [官网](https://www.jxxf.gov.cn/xfxxxgk/gfxwj/202312/27eeb663f1644e539a674fb541f48842.shtml)
 - [信丰县人民政府办公室关于印发《新增商贸流通企业申报工作财政资金奖励办法》的通知](本级/规范性文件原文/nc1b9bfd8ae02a37.txt) · [官网](https://www.jxxf.gov.cn/xfxxxgk/gfxwj/201912/46bb260ac705411cb0ae422a83c1f2c3.shtml)
 - [信丰县人民政府办公室关于印发信丰县“五型”政府建设监督员选聘管理办法的通知](本级/规范性文件原文/n7eedd05cf6cca0f.txt) · [官网](https://www.jxxf.gov.cn/xfxxxgk/gfxwj/201907/b69183d1fc3b462eb45722b9f0591754.shtml)
 - [关于印发《信丰县城市公园、广场管理办法（试行）》的通知](本级/规范性文件原文/ndad15d848a207b2.txt) · [官网](https://www.jxxf.gov.cn/xfxxxgk/gfxwj/202212/11df296408794f33af4e1c52a6d8e6ae.shtml)
+- [关于印发《信丰县城市绿化管理规定（试行）》的通知](本级/规范性文件原文/n2696b1d60d36027.txt) · [官网](https://www.jxxf.gov.cn/xfxxxgk/gfxwj/202212/cbd991e4707f457d97d3b7a777bda2b2.shtml)
 - [关于印发《信丰县城市绿线管理办法（试行）》的通知](本级/规范性文件原文/n3cd2937e54e1ac6.txt) · [官网](https://www.jxxf.gov.cn/xfxxxgk/gfxwj/202205/2406051f4c7c468da993833c3ccfaa86.shtml)
 - [关于调整中学路校园路段车辆限时禁行的公告](本级/规范性文件原文/n967a0f60f9755a6.txt) · [官网](https://www.jxxf.gov.cn/xfxxxgk/gfxwj/202605/6369206f8e0b48ac8c9da449c6a841db.shtml)
 
 ## 本级官方目录与清理记录
 
+- [赣州市2022年一季度登记备案的行政规范性文件目录（信丰县）](https://sfj.ganzhou.gov.cn/gzssfj/xzgfxwj/202204/eb53048c99f541aa85d41f4397289652.shtml)
+  - 市司法局公布的县级报备记录，仅取第4、5项，共2件。只反映当季报备，不代表现行有效目录。
 - [赣州市2024年二季度报送备案的行政规范性文件目录（信丰县）](https://sfj.ganzhou.gov.cn/gzssfj/xzgfxwj/202407/831c1ed8cb0447cfb934c83598211458.shtml)
   - 可查第3项（信府布字〔2024〕9号）。限本期报备，另核正文及后续效力。
 - [赣州市2026年一季度报送备案的行政规范性文件目录（信丰县）](https://sfj.ganzhou.gov.cn/gzssfj/xzgfxwj/202604/38de34d0c44147219c303d9ea39e8083.shtml)
   - 可查第10项（信府布字〔2026〕1号）。限本期报备，另核正文及后续效力。
+- [赣州市2022年四季度登记备案的行政规范性文件目录（信丰县）](https://www.ganzhou.gov.cn/zfxxgk/c143815/202301/3b504dec2f3a4861b295aa2749fd7cb3.shtml)
+  - 市司法局公布的县级报备记录，仅取第6、7、8、9、10、11、12、13、14、15项，共10件。只反映当季报备，不代表现行有效目录。
+- [赣州市2024年三季度报送备案的行政规范性文件目录（信丰县）](https://www.ganzhou.gov.cn/zfxxgk/c143815/202410/6fedb908ef6f476eb8a1edf0b10d316a.shtml)
+  - 市司法局公布的县级报备记录，仅取第6项，共1件。只反映当季报备，不代表现行有效目录。
 - [赣州市2024年四季度报送备案的行政规范性文件目录（信丰县）](https://www.ganzhou.gov.cn/zfxxgk/c143815/202501/6437a0e469c84030bb757e963db3f9df.shtml)
   - 可查第7项（信府办字〔2024〕95号）。限本期报备，另核正文及后续效力。
 - [赣州市2026年三季度报送备案的行政规范性文件目录（信丰县）](https://www.ganzhou.gov.cn/zfxxgk/c143815/202610/2084f66b077147189ff0d512e9940484.shtml)

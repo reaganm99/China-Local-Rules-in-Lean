@@ -10,6 +10,7 @@
 
 - [泸西县人民政府关于印发云南泸西黄草洲国家湿地公园保护管理办法的通知](本级/规范性文件原文/n0ce61c52e7519e9.txt) · [官网](https://www.hhlx.gov.cn/info/2641/189341.htm) · 原定期限届满
 - [泸西县人民政府关于印发泸西县城子古村保护办法（试行）的通知](本级/规范性文件原文/n0447c7b98cae7c2.txt) · [官网](https://hhlx.gov.cn/info/2821/223831.htm) · 原定期限届满
+- [泸西县人民政府关于印发泸西县城市管理办法（试行）的通知](本级/规范性文件原文/n228a7b279ce3086.txt) · [官网](https://www.hhlx.gov.cn/info/2641/189351.htm) · [已有修改](https://www.hhlx.gov.cn/info/2641/189541.htm)
 - [泸西县人民政府办公室关于印发泸西县行政事业单位国有资产管理办法的通知](本级/规范性文件原文/n80a8ef7e73bc377.txt) · [官网](https://www.hhlx.gov.cn/info/2641/189501.htm)
 
 ## 本级官方目录与清理记录
@@ -18,6 +19,8 @@
   - 泸政规〔2023〕1号，县政府清理截至2023年3月31日县政府及其办公室行政规范性文件；继续保留32件并修订2件，补既有2017时点。
 - [泸西县人民政府部分继续执行规范性文件目录](https://www.hhlx.gov.cn/info/2751/221181.htm)
   - 据官网留存记录，2017-01-04。仅反映本轮清理结果。完整范围以原页及附件为准。
+- [泸西县人民政府关于修改、继续执行、废止部分行政规范性文件的决定](https://www.hhlx.gov.cn/virtual_attach_file.vsb?afc=5UN-CaLR7aLNWfUQzM2UzLPMNV2o7UqDLRGYL7MkLzMkMmU0gihFp2hmCIa0L1hfnSy8nky8MlWkMmL4Lm6fMmQ7L7lPLRQ2UmQRMlL4L4TFLRlPLmvZMRAFozG8oR7Jv2nto4OeoDPZ_dWx_tC0qIbtpYyxLYyxLYbw62p8c#page=1)
+  - 泸政规〔2026〕1号，2026年11月9日印发的正式公文PDF，三个附件列2件继续、6件修改和14件废止，补2023年清理时点。
 
 | 地名 | 类别 | 代码 | 其他规范性文件（含下级） | 线索（含下级） | Lean 模型（含下级） |
 |---|---|---|---:|---:|---:|

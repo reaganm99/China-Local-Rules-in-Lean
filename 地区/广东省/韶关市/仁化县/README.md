@@ -10,6 +10,7 @@
 
 - [《仁化县市政消火栓管理办法》（仁府规〔2023〕2号）](本级/规范性文件原文/n13f0c5d4cce41ac.txt) · [官网](https://www.sgrh.gov.cn/gkmlpt/content/2/2559/post_2559836.html)
 - [《仁化县政府投资管理办法》（仁府规〔2024〕4号）](本级/规范性文件原文/n9b7ef2bc75d9479.txt) · [官网](https://www.sgrh.gov.cn/zwgk/zcfg/content/post_2709858.html)
+- [《仁化县林业经营收益权登记管理办法（试行）》（仁府规〔2026〕2号）](本级/规范性文件原文/n2e930f54691390c.txt) · [官网](https://www.sgrh.gov.cn/zwgk/zcfg/content/post_2889144.html)
 - [仁化县县级储备粮管理办法(仁府规〔2024〕2号)](本级/规范性文件原文/nc0ebb01cab9dd24.txt) · [官网](https://www.sgrh.gov.cn/gkmlpt/content/2/2664/post_2664618.html)
 
 ## 本级官方目录与清理记录

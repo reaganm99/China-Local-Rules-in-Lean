@@ -8,6 +8,8 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [华宁县养犬管理办法](本级/规范性文件原文/nc9286449c1b13be.txt) · [官网](https://www.huaning.gov.cn/yxgovfront/PolicyContent.jspx?path=hnxzfxxgk&contentId=1313202)
+- [华宁县城市道路车辆停放管理办法](本级/规范性文件原文/n4cc1aa5ea59eafe.txt) · [官网](https://www.huaning.gov.cn/yxgovfront/PolicyContent.jspx?path=hnxzfxxgk&contentId=1313206)
 - [华宁县宅基地管理办法（试行）](本级/规范性文件原文/nbbc120d7ff83677.txt) · [官网](https://www.huaning.gov.cn/u/cms/hnxzfxxgk/202205/30183034vlwn.pdf)
 
 ## 本级官方目录与清理记录

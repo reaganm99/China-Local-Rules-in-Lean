@@ -8,6 +8,7 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [上海市崇明区人民代表大会常务委员会关于修改《上海市崇明区人民代表大会常务委员会规范性文件备案审查办法》的决定](本级/规范性文件原文/nef3e0196e802dac.txt) · [官网](https://fgk.shrd.gov.cn/fgk/qrdShow?id=4255F7B644C9416F7682044198532383&type=qrdgfxwj)
 - [上海市崇明区人民代表大会常务委员会关于加强检察公益诉讼工作服务保障崇明世界级生态岛建设的决定](本级/规范性文件原文/n0d2633e19ffdc45.txt) · [官网](https://fgk.shrd.gov.cn/fgk/qrdShow?id=51902F5DBD824E851909B1EA8CB059AB&type=qrdgfxwj)
 - [上海市崇明区人民代表大会常务委员会关于本区做好长江流域禁捕工作若干问题的决定](本级/规范性文件原文/n2eb37786f98a9ef.txt) · [官网](https://fgk.shrd.gov.cn/fgk/qrdShow?id=65412174DF8841A2B0716C261C47FABF&type=qrdgfxwj)
 - [上海市崇明区人民政府关于印发本区区级城市维护项目管理办法的通知](本级/规范性文件原文/n7971ff7876b4d04.txt) · [官网](https://fgk.shrd.gov.cn/fgk/xzgfxwjShow?id=251027092325mWcHPDhCZQJqnX2lIhp&type=xzgfxwj)

@@ -8,6 +8,7 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [三亚市吉阳区人民政府关于印发《三亚市吉阳区路灯照明建设管理办法（试行）》的通知](本级/规范性文件原文/n665be584007a1cc.txt) · [官网](https://jy.sanya.gov.cn/jyqsite/qzfwjxx/202601/9c9c7ae740ea4d6d97479abfccb50a8e.shtml)
 - [三亚市吉阳区人民政府关于废止、限期修改部分行政规范性文件的决定](本级/规范性文件原文/n2d4e5b80f93273d.txt) · [官网](https://jy.sanya.gov.cn/jyqsite/qzfwjxx/202110/0586d75526094d33b83e8b4bd8f241ad.shtml)
 
 ## 本级官方目录与清理记录

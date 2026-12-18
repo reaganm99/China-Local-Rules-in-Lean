@@ -11,6 +11,8 @@
 - [关于印发《吴江区生活饮用水二次供水管理办法》的通知](本级/规范性文件原文/n27e5641e56f74f4.txt) · [官网](https://www.wujiang.gov.cn/zgwj/c110507/201811/3d267b3b53064b64bbc8e984e724a3c2.shtml)
 - [关于印发苏州市吴江区人民防空工程质量监督管理实施细则的通知](本级/规范性文件原文/n18a682f9549ee05.txt) · [官网](https://www.wujiang.gov.cn/zgwj/gfxwj/202108/343b035a880b4607808d28e3d21f1834.shtml)
 - [关于印发苏州市吴江区建筑工程务工人员工伤保险暂行办法的通知](本级/规范性文件原文/n51f838e2a83a84a.txt) · [官网](https://www.wujiang.gov.cn/zgwj/gfxwj/202108/b254f2fa9b854d909c98db7fe455047d.shtml)
+- [关于进一步加强建设工程混凝土试块与砂浆试块管理的通知](本级/规范性文件原文/n79963fcf8c90770.txt) · [官网](https://www.wujiang.gov.cn/zgwj/c111887/202312/aeb6204042184f99907aa487543bc9fd.shtml) · [废止或失效](https://www.wujiang.gov.cn/zgwj/zcfgjd/202509/19c6a3db5d0444c38ee09a46e9e7b758.shtml)
+- [市政府关于印发吴江市中介机构信用评价管理办法（试行）的通知](本级/规范性文件原文/n9860eb2d5a93a38.txt) · [官网](https://www.wujiang.gov.cn/zgwj/gfxwj/202109/0e5d422dcedb4155b4a71081a4a8b675.shtml)
 - [市政府关于印发吴江市养老机构管理办法的通知](本级/规范性文件原文/n902ada6c0c0b1cb.txt) · [官网](https://www.wujiang.gov.cn/zgwj/gfxwj/202109/f4cba466fc994f34a8a7aeb6e5b4b970.shtml)
 - [苏州市吴江区人民政府关于废止部分行政规范性文件的决定](本级/规范性文件原文/ne83eb9e7da2fb72.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/4ba1de23-deff-4db5-9766-85dcf8343682)
 - [苏州市吴江区公安局关于加强吴江区工程运输车辆道路通行管理的通告](本级/规范性文件原文/nfaa586f4108e89b.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/2b79e322-57fe-4275-93d9-8899bac56572)
@@ -22,6 +24,10 @@
 
 - [吴江区人民政府关于公布继续施行的区政府行政规范性文件目录的通告](https://www.wujiang.gov.cn/zgwj/c110506/202511/58a9538cfa744e04a3c1bf0cc0a3f7d1.shtml)
   - 苏州市吴江区人民政府，2025年，限区政府于2025年8月31日前制发并经清理继续施行的文件。
+- [区住建局关于废止部分行政规范性文件的通知](https://www.wujiang.gov.cn/zgwj/c111887/202203/ee7d09368e99433a8178f41a7a3fe5f9.shtml)
+  - 吴住建规〔2022〕1号，2022年3月10日印发。只列该次区住建局清理废止的部门规范性文件。
+- [《区住建局关于废止部分行政规范性文件的通知》政策解读](https://www.wujiang.gov.cn/zgwj/zcfgjd/202509/19c6a3db5d0444c38ee09a46e9e7b758.shtml)
+  - 2025年9月区住建局列明4件全文失效废止的部门规范性文件，包括吴住建规〔2011〕9号。仅作后续清理依据，不计正文。
 
 ## 本级条款模型
 

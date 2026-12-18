@@ -12,6 +12,7 @@
 - [洪江市人民政府关于洪江市天然水域实施全面禁捕的通告](本级/规范性文件原文/n03d987e1f2a4304.txt) · [官网](https://www.hjs.gov.cn/hjs/c106175/202002/acf6a7b14bd24f7cbe881fc1fa7d998a.shtml) · [宣布失效](https://www.hjs.gov.cn/hjs/zfgb/202302/090aa12b275e4cd9a84a729adf667bf3/files/b757b090bdcc451c9681b1e71db137ab.pdf#page=24)
 - [洪江市人民政府关于深化改革推进出租汽车行业健康发展的实施意见](本级/规范性文件原文/n1d1f8cad5bddc61.txt) · [官网](https://www.hjs.gov.cn/hjs/c106175/201811/b670f03ecb254d9e81f8448b543b4628.shtml)
 - [洪江市人民政府关于黔阳古城景区车辆限行的通告](本级/规范性文件原文/n5449f8d127abdeb.txt) · [官网](https://www.hjs.gov.cn/hjs/c106175/201701/6398c3d826a4477c838edf5924909e11.shtml) · [宣布失效](https://www.hjs.gov.cn/hjs/zfgb/202302/090aa12b275e4cd9a84a729adf667bf3/files/b757b090bdcc451c9681b1e71db137ab.pdf#page=23)
+- [洪江市人民政府办公室关于印发《洪江市政府合同管理暂行办法》的通知](本级/规范性文件原文/n6883b04ba5db367.txt) · [官网](https://www.hjs.gov.cn/hjs/c106175/201903/26c31a975c7b4e14952522fb79b28880.shtml) · [宣布失效](https://www.hjs.gov.cn/hjs/c106175/202111/91d525263c5a44009a20e925c7b91531.shtml)
 
 ## 本级官方目录与清理记录
 

@@ -8,9 +8,11 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [关于划定森林防火区和森林防火特别防护期的通告](本级/规范性文件原文/n41deeee1f930a96.txt) · [官网](http://www.lianzhou.gov.cn/gkmlpt/content/0/342/post_342863.html)
 - [关于印发《连州市农村饮水工程运行经费保障制度》的通知](本级/规范性文件原文/nf1253cfeed33ef4.txt) · [官网](https://www.lianzhou.gov.cn/attachment/0/35/35802/1353566.pdf#page=53) · 原定期限届满
 - [关于印发《连州市校园专线车学生自费部分收费标准方案》的通知](本级/规范性文件原文/n520bf7757e9ff39.txt) · [官网](https://www.lianzhou.gov.cn/attachment/0/131/131249/1292409.pdf#page=55) · 原定期限届满
 - [关于印发《连州市病媒生物预防控制工作管理办法》的通知](本级/规范性文件原文/ne84fa5c34795bdb.txt) · [官网](https://www.lianzhou.gov.cn/xxgk/fggw/gfxwj/content/post_345160.html)
+- [关于印发《连州市鼓励发展“农家乐”实施方案》的通知](本级/规范性文件原文/n0e46ad968fcbd50.txt) · [官网](https://www.lianzhou.gov.cn/xxgk/fggw/zfwj/szfbgswj/content/post_301690.html) · 原定期限届满
 - [连州市人民政府办公室关于《连州市市区城市基础设施配套费收费标准》延长有效期的通知](本级/规范性文件原文/n70f31ebe34b75c3.txt) · [官网](https://www.lianzhou.gov.cn/attachment/0/146/146865/1855455.pdf#page=40)
 - [连州市人民政府办公室关于印发《连州市实施“房地一体”农村不动产确权登记发证办法》的通知](本级/规范性文件原文/n6c828d34f0eca00.txt) · [官网](https://www.lianzhou.gov.cn/xxgk/fggw/gfxwj/content/post_1822027.html)
 - [连州市人民政府办公室关于废止《连州市“三旧”改造实施办法和配套政策的补充意见》的通知](本级/规范性文件原文/n352fb4031d17983.txt) · [官网](https://www.lianzhou.gov.cn/attachment/0/140/140227/1816555.pdf#page=96)

@@ -14,6 +14,7 @@
 - [市政府关于印发《溧阳市城镇排水与污水处理管理办法》的通知](本级/规范性文件原文/n29c550d7649a3a6.txt) · [官网](https://www.liyang.gov.cn/html/czly/2024/OPBCQFLQ_0528/32187.html)
 - [市政府关于印发《溧阳市建筑垃圾管理办法》的通知](本级/规范性文件原文/nbbeb125e2da6724.txt) · [官网](https://www.liyang.gov.cn/html/czly/2025/OPBCQFLQ_0702/33659.html)
 - [市政府关于印发《溧阳市文物保护管理办法》的通知](本级/规范性文件原文/n5adc1d5b825346c.txt) · [官网](https://www.liyang.gov.cn/html/czly/2022/OPBCQFLQ_1021/30269.html)
+- [市政府关于印发《溧阳市行政事业性国有资产管理办法》的通知](本级/规范性文件原文/n7edfc43ad9ae7d9.txt) · [官网](https://www.liyang.gov.cn/html/czly/2024/OPBCQFLQ_0626/32249.html)
 - [市政府关于印发《溧阳市行政规范性文件管理办法》的通知](本级/规范性文件原文/na4ce9d15bde63dc.txt) · [官网](https://www.liyang.gov.cn/html/czly/2024/OPBCQFLQ_0918/32427.html)
 - [市政府关于印发《溧阳市违法建设处置暂行办法》的通知](本级/规范性文件原文/n77754ab77b712ae.txt) · [官网](https://www.liyang.gov.cn/html/czly/2022/OPBCQFLQ_0125/29188.html)
 - [市政府关于印发溧阳市市级财政专项资金管理办法的通知](本级/规范性文件原文/nc7638a8132c4dca.txt) · [官网](https://www.liyang.gov.cn/html/czly/2022/OPBCQFLQ_0701/29829.html)

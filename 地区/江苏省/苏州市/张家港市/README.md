@@ -20,6 +20,7 @@
 - [关于进一步培育发展和规范管理本市社会组织的若干意见](本级/规范性文件原文/n88fa8115edcd751.txt) · [官网](https://www.zjg.gov.cn/zjgszwz/fgw01kpcpuegmqtmtdktkg/201309/29ab355646054515b840d40ff6b7bddd.shtml)
 - [市人力资源和社会保障局关于公布部门规范性文件清理结果的通知](本级/规范性文件原文/nd8bb1b818f0e717.txt) · [官网](https://www.zjg.gov.cn/zjgszwz/fgw01kpcpuegmqtmtdktkgmdh/202012/90498b5d73d84a25bac3fcf40a13550c.shtml)
 - [市人力资源和社会保障局关于废止两个部门行政规范性文件的决定](本级/规范性文件原文/ndfc1b8a971fca49.txt) · [官网](https://www.zjg.gov.cn/zjgszwz/fgw01kpcpuegmqtmtdktkgmdh/202506/0bfa6013b4764ca99a91bb33c24c41c9.shtml)
+- [市人力资源和社会保障局关于调整张家港市最低工资标准的通知](本级/规范性文件原文/n4bf4c3954113236.txt) · [官网](https://www.zjg.gov.cn/zjgszwz/fgw01kpcpuegmqtmtdktkgmdh/202401/8a592613e8ca4ae4ac3f23fe8b9c9000.shtml)
 - [市人力资源和社会保障局市财政局国家税务总局张家港市税务局关于印发张家港市城乡居民基本养老保险实施细则的通知](本级/规范性文件原文/nf83607fb6300c86.txt) · [官网](https://www.zjg.gov.cn/zjgszwz/fgw01kpcpuegmqtmtdktkgmdh/202301/960bcae7d255467d8c0a0fe780d6a0b2.shtml)
 - [市政府关于印发《关于进一步推动我市养老服务高质量发展的实施意见》的通知](本级/规范性文件原文/n3ace45e7ee65635.txt) · [官网](https://www.zjg.gov.cn/zjg/szfwj01/202103/e12996b9be264303aefe555022e37920.shtml)
 - [市政府关于印发《张家港市住宅室内装饰装修管理办法（修订）》的通知](本级/规范性文件原文/n169e618592330ae.txt) · [官网](http://www.zjg.gov.cn/zjg/c100038/202503/58fb4959d9e54aceb2d29143ac618e87.shtml)
@@ -47,12 +48,14 @@
 - [市政府印发关于张家港市保障性住房购房补贴发放规定的通知](本级/规范性文件原文/nb821647f4ad5bd4.txt) · [官网](http://www.zjg.gov.cn/zjg/c100038/201902/5eca1d4cc1384d5aa676d86438aa3167.shtml)
 - [市政府印发关于推动经济运行率先整体好转的若干政策措施的通知](本级/规范性文件原文/n07030a118062ec2.txt) · [官网](http://www.zjg.gov.cn/zjg/c100038/202304/610c7932150d46e097c1e919a2d825b8.shtml) · 原定期限届满
 - [市政府印发关于贯彻落实《苏州市户籍准入登记管理办法》的实施意见的通知](本级/规范性文件原文/na8ca18991abc1bf.txt) · [官网](http://www.zjg.gov.cn/zjg/c100038/202304/a41cf83ee0ef4f668e3012d06458622c.shtml) · 原定期限届满
+- [张人社发[2025]73号市人力资源和社会保障局关于调整张家港市最低工资标准的通知](本级/规范性文件原文/n00b18b6951134bb.txt) · [官网](https://www.zjg.gov.cn/zjgszwz/fgw01kpcpuegmqtmtdktkgmdh/202601/35dcbc0f0e45475b83accc559fb2eb08.shtml)
 - [张家港市人民政府关于禁止猎捕陆生野生动物的通告](本级/规范性文件原文/nc4a0ea414eecfb8.txt) · [官网](https://www.zjg.gov.cn/zjg/c100038/202504/d8fb9cbbd887494cbb46e16a977194a4.shtml)
 - [张家港市关于在安全生产领域推行首次违法行为不予行政处罚的实施意见](本级/规范性文件原文/n25dd0d3cb4d069e.txt) · [官网](https://wjk.jsrd.gov.cn:8004/details/f212841e-51f4-4b63-ac07-99bee1c6c2fc)
 - [张家港市参保事业单位退休人员实施绩效工资后退休待遇发放事项的有关规定](本级/规范性文件原文/n2e209bd695cfff3.txt) · [官网](https://www.zjg.gov.cn/zjgszwz/fgw01kpcpuegmqtmtdktkgmdh/202411/2cf9f96fc99a48b0bd7b537bf07f954e.shtml)
 - [张政发规[2023]4号市政府印发《关于进一步加强全市物业管理工作的意见》的通知](本级/规范性文件原文/n9ff248394671157.txt) · [官网](http://www.zjg.gov.cn/zjg/c100038/202304/f489c6fd922b4a4d9a3fd971ba2db13d.shtml)
 - [张政发规〔2022〕2号市政府关于废止和宣布失效部分规范性文件的决定](本级/规范性文件原文/n56097f7fbc2d8bc.txt) · [官网](http://www.zjg.gov.cn/zjg/c100038/202204/7d84cd65787d41b69e7559db23dfb280.shtml)
 - [张资规发〔2024〕75号关于废止部分文件的通知](本级/规范性文件原文/na2c3e9d2abd9cb4.txt) · [官网](https://www.zjg.gov.cn/zjgszwz/fgw01kpcpuegmqtmtdktkgmdhg/202406/757c1c1999144513b3df95be36f741bc.shtml)
+- [张资规发（2022）83号关于印发《张家港市自然资源和规划局行政调解工作制度》的通知](本级/规范性文件原文/n5fd6faeb26b51c9.txt) · [官网](https://www.zjg.gov.cn/zjgszwz/fgw01kpcpuegmqtmtdktkgmdhg/202208/8f81d6769dba4931a0368c953777b871.shtml)
 
 ## 本级官方目录与清理记录
 

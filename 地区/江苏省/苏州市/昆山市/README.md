@@ -17,6 +17,7 @@
 - [市政府关于印发昆山市保障性住房政府货币化补贴与管理暂行办法的通知](本级/规范性文件原文/n05a3bc01f008692.txt) · [官网](https://www.ks.gov.cn/kss/zcwj/201412/8d9d6bae06bc4d9b84799ec6aafdbee3.shtml)
 - [市政府关于印发昆山市医疗纠纷预防与处理实施办法的通知](本级/规范性文件原文/n90897925bb13f4b.txt) · [官网](https://www.ks.gov.cn/kss/zcwj/201310/89c6ee97238744bcbd1fcd9e8d7bf8c0.shtml)
 - [市政府关于印发昆山市困难人群住院自费医疗费用补助实施办法（试行）的通知](本级/规范性文件原文/n3398c4c2fe99faf.txt) · [官网](https://www.ks.gov.cn/kss/zcwj/201212/5d427278778e478095d4abcbbc491bc2.shtml)
+- [市政府关于印发昆山市城市施工工地扬尘排污费征收实施细则（试行）的通知](本级/规范性文件原文/n68254a1e264b18b.txt) · [官网](https://www.ks.gov.cn/kss/zcwj/201606/69d5119ac9ab4d3da3f64d6ac2ee22dc.shtml) · 原定期限届满
 - [市政府关于印发昆山市安全生产领域举报奖励实施办法的通知](本级/规范性文件原文/nc847a3cbc651c0e.txt) · [官网](https://www.ks.gov.cn/kss/zcwj/202601/54857bf334ec496497c7465e85b5999d.shtml)
 - [市政府关于印发昆山市扶持民办养老服务机构暂行办法的通知](本级/规范性文件原文/nb9767174b49dcf0.txt) · [官网](https://data.ks.gov.cn/kss/zcwj/201203/48173619f19541f6910446d5600792a0.shtml)
 - [市政府关于印发昆山市文明行为促进办法的通知](本级/规范性文件原文/n2027da743ee82aa.txt) · [官网](https://www.ks.gov.cn/kss/zcwj/201301/dcf45d2893e74548bc0167e9dd4381e0.shtml)

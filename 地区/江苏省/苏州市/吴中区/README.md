@@ -14,10 +14,12 @@
 - [关于促进吴中区科技创新高质量发展政策措施意见](本级/规范性文件原文/nedac17ba0927353.txt) · [官网](http://www.szwz.gov.cn/szwz/gfxwj/202111/8aab2178f6c04e7780cfe21b03eed5e0.shtml) · 原定期限届满
 - [关于促进吴中区金融业高质量发展若干政策的意见](本级/规范性文件原文/n9fcd7e782880f73.txt) · [官网](http://www.szwz.gov.cn/szwz/gfxwj/202111/dd53832acb404240add3abef42968234.shtml) · 原定期限届满
 - [关于印发《苏州市吴中区住宅小区人防工程维护资金管理实施细则（试行）》的通知](本级/规范性文件原文/nae7e189f4d2019a.txt) · [官网](http://www.szwz.gov.cn/szwz/gfxwj/202310/434c1169c1f7488ca3961692601b592f.shtml) · 原定期限届满
+- [关于调整完善吴中区2007年度医疗保险有关政策的意见](本级/规范性文件原文/naf3a7f3c4d2ec15.txt) · [官网](http://www.szwz.gov.cn/szwz/gfxwj/202111/13a2ac1f05854b81902df86af3b33d40.shtml)
 - [加快吴中区工业企业转型升级的若干意见](本级/规范性文件原文/neb9a268824477c5.txt) · [官网](http://www.szwz.gov.cn/szwz/gfxwj/202111/47dc4318f5f24f31b06c7ab76a9972e7.shtml) · 原定期限届满
 - [区政府关于废止部分规范性文件的决定](本级/规范性文件原文/na62459fab024696.txt) · [官网](http://www.szwz.gov.cn/szwz/gfxwj/202207/f24723ac505c44859b0566e767b521e4.shtml)
 - [吴中区2011年赴西藏服役士兵优待安置奖惩规定](本级/规范性文件原文/n612face5ba7af1f.txt) · [官网](http://www.szwz.gov.cn/szwz/gfxwj/202111/d9e54a66f5fa4b378a8d2fb42e45c7d5.shtml)
 - [吴中区保障随军家属就业暂行办法](本级/规范性文件原文/n9e99e484ab3afeb.txt) · [官网](http://www.szwz.gov.cn/szwz/gfxwj/202111/f36edb4706f14bbeb22952a8b29e2937.shtml)
+- [吴中区关于进一步推进土地节约集约利用的若干意见（试行）](本级/规范性文件原文/n9ec415268f14fe5.txt) · [官网](http://www.szwz.gov.cn/szwz/gfxwj/202111/30d4fba2e4304c21b27a04940aeb39ba.shtml) · 原定期限届满
 - [吴中区加快文化产业发展的若干政策意见](本级/规范性文件原文/n8f16b2666f61f52.txt) · [官网](http://www.szwz.gov.cn/szwz/gfxwj/202111/845a387b8e014ca1b25140cde83b5496.shtml) · 原定期限届满
 - [吴中区区级人口和计划生育公益金管理办法](本级/规范性文件原文/n2136f3cd4522dc3.txt) · [官网](http://www.szwz.gov.cn/szwz/gfxwj/202111/0607d53df30d4f6da1f03d814bf56944.shtml)
 - [吴中区千企升级创新转型有关扶持政策的补充意见](本级/规范性文件原文/n8ad96e42cc129de.txt) · [官网](http://www.szwz.gov.cn/szwz/gfxwj/202111/674e61332d734c2e881209a025a846fa.shtml) · 原定期限届满

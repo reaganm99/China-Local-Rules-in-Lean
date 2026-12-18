@@ -8,15 +8,19 @@
 
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
+- [英德市人民政府关于印发英德市储备粮管理办法的通知](本级/规范性文件原文/n2513b4ae3f5ef27.txt) · [官网](https://www.yingde.gov.cn/zwgk/fggw/gfxwj/content/post_1907489.html)
 - [英德市人民政府关于印发英德市公安机关警务辅助人员管理办法的通知](本级/规范性文件原文/necde764c477d3ec.txt) · [官网](https://www.yingde.gov.cn/zwgk/fggw/gfxwj/content/post_1649241.html)
+- [英德市人民政府关于印发英德市城镇排水管理办法的通知](本级/规范性文件原文/nea6dc18644bf895.txt) · [官网](https://www.yingde.gov.cn/zwgk/fggw/zfwj/content/post_1514673.html)
 - [英德市人民政府关于印发英德市拥军优属实施办法的通知](本级/规范性文件原文/n9c273942470294d.txt) · [官网](https://www.yingde.gov.cn/zwgk/fggw/gfxwj/content/post_1817982.html)
 - [英德市人民政府关于印发英德市英德红茶地理标志管理办法的通知](本级/规范性文件原文/ne5f1333c3d06cbf.txt) · [官网](http://www.yingde.gov.cn/gkmlpt/content/1/1833/post_1833296.html)
 - [英德市人民政府关于废止《印发英德市灯光夜景与管理规定的通知》的通知](本级/规范性文件原文/n935e34144c0373f.txt) · [官网](http://www.yingde.gov.cn/gkmlpt/content/1/1844/post_1844736.html)
 - [英德市人民政府关于行政规范性文件清理结果的通告](本级/规范性文件原文/n8e811a12b2def57.txt) · [官网](https://www.yingde.gov.cn/zwgk/fggw/gfxwj/content/post_1675671.html)
 - [英德市人民政府办公室关于印发英德市“双百工程”社工薪酬方案的通知](本级/规范性文件原文/n39124dac46cbeca.txt) · [官网](http://www.yingde.gov.cn/gkmlpt/content/1/1894/post_1894770.html)
+- [英德市人民政府办公室关于印发英德市“房地一体”农村宅基地和集体建设用地确权登记发证办法的通知](本级/规范性文件原文/n2ff8ed2c4d13e04.txt) · [官网](http://www.yingde.gov.cn/gkmlpt/content/1/1291/post_1291365.html) · [已废止](https://www.yingde.gov.cn/gkmlpt/content/1/1774/post_1774902.html)
 - [英德市人民政府办公室关于印发英德市乡镇渡口渡船运行管理实施方案的通知](本级/规范性文件原文/n6dd771b25c63b26.txt) · [官网](http://www.yingde.gov.cn/gkmlpt/content/1/1948/post_1948655.html)
 - [英德市人民政府办公室关于印发英德市人民政府法律顾问管理办法的通知](本级/规范性文件原文/nbfcc7345cf38e0d.txt) · [官网](https://www.yingde.gov.cn/zwgk/fggw/zfwj/content/post_1322618.html) · 原定期限届满
 - [英德市人民政府办公室关于印发英德市抚恤定补优抚对象医疗保障办法的通知](本级/规范性文件原文/nf876946138b3662.txt) · [官网](https://www.yingde.gov.cn/zwgk/fggw/gfxwj/content/post_1952622.html)
+- [英德市人民政府办公室关于印发英德市爱国卫生管理规定的通知](本级/规范性文件原文/nfc40a8e921fdccb.txt) · [官网](https://www.yingde.gov.cn/attachment/0/139/139712/1813370.pdf)
 - [英德市人民政府办公室关于印发英德市生活垃圾处理收费标准调整方案的通知](本级/规范性文件原文/ne44f0a5dc97ea0c.txt) · [官网](https://www.yingde.gov.cn/zwgk/fggw/gfxwj/content/post_1695276.html)
 - [英德市人民政府办公室关于印发英德市生活垃圾处理费征收细则（试行）的通知](本级/规范性文件原文/n3e352f2a6887651.txt) · [官网](https://www.yingde.gov.cn/gkmlpt/content/1/1941/post_1941171.html)
 - [英德市人民政府办公室关于印发英德市病媒生物预防控制工作管理办法的通知](本级/规范性文件原文/nddd76da73ac53c8.txt) · [官网](https://www.yingde.gov.cn/zwgk/fggw/gfxwj/content/post_1660302.html)

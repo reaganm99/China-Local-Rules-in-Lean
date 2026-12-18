@@ -12,6 +12,7 @@
 - [吴川市人民政府关于印发吴川产业转移工业园管理办法的通知](本级/规范性文件原文/nc41e5dc19e5fb9f.txt) · [官网](https://www.gdwc.gov.cn/bmzz/wcsrmzfw/zwgk/zfgb/zfwj/content/post_1437149.html) · 原定期限届满
 - [吴川市人民政府关于印发吴川市公共资源有偿使用管理办法的通知](本级/规范性文件原文/n66b4a5a593abf6c.txt) · [官网](https://www.gdwc.gov.cn/gkmlpt/content/1/1977/post_1977501.html)
 - [吴川市人民政府关于印发吴川市外商投资企业投诉处理服务办法的通知](本级/规范性文件原文/n0b310222162b802.txt) · [官网](https://www.gdwc.gov.cn/bmzz/wcsrmzfw/zwgk/zfgb/zfwj/content/post_1540218.html) · 原定期限届满
+- [吴川市人民政府关于印发吴川市政府投资项目管理办法（2025年修订）的通知](本级/规范性文件原文/n5d3eed592665e1d.txt) · [官网](https://www.gdwc.gov.cn/gkmlpt/content/2/2053/post_2053837.html)
 - [吴川市人民政府关于印发吴川市行政事业单位国有资产对外出租出借管理暂行办法（2023年修订）的通知](本级/规范性文件原文/n67e7b2097da827b.txt) · [官网](https://www.gdwc.gov.cn/gkmlpt/content/1/1724/post_1724954.html) · 原定期限届满
 
 ## 本级官方目录与清理记录

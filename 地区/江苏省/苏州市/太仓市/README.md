@@ -30,6 +30,7 @@
 - [市政府关于印发《太仓市长江防洪工程管理实施细则》的通知](本级/规范性文件原文/n81e7a6fc00c47c8.txt) · [官网](https://www.taicang.gov.cn/taicang/zfwj/202412/163a699718404f0b9edd6fee129705ef.shtml)
 - [市政府关于印发《浏河渔港港章》的通知](本级/规范性文件原文/nf6223494a892fb2.txt) · [官网](https://www.taicang.gov.cn/taicang/zfwj/202510/ad9cc7ee468a470dbd3bd0e1a1a916af.shtml)
 - [市政府关于印发太仓市城区居民公共租赁住房实施细则的通知](本级/规范性文件原文/n1073fb9101c31ad.txt) · [官网](https://www.taicang.gov.cn/taicang/zfwj/202104/c02175e034b4476dbbb554f4905072d0.shtml)
+- [市政府关于印发太仓市政府投资管理办法的通知](本级/规范性文件原文/nec1663ec38c0822.txt) · [官网](https://www.taicang.gov.cn/taicang/zfwj/202407/0b15306ad3b842aa8c872af338c981f6.shtml)
 - [市政府关于印发太仓市河道管理实施办法的通知](本级/规范性文件原文/n39bea76db40ecb1.txt) · [官网](https://www.taicang.gov.cn/taicang/zfwj/202104/ec40eaca38df47fd9c30a440661ff3d7.shtml) · [已废止](https://www.taicang.gov.cn/taicang/zfwjs/202201/514c786520314a9eb73d1bc67d97b558.shtml)
 - [市政府办公室关于印发《太仓市市级公共文化发展专项资金使用办法》的通知](本级/规范性文件原文/na089f5de2d1bf7f.txt) · [官网](https://www.taicang.gov.cn/taicang/zfwj/202311/a6419c6b5a8049898dcc4437c9067b0d.shtml) · 原定期限届满
 - [市政府印发《关于贯彻落实〈苏州市户籍准入登记管理办法〉的实施意见》的通知](本级/规范性文件原文/nef78409221fa742.txt) · [官网](https://www.taicang.gov.cn/taicang/zfwj/202304/421f4ee49ceb40ca8c1251709514d33e.shtml) · 原定期限届满

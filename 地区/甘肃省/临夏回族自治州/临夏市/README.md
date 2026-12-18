@@ -8,6 +8,8 @@
 
 - [临夏市规范性文件](https://www.lxs.gov.cn/lxs/zwgk/fdzdgknr/lzyj/gfxwj/index.html)
   - 甘肃省临夏市政府法定主动公开动态栏目，位于履职依据下，可按栏目条目和公开日期查询。
+- [临夏市人民政府清理废止文件专题](https://www.lxs.gov.cn/lxs/zwgk/fdzdgknr/lzyj/qlfzwj/index.html)
+  - 补市政府既有规范性文件专栏的清理专题。列2026年拟废止目录及2022年废止临市府办发〔2016〕61号文件决定；夹有上级清理与其他事项，拟废止须查正式决定。
 
 本级正文待补。
 

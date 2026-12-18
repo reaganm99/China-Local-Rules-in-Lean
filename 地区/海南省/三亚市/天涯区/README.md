@@ -9,6 +9,8 @@
 按制发地区归属。核对依据、机关及限制见全国规范性文件清单。
 
 - [三亚市天涯区人民政府关于加强三亚湾滨海公园保护和管理的通告](本级/规范性文件原文/n8368e8f3b6a9783.txt) · [官网](http://ty.sanya.gov.cn/tyqsite/qzfwjxx/202012/cbd9ab4fb85b42fc96c24932799ee660.shtml)
+- [三亚市天涯区人民政府关于加强水上旅游安全管理的通告](本级/规范性文件原文/nef88b91550d0151.txt) · [官网](https://ty.sanya.gov.cn/tyqsite/qzfwjxx/202504/c4878a06bb264f6dabd78b7c8a105c35.shtml)
+- [三亚市天涯区人民政府关于印发《三亚市天涯区村（居）居家养老服务工作实施意见（修订）》的通知](本级/规范性文件原文/n651f4494ace7ae5.txt) · [官网](https://ty.sanya.gov.cn/tyqsite/qzfwjxx/202305/bdb2f54daad84d22b294e5ae1641595e.shtml)
 - [三亚市天涯区人民政府关于废止《三亚市天涯区村（居）居家养老服务工作实施意见（修订）》的通知](本级/规范性文件原文/nf312859c1201655.txt) · [官网](https://ty.sanya.gov.cn/tyqsite/qzfwjxx/202401/a9a740bde55548c0b497d212d1ec880e.shtml)
 
 ## 本级官方目录与清理记录
